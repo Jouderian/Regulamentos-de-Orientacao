@@ -12,15 +12,15 @@ Os critérios de pontuação de clubes e as premiações anuais são definidos p
 
 ---
 
-## Quadro Geral de Medalhas (Consolidado)
+## Quadro Geral de Troféus (Consolidado)
 
 Abaixo está o resumo do desempenho acumulado dos clubes, somando os resultados de todas as edições catalogadas do **CCO** (Floresta) e do **CCOS** (Sprint):
 
 | Clube | Campeão | Vice-Campeão | 3º Lugar | Pódios |
 | :--- | :---: | :---: | :---: | :---: |
-| **COFORT** | 10 | 4 | 1 | 15 |
-| **COqueiro** | 4 | 10 | 1 | 15 |
-| **Trilha Norte** | 1 | 1 | 5 | 7 |
+| **COFORT** | 11 | 4 | 1 | 16 |
+| **COqueiro** | 4 | 11 | 1 | 16 |
+| **Trilha Norte** | 1 | 1 | 6 | 8 |
 | **CORR** | 0 | 0 | 3 | 3 |
 | **CODL** | 0 | 0 | 3 | 3 |
 | **Azimute** | 0 | 0 | 1 | 1 |
@@ -31,9 +31,9 @@ Abaixo está o resumo do desempenho acumulado dos clubes, somando os resultados 
 #### Campeonato Cearense de Orientação - CCO (Floresta)
 | Clube | Campeão | Vice-Campeão | 3º Lugar | Pódios |
 | :--- | :---: | :---: | :---: | :---: |
-| **COFORT** | 7 | 4 | 1 | 12 |
-| **COqueiro** | 4 | 7 | 1 | 12 |
-| **Trilha Norte** | 1 | 1 | 4 | 6 |
+| **COFORT** | 8 | 4 | 1 | 13 |
+| **COqueiro** | 4 | 8 | 1 | 13 |
+| **Trilha Norte** | 1 | 1 | 5 | 7 |
 | **CORR** | 0 | 0 | 3 | 3 |
 | **CODL** | 0 | 0 | 2 | 2 |
 | **Azimute** | 0 | 0 | 1 | 1 |
@@ -59,7 +59,7 @@ Abaixo está o resumo dos clubes campeões, vice-campeões e terceiros colocados
 | Ano | Edição | Clube Campeão | Vice-Campeão | 3º Colocado |
 | :---: | :---: | :--- | :--- | :--- |
 | 2027 | XXI | *Não publicado* | - | - |
-| 2026 | XX | *Em andamento* | - | - |
+| 2026 | XX | **COFORT** | COqueiro | Trilha Norte |
 | 2025 | XIX | **COFORT** | COqueiro | Trilha Norte |
 | 2024 | XVIII | **COqueiro** | COFORT | CORR |
 | 2023 | XVII | **COqueiro** | COFORT | Trilha Norte |
@@ -110,6 +110,24 @@ Abaixo está o resumo dos clubes campeões, vice-campeões e terceiros colocados
 ## Detalhamento de Resultados por Ano
 
 Esta seção apresenta a classificação completa e pontuações obtidas por todos os clubes participantes nos anos em que há dados oficiais disponíveis.
+
+### 2026
+#### XX Campeonato Cearense de Orientação (CCO): [resultadoClubesCCO.pdf](./Documentos/2026/resultadoClubesCCO.pdf)
+
+| Class. | Clube | Atletas | Pontos |
+| :---: | :--- | :---: | ---: |
+| **1º** | **COFORT** (Clube de Orientação Fortaleza) | 70 | 5.659,50 |
+| **2º** | **COqueiro** (Clube de Orientação Coqueiro) | 46 | 4.038,00 |
+| **3º** | **Trilha Norte** (Clube de Orientação Trilha Norte) | 18 | 1.320,50 |
+| 4º | COCAP (Clube de Orientação Caçadores de Prisma) | 20 | 1.112,00 |
+| 5º | CORR (Clube de Orientação Rumba na Rota) | 15 | 1.089,00 |
+| 6º | Azimute (Clube Azimute de Orientação e Aventura) | 7 | 590,50 |
+| 7º | CODL (Clube de Orientação Desporto e Lazer) | 2 | 144,00 |
+| 8º | COMaNE (Clube de Orientação Mandacaru Nordeste) | 1 | 139,00 |
+| 9º | Caatinga Trekkers (Clube de Orientação Caatinga Trekkers) | 1 | 115,00 |
+| 10º | CODAC (Centro de Orientação e Desporto de Aventura de Campo Grande) | 1 | 33,00 |
+
+---
 
 ### 2025
 #### XIX Campeonato Cearense de Orientação (CCO): [resultadoClubesCCO.pdf](./Documentos/2025/resultadoClubesCCO.pdf)
