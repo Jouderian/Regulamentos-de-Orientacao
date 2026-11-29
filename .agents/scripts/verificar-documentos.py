@@ -236,7 +236,7 @@ def checar_medalhas(rel, texto):
     total.update(apurado['CCO'])
     total.update(apurado['CCOS'])
     _comparar(total, _ler_quadro(
-        texto, '## Quadro Geral de Medalhas (Consolidado)', 'consolidado'), 'consolidado')
+        texto, '## Quadro Geral de Troféus (Consolidado)', 'consolidado'), 'consolidado')
 
 
 # --------------------------------------------------------------------------
