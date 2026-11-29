@@ -203,6 +203,8 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 **Art. 36** – Não haverá premiação por etapa/percurso, ocorrendo apenas no final de cada campeonato.
 
+> **Parágrafo Único:** A FECORI publicará o resultado individual final do campeonato em até 20 (vinte) dias após a última etapa (CCO) ou em até 5 (cinco) dias após o evento (CCOS), garantindo a divulgação do resultado definitivo — já esgotados os prazos do Art. 26 — com antecedência mínima de 15 (quinze) dias da cerimônia de premiação, ressalvada a premiação do CCOS realizada no encerramento do próprio evento.
+
 **Art. 37** – Outros prêmios poderão ser concedidos durante o campeonato, a cargo dos organizadores das etapas ou eventos.
 
 **Art. 38** – Os **atletas** campeões, vice-campeões e terceiros lugares em cada categoria (incluindo Novatos) serão premiados em cada campeonato, na forma dos parágrafos deste artigo.
