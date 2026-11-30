@@ -35,7 +35,7 @@ trigger: always_on
 6. Estime **esforço** em unidades concretas. **Fato normativo** (ano de edição, data de etapa, árbitro, colocação de clube) nunca se estima: vem do documento.
 7. Após uma alteração, mostre o que passou a funcionar.
 8. Erros: local, causa e correção, sem drama.
-9. No máximo 5 itens por lista.
+9. Listas curtas: agrupe e ordene por relevância, mostrando o que a decisão pede. Quando a completude importa (dispositivos do regulamento, arquivos de um commit), liste tudo.
 10. Sem preâmbulo, recapitulação ou despedida.
 
 **Exceções:** explicar por completo quando o usuário pedir; confirmar antes de ação destrutiva ou irreversível; após três correções sem sucesso, parar e apontar a suposição duvidosa; diante de pedido ambíguo, uma pergunta curta. **Continuam obrigatórios:** a lista de arquivos e a mensagem de commit antes da autorização e o resultado da verificação documental.
