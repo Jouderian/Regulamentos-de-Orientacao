@@ -1,7 +1,7 @@
 ---
 description: Mapa de leitura de Documentos/2027/regrasOrientacaoPedestre.md: id, título e linhas de cada seção (gerado; não editar)
 fonte: Documentos/2027/regrasOrientacaoPedestre.md
-sha256: 84d85bb304aae7b664b58b5efcd73ad42bd06951095101036ac34caa251c9234
+sha256: ea8d711447ff07277322c24468b56c86be11f6f6b2f781a228f0a9111a6657a2
 linhas: 2644
 ---
 
@@ -44,7 +44,7 @@ Leia só o intervalo de linhas do id escolhido (Read com offset e limit).
 22 | 22 RANKING NACIONAL DE CLUBES E FEDERAÇÕES | 911-919 | 22.1–22.1.2 | 300
 23 | 23 DESPORTIVIDADE (COMPETIÇÃO JUSTA) | 920-947 | 23.1–23.13 | 1000
 
-## cap2 — CAPÍTULO II – COMPETIÇÕES | 948-1545 | ~13400
+## cap2 — CAPÍTULO II – COMPETIÇÕES | 948-1545 | ~13350
 24 | 24 COMPETIÇÕES OFICIAIS | 950-975 | 24.1–24.11 | 350
 25 | 25 PROGRAMA DO EVENTO | 976-981 | 25.1–25.2 | 100
 26 | 26 DISPOSIÇÕES GERAIS | 982-987 | 26.1–26.2 | 100
@@ -56,7 +56,7 @@ Leia só o intervalo de linhas do id escolhido (Read com offset e limit).
   28.4 | 28.4 Premiação | 1074-1091 | 28.4.1–28.4.8 | 300
 29 | 29 CAMPEONATO BRASILEIRO DE ORIENTAÇÃO SPRINT (CAMBOS) | 1092-1163 | 29.1–29.4.5 | 1750
 30 | 30 CAMPEONATO BRASILEIRO DE TRAILO (CAMBRATO) | 1164-1169 | 30.1 | 50
-31 | 31 CAMPEONATOS REGIONAIS | 1170-1388 | 31.1–31.9.4 | 4200
+31 | 31 CAMPEONATOS REGIONAIS | 1170-1388 | 31.1–31.9.4 | 4150
 32 | 32 CAMPEONATOS ESTADUAIS | 1389-1422 | 32.1–32.4.4 | 950
 33 | 33 CAMPEONATOS MUNICIPAIS | 1423-1449 | 33.1–33.6.3 | 950
 34 | 34 COMPETIÇÕES DE REVEZAMENTO DE EQUIPES | 1450-1545 | 34.1–34.20 | 2550
