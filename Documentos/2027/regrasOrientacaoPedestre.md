@@ -16,7 +16,7 @@ As *ROP 2027* foram cuidadosamente estruturadas para facilitar o acesso às info
 
 Desejamos que esta temporada seja marcada por grandes conquistas, aprendizados e momentos inesquecíveis. Que, ao final de 2027, possamos celebrar juntos os frutos do esforço coletivo, enfrentando os desafios com coragem, sabedoria e espírito esportivo.
 
-A CBO permanece de portas abertas para sugestões e críticas construtivas. Juntos, construiremos uma Orientação cada vez mais forte, inclusiva e representativa de todo o Brasil — do norte ao sul, do leste ao oeste — promovendo a integração nacional por meio do esporte que nos une. Avante, orientistas!
+A CBO permanece de portas abertas para sugestões e críticas construtivas. Juntos, construiremos uma Orientação cada vez mais forte, inclusiva e representativa de todo o Brasil — de norte a sul, de leste a oeste — promovendo a integração nacional por meio do esporte que nos une. Avante, orientistas!
 
 Que 2027 seja um marco de superação e conquistas! 
 
@@ -24,7 +24,7 @@ Que 2027 seja um marco de superação e conquistas!
 
 ## Índice
 
-### CAPÍTULO I - REGRAS GERAIS
+### CAPÍTULO I - REGRAS DE ORIENTAÇÃO PEDESTRE DA CBO (ROP)
 
 01. [Definições](#1-DEFINIÇÕES)
 
@@ -66,15 +66,7 @@ Que 2027 seja um marco de superação e conquistas!
 
 20. Premiação
 
-21. Ranking Nacional de Atletas  
-    1. Considerações gerais  
-    2. Ranking Nacional de atletas, categorias Elite  
-    3. Ranking Nacional de atletas, categorias “A” e “B”  
-    4. Provas municipais  
-    5. Provas estaduais  
-    6. Provas regionais  
-    7. Provas nacionais  
-    8. Representações  
+21. Ranking Nacional de Atletas
 
 22. Ranking Nacional de Clubes e Federações
 
@@ -90,19 +82,11 @@ Que 2027 seja um marco de superação e conquistas!
 
 27. Calendário
 
-28. Campeonato Brasileiro de Orientação (CAMBOR)  
-  1. Formato da competição  
-  2. Categorias  
-  3. Critérios de classificação  
-  4. Premiação  
-  5. Revezamento de clubes  
-29. Campeonato Brasileiro de Orientação Sprint (CAMBOS)  
-  1. Formato da competição  
-  2. Categorias  
-  3. Critérios de classificação  
-  4. Premiação
+28. Campeonato Brasileiro de Orientação (CAMBOR)
 
-30. Campeonato Brasileiro de TrailO (CamBraTO)
+29. Campeonato Brasileiro de Orientação Sprint (CAMBOS)
+
+30. Campeonato Brasileiro de TrailO (CAMBRATO)
 
 31. Campeonatos Regionais
 
@@ -133,26 +117,9 @@ Que 2027 seja um marco de superação e conquistas!
 - **Apêndice 6** – Sistema de ranking nacional Elite  
 - **Apêndice 7** – Mídia, publicidade e patrocínio  
 - **Apêndice 8** – Medalhas e Diploma Evento IOF WRE CBO  
-- **Apêndice 9** – Campeonato Brasileiro de TrailO – CamBraTO  
+- **Apêndice 9** – Campeonato Brasileiro de TrailO – CAMBRATO  
 
-## ANEXOS  
-- **Anexo A** – Dispositivo de partida (modelo) 108  
-- **Anexo B** – Dispositivo de chegada (modelo) 109  
-- **Anexo C** – Arena do Revezamento (modelo) 110  
-- **Anexo D** – Formulário de reclamação 111  
-- **Anexo E** – Formulário de protesto 112  
-- **Anexo F** – Formulário de candidatura 113  
-- **Anexo G** – Graus de dificuldades (Percursos) 117  
-- **Anexo H** – Súmula de partida 118  
-- **Anexo I** – Súmula de chegada 120  
-- **Anexo J** – Súmula de revezamento 130  
-- **Anexo K** – Formulário de Autorização para Uso de Propriedade 136  
-- **Anexo L** – Plano Desportivo Anual 138  
-- **Anexo M** – Etiqueta de Identificação de Pontos de Controle (modelo) 139  
-- **Anexo N** – Autorização para menores de idade 140  
-- **Anexo O** – Resumo das alterações realizadas (ROP 2027) 141  
-
-## CAPITULO I – REGRAS GERAIS
+## CAPÍTULO I – REGRAS DE ORIENTAÇÃO PEDESTRE (ROP)
 
 ### 1 DEFINIÇÕES {#1-DEFINIÇÕES}
 
@@ -160,7 +127,7 @@ Que 2027 seja um marco de superação e conquistas!
 
 **1.2** Em um percurso com partida intervalada, os competidores navegam no terreno de forma independente.
 
-**1.3** Em percurso com partida em massa ou partida em perseguição, os competidores podem navegar em estreita proximidade um com o outro, mas o formato dos percursos requer navegação independente.
+**1.3** Em percursos com partida em massa ou partida em perseguição, os competidores podem navegar em estreita proximidade um com o outro, mas o formato dos percursos requer navegação independente.
 
 **1.4** O termo competidor significa um indivíduo de qualquer sexo ou um grupo de indivíduos, conforme o caso.
 
@@ -169,7 +136,7 @@ Que 2027 seja um marco de superação e conquistas!
 **1.5.1** O modo de deslocamento:
 - Orientação Pedestre;  
 - Orientação em Bicicleta;  
-- Orientação de Trail-O;  
+- Orientação de TrailO;  
 - Orientação em Esqui; e  
 - Outros tipos, desde que não usem motor ou qualquer meio que polua ou cause prejuízo ao meio ambiente, salvo o caso da cadeira de rodas para deficientes.
 
@@ -184,9 +151,9 @@ Que 2027 seja um marco de superação e conquistas!
 
 **1.5.4** O modo de determinar o resultado de competição:  
 - Único percurso (o resultado de um único percurso é o resultado final da competição);  
-- Vários percursos (os resultados combinados de dois ou mais percursos seguidos durante um dia ou vários dias, formam o resultado final da competição); e  
-- Percurso de qualificação (os competidores qualificam-se para um percurso final que será disputado em duas ou mais categorias, sendo que o resultado da competição é o do percurso final); e  
-- *Knock-out Sprint* (ocorrem uma ou mais baterias com partida intervalada para se qualificar para a seção knock-out. Na seção knock-out ocorrem um ou mais rounds com várias baterias paralelas com partida em massa onde os vencedores se classificam para o próximo round. Ao final, ocorre uma prova com partida em massa para determinar o vencedor.
+- Vários percursos (os resultados combinados de dois ou mais percursos seguidos durante um dia ou vários dias, formam o resultado final da competição);  
+- Percurso de qualificação (os competidores qualificam-se para um percurso final que será disputado em duas ou mais categorias, sendo que o resultado da competição é o do percurso final);  
+- *Knock-out Sprint* (ocorrem uma ou mais baterias com partida intervalada para se qualificar para a seção knock-out. Na seção knock-out ocorrem um ou mais rounds com várias baterias paralelas com partida em massa onde os vencedores se classificam para o próximo round. Ao final, ocorre uma prova com partida em massa para determinar o vencedor).
 
 **1.5.5** A ordem na qual os controles serão visitados:
 - Em ordem específica (a ordem é estabelecida no mapa); e  
@@ -206,7 +173,7 @@ Que 2027 seja um marco de superação e conquistas!
 
 **2.1.2** IDADE: sem limites.
 
-**2.1.3** GRAUS DE DIFICULDADES: “E” Elite; “A” Muito Difícil; e “B” Difícil.
+**2.1.3** GRAUS DE DIFICULDADES: “E” ELITE; “A” Muito Difícil; e “B” Difícil.
 
 |**Categorias CBO (aglutinadas)**|**Categorias Homens (H)**|**Categorias Damas (D)**|**Graus de dificuldade**|**Idades limites**|
 |:---|:---:|:---:|:---:|:---|
@@ -240,11 +207,11 @@ Que 2027 seja um marco de superação e conquistas!
 
 **2.1.8** Devido à recente extinção das categorias “N” (Novatos) nos eventos nacionais e regionais, compete às federações criarem CATEGORIAS ESPECIAIS próprias com este grau de dificuldade (por exemplo: duplas, acompanhados, estudantes, clínicas de iniciação, entre outras), para serem disputadas exclusivamente nos eventos estaduais e municipais. Essa medida visa integrar públicos específicos de atletas iniciantes, atendendo às necessidades e peculiaridades de cada região. A CBO incentiva e apoia esta iniciativa, por considerá-la uma excelente estratégia para atrair novos praticantes para a modalidade.
 
-**2.1.9** A CBO alerta às Federações e Clubes que, a responsabilidade pela integridade física de todos os participantes de um evento oficial, é dos organizadores, conforme descrito nas regras 6.8 e 6.9 ROP/CBO. Assim sendo, recomenda que todos os atletas inscritos nas CATEGORIAS ESPECIAIS sejam segurados isoladamente para participar dos eventos estaduais e municipais, ou que sejam filiados temporariamente à CBO conforme descrito na regra 6.1.3, pois desta forma estarão cobertos pelo Seguro CBO.
+**2.1.9** A CBO alerta às Federações e Clubes que a responsabilidade pela integridade física de todos os participantes de um evento oficial é dos organizadores, conforme descrito nas regras 6.8 e 6.9 ROP. Assim sendo, recomenda que todos os atletas inscritos nas CATEGORIAS ESPECIAIS sejam segurados isoladamente para participar dos eventos estaduais e municipais, ou que sejam filiados temporariamente à CBO conforme descrito na regra 6.13, pois desta forma estarão cobertos pelo Seguro CBO.
 
 **2.2** Os competidores com 20 anos ou menos pertencem a cada categoria até o fim do ano calendário em que atingem a idade determinada. Eles têm o direito de competir nas categorias de maior idade até e incluindo a 21.
 
-> “**Exemplificando a regra 2.2:** referente as categorias 10, 12, 14, 16, 18 e 20, com os limites estabelecidos **de 2 em 2 anos**. Elas são definidas pelo limite **superior** das faixas etárias, como por exemplo: a categoria 14 é formada por atletas com 13 e 14 anos de idade ou menos, sendo que o atleta de 14 anos já está no limite estabelecido para esta categoria no ano calendário. O ano que este mesmo atleta faz 15 anos já é outro calendário e o limite para esta idade agora passa a ser 16 anos, e assim sucessivamente. Eles ainda têm o direito de competir nas categorias de maior idade até e incluindo a 21, se quiserem e acharem que têm condições físicas e técnicas para isso”.
+> “**Exemplificando a regra 2.2:** referente as categorias 12, 14, 16, 18 e 20, com os limites estabelecidos **de 2 em 2 anos**. Elas são definidas pelo limite **superior** das faixas etárias, como por exemplo: a categoria 14 é formada por atletas com 13 e 14 anos de idade ou menos, sendo que o atleta de 14 anos já está no limite estabelecido para esta categoria no ano calendário. O ano que este mesmo atleta faz 15 anos já é outro calendário e o limite para esta idade agora passa a ser 16 anos, e assim sucessivamente. Eles ainda têm o direito de competir nas categorias de maior idade até e incluindo a 21, se quiserem e acharem que têm condições físicas e técnicas para isso”.
 
 **2.3** Competidores com idade de 21 anos ou mais, pertencem a cada categoria a partir do início do ano calendário em que atingem a idade determinada. Eles têm o direito de competir nas categorias mais jovens, até e incluindo a 21.
 
@@ -252,7 +219,7 @@ Que 2027 seja um marco de superação e conquistas!
 
 **2.4** O Grau de Dificuldade ELITE (E) somente será atribuído para as categorias **H/D 21**.
 
-**2.4.1** A categoria Elite é uma categoria especial, restrita a um número limitado de competidores, considerados como atletas de alto rendimento, ranqueados pelo sistema de classificação da CBO. A CBO poderá restringir atletas que não tenham condições técnicas e/ou físicas adequadas de disputarem as categorias Elite.
+**2.4.1** A categoria ELITE é uma categoria especial, restrita a um número limitado de competidores, considerados como atletas de alto rendimento, ranqueados pelo sistema de classificação da CBO. A CBO reserva-se o direito de restringir a participação de atletas nas categorias ELITE quando estes não apresentarem condições técnicas e/ou físicas compatíveis com as exigências dessas categorias.
 
 **2.4.2** O atleta somente poderá participar de uma categoria com grau de dificuldade "E" se obtiver classificação, em qualquer colocação, no ranking nacional do ano anterior em uma categoria com grau de dificuldade “A”.
 
@@ -262,14 +229,14 @@ Que 2027 seja um marco de superação e conquistas!
 
 **2.7** Todos os atletas enquadrados no item acima, que não desejarem ascender de categoria, deverão expressar sua vontade por escrito à CBO, por meio de seu clube e federação, sendo analisada sua situação. A CBO analisará cada caso em particular e se reserva ao direito de aceitar ou recusar a solicitação.
 
-**2.8** Nenhum atleta poderá regredir seu grau de dificuldade de “A” para “B”, sem solicitar formalmente autorização para a Comissão Técnica da CBO, relatando por escrito o motivo que justifique esta alteração, anexando documentos que ratifiquem esta necessidade (por exemplo: recomendações médicas e restrições físicas), a qual irá analisar as peculiaridades específicas de cada caso e aprovar ou negar a solicitação.
+**2.8** Nenhum atleta poderá regredir seu grau de dificuldade de “A” para “B”, sem solicitar formalmente autorização para a COMISSÃO TÉCNICA da CBO, relatando por escrito o motivo que justifique esta alteração, anexando documentos que ratifiquem esta necessidade (por exemplo: recomendações médicas e restrições físicas), a qual analisará as peculiaridades específicas de cada caso e aprovar ou negar a solicitação.
 
-**2.9** No caso das categorias H/D21E, a Comissão Técnica da CBO poderá rebaixar automaticamente para as categorias H/D21A, os atletas que não apresentarem a suficiência técnica mínima necessária para permanecer nestas categorias, ou ainda, por ingressar nas categorias Master (acima de 35 anos).
+**2.9** No caso das categorias H/D21E, a COMISSÃO TÉCNICA da CBO poderá rebaixar automaticamente para as categorias H/D21A, os atletas que não apresentarem a suficiência técnica mínima necessária para permanecer nestas categorias, ou ainda, por ingressar nas categorias MASTER (acima de 35 anos).
 
 **2.10** É responsabilidade de todos (dirigentes, técnicos, responsáveis e atletas) a adequada distribuição/inscrição dos atletas nas categorias corretas, respeitadas suas condições físicas e técnicas, obedecendo ao previsto nas regras 2.2 a 2.9.
 
 **2.11** O atleta que competir em categoria fora dos limites de idades permitidos pelas regras *2.2* e *2.3*, terá os seus pontos desconsiderados para fins de cômputo no ranking da CBO e outros processos seletivos.
->Obs: As normas delineadas nas regras de 2.2 a 2.11, visam o aperfeiçoamento de nossos atletas, conduzindo-os a uma evolução progressiva dentro do esporte, buscando de forma justa atingir a plenitude de suas potencialidades.
+>Obs.: As normas delineadas nas regras de 2.2 a 2.11, visam o aperfeiçoamento de nossos atletas, conduzindo-os a uma evolução progressiva dentro do esporte, buscando de forma justa atingir a plenitude de suas potencialidades.
 
 ### 3 ROTINA DO ATLETA
 
@@ -283,14 +250,14 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **3.3** Estar próximo à partida com alguns minutos de antecedência e manter-se em silêncio.
 
-**3.4** Quando o relógio da partida, que pode ser manual (*), der o sinal do seu minuto de partida, o atleta deverá mostrar o chip para conferência e entrar na área 1 do anexo “A”, para realizar a limpeza e a verificação do chip nas bases descritas com LIMPAR e CHECAR.  
+**3.4** Quando o relógio da partida, que pode ser manual *, der o sinal do seu minuto de partida, o atleta deverá mostrar o chip para conferência e entrar na área 1 do anexo “A”, para realizar a limpeza e a verificação do chip nas bases descritas com LIMPAR e CHECAR.  
   * O relógio manual pode ser um placar de 4 algarismos, funcionando três minutos adiantados, e o sinal pode ser um silvo de apito ou qualquer outro sinal sonoro escolhido pela organização.
 
-**3.4.1** Após entrar na área 1 do anexo “A”, o atleta se responsabiliza que todos os seus dados estão de acordo com o item 3.1.1.
+**3.4.1** Ao ingressar na Área 1 do Anexo A, o atleta assume a responsabilidade por verificar e assegurar que todos os seus dados estejam em conformidade com o disposto no item 3.1.1.
 
-**3.4.2** É obrigação do atleta a realização correta dos procedimentos de limpeza e checagem do seu chip antes de sua partida, sendo que a não execução desses procedimentos acarretará a desclassificação do atleta. Se o atleta perceber que seu chip apresentou falha, durante a execução dos procedimentos, o mesmo deverá acionar o controlador de partida, informando o ocorrido, o qual realizará a troca do chip.
+**3.4.2** É responsabilidade do atleta realizar corretamente os procedimentos de limpeza e checagem do chip antes de sua partida. O não cumprimento desses procedimentos acarretará a desclassificação do atleta. Caso identifique qualquer falha no funcionamento do chip durante os procedimentos de checagem, o atleta deverá comunicar imediatamente o fato ao controlador de partida, a quem caberá providenciar a substituição do equipamento.
 
-**3.4.3** Caso seja necessária a substituição do chip, o atleta não sofrerá penalização no tempo. Caso a troca não seja realizada até o momento da partida (estágio 3), o competidor será realocado para um intervalo vago em sua categoria ou, em último recurso, partirá logo após último atleta do mesmo percurso.
+**3.4.3** Caso seja necessária a substituição do chip, o atleta não sofrerá qualquer penalização em seu tempo de prova em decorrência dessa substituição. Se a troca não for concluída até o momento da partida (Estágio 3), o competidor será realocado para um intervalo de partida vago em sua categoria. Na impossibilidade dessa realocação, como última alternativa, deverá partir imediatamente após o último atleta de sua categoria no mesmo percurso.
 
 **3.4.4** Por questões de segurança, é recomendado que pessoas idosas, pessoas que tenham algum tipo de dificuldade de locomoção e pessoas surdas, portem consigo um apito, para a execução de seu percurso, a ser usado em caso de emergências. A aquisição deste equipamento é de responsabilidade dos atletas.
 
@@ -312,11 +279,11 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **3.12** O atleta que não concluir a prova deverá reportar-se à equipe de chegada/apuração para informar sua desistência e entregar o mapa, caso estejam recolhendo.
 
-**3.13** O orientista que perder seu horário de partida deve se apresentar ao controlador de partida, informar seu atraso e aguardar orientações, se posicionando no local determinado para os atrasados (funil, corredor, etc). O controlador de partida anotará na súmula de partida (Anexo “H”) o horário que o atleta se apresentou e determinará um novo horário de partida que não interfira no intervalo de tempo dos demais atletas de sua categoria. O tempo que chegou atrasado será somado no seu tempo de percurso.
+**3.13** O orientista que perder seu horário de partida deve se apresentar ao controlador de partida, informar seu atraso e aguardar orientações, se posicionando no local determinado para os atrasados (funil, corredor, etc.). O controlador de partida anotará na súmula de partida (Anexo “H”) o horário que o atleta se apresentou e determinará um novo horário de partida que não interfira no intervalo de tempo dos demais atletas de sua categoria. O tempo que chegou atrasado será somado no seu tempo de percurso.
 
 **3.14** O atleta só terá direito de partir em outro horário se o erro for cometido pela comissão organizadora.
 
-**3.15** O competidor é responsável por apanhar o mapa certo. A categoria será indicada no mapa, para que seja visível ao competidor antes da partida. O atleta que perder o mapa ou apanhar o mapa errado, poderá retornar à partida e solicitar outro mapa, retornando ao seu percurso imediatamente, sem interrupção ou reinicio da contagem do seu tempo.
+**3.15** O competidor é responsável por apanhar o mapa certo. A categoria será indicada no mapa, para que seja visível ao competidor antes da partida. O atleta que perder o mapa ou apanhar o mapa errado, poderá retornar à partida e solicitar outro mapa, retornando ao seu percurso imediatamente, sem interrupção ou reinício da contagem do seu tempo.
 
 **3.16** O atleta que perder o chip e opte por continuar a prova, deve retornar à partida e solicitar outro chip, limpar/checar e seguir a rotina 3.7 em diante, caso haja chip disponível. No entanto, a contagem do seu tempo não será interrompida, sendo registrado o horário na súmula do controlador de partida. Os custos decorrentes de aluguel ou disponibilidade de outro chip, bem como referente ao extravio, caso este seja locado, devem ser verificados entre atleta e organização.
 
@@ -367,7 +334,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 **5.1.1** O *boletim nº 1* (informações preliminares) deverá ser divulgado *até 12 meses* antes do evento, e deverá conter as seguintes informações:
 
 > **a.** O organizador e os nomes dos diretor(es) e árbitro(s) do evento;  
-> **b.** Endereço, número do telefone/eMail para as informações;  
+> **b.** Endereço, número do telefone/e-mail para as informações;  
 > **c.** Local do evento;  
 > **d.** Datas e tipos de competições;  
 > **e.** Categorias e quaisquer restrições na participação;  
@@ -420,61 +387,63 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 ### 6 INSCRIÇÃO/REGISTRO
 
-**6.1** As inscrições de todos os eventos oficiais da CBO deverão ser realizadas pelo SISCBO, por meio de uma página do evento, onde estarão disponíveis boletins, resultados e todas as informações inerentes a competição.
->Obs: tal solicitação visa se ter um único lugar com todas as informações, bancos de dados dos eventos, resultados, controles de categorias, controles estatísticos, financeiros, seguro atleta, etc. Com a atualização da ferramenta SISCBO será possível a disponibilidade de todos esses dados de forma fácil.
+**6.1** As inscrições de todos os eventos oficiais da CBO deverão ser realizadas pelo SISCBO, por meio de uma página do evento, na qual estarão disponíveis boletins, resultados e todas as informações inerentes à competição.
+>Obs.: Essa exigência visa reunir em um só lugar todas as informações, bancos de dados dos eventos, resultados, controles de categorias, controles estatísticos, financeiros, seguro atleta etc. Com a atualização da ferramenta SISCBO, todos esses dados ficarão disponíveis de forma simples.
 
-**6.2** Mesmo após o encerramento do último prazo de inscrição, o Organizador do Evento poderá, mediante análise de viabilidade técnica e operacional, aceitar inscrições realizadas posteriormente, observando as seguintes condições:
+**6.2** Mesmo após o encerramento do último prazo de inscrição, o Organizador do Evento poderá, mediante análise de viabilidade técnica e operacional, aceitar inscrições tardias, observadas as seguintes condições:
 
-**6.2.1** Antes da divulgação das listas de partidas esta decisão fica a critério do Organizador, podendo consultar o Árbitro do Evento, caso entenda ser necessário por garantia.
+**6.2.1** Antes da divulgação das listas de partidas esta decisão fica a critério do Organizador, podendo consultar o Árbitro do Evento, se julgar necessário.
 
-**6.2.2** Após a divulgação das listas de partidas, somente poderá aceitar novas inscrições mediante autorização do Árbitro do Evento.
+**6.2.2** Após a divulgação das listas de partidas, o Organizador somente poderá aceitar novas inscrições mediante autorização do Árbitro do Evento.
 
-**6.2.3** Em ambos os casos anteriores, se for o caso, o Organizador reserva-se ao direito de cobrar um valor maior destas inscrições, independentemente do valor divulgado no último prazo nos boletins do evento.
+**6.2.3** Em ambos os casos, o Organizador poderá cobrar valor superior ao divulgado, para o último prazo, nos boletins do evento.
 
 **6.3** Um competidor só pode ser inscrito em uma única categoria em qualquer competição.
 
-**6.4** O organizador pode excluir da ordem de partida os competidores que não pagaram a taxa de inscrição, bem como não entabularam qualquer acordo acerca do pagamento.
+**6.4** O organizador pode excluir da ordem de partida os competidores que não pagaram a taxa de inscrição nem acordaram forma de pagamento.
 
-**6.5** Um competidor somente poderá ser substituído por outro, se for solicitado e esteja dentro dos prazos estipulados pelo organizador, conforme publicado no Boletim do evento (Regra *5.1.2* letras “o” e “p”). Se a transferência de inscrições for prevista pelo organizador, esta deverá ser solicitada pela pessoa a ser substituída à Secretaria do evento, devendo ser aprovada pelo árbitro.
+**6.5** Um competidor somente poderá ser substituído por outro se solicitado dentro dos prazos estipulados pelo organizador, conforme publicado no Boletim do evento (Regra *5.1.2* letras “o” e “p”). Se a transferência de inscrições for prevista pelo organizador, esta deverá ser solicitada pela pessoa a ser substituída à Secretaria do evento, devendo ser aprovada pelo árbitro.
 
-**6.6** Ao se inscreverem para participar de um evento de orientação, os atletas ou seus responsáveis legais obrigatoriamente *DECLARAM* que são responsáveis pelos riscos, problemas físicos ou fisiológicos que porventura venham a sofrer durante os deslocamentos, área de concentração bem como a execução dos percursos, isentando os responsáveis pelas áreas, promotores e organizadores do evento de qualquer responsabilidade decorrente de acidentes ou incidentes que venham a ocorrer antes, durante e ou após as competições do evento. Também **ATESTAM** que se encontram em perfeitas condições físicas e médicas para competir regularmente no evento. O seguro contra acidentes pessoais é de responsabilidade do atleta ou clube/entidade ao qual é filiado.
+**6.6** Ao se inscreverem para participar de um evento de orientação, os atletas ou seus responsáveis legais obrigatoriamente *declaram* que são responsáveis pelos riscos, problemas físicos ou fisiológicos que porventura venham a sofrer durante os deslocamentos, área de concentração, bem como a execução dos percursos, isentando os responsáveis pelas áreas, promotores e organizadores do evento de qualquer responsabilidade decorrente de acidentes ou incidentes que venham a ocorrer antes, durante e/ou após as competições do evento. Também **atestam** que se encontram em perfeitas condições físicas e médicas para competir regularmente no evento. O seguro contra acidentes pessoais é de responsabilidade do atleta ou clube/entidade ao qual é filiado.
 
-**6.6.1** Anualmente, a CBO com apoio das Federações, irá firmar contrato com seguradora para adquirir apólice de seguro individual a todos os *atletas filiados*, inclusive *filiação temporária vigente*. O Controle da validade deste seguro será feita pelo Secretário Geral da CBO, sendo que sua vigência se inicia no primeiro evento oficial em que o atleta se inscrever (Evento oficial da CBO é todo aquele que está previsto na regra 24 ROP/CBO). Vale ressaltar que eventos oficiais não realizados pelo SISCBO, estão em desacordo com as regras e não estarão cobertos pelo seguro.
+**6.6.1** Anualmente, a CBO com apoio das Federações, firmará contrato com seguradora para adquirir apólice de seguro individual a todos os *atletas filiados*, inclusive *filiação temporária vigente*. O controle da validade deste seguro será feito pelo Secretário Geral da CBO, sendo que sua vigência se inicia no primeiro evento oficial em que o atleta se inscrever (Evento oficial da CBO é todo aquele que está previsto na regra 24). Eventos oficiais não realizados pelo SISCBO estão em desacordo com as regras e não estarão cobertos pelo seguro.
 
-**6.7** Nos *Eventos Nacionais e Regionais*, somente serão aceitas as inscrições e participações de *atletas filiados*, ou com *filiação temporária vigente*. Essa medida é necessária para assegurar que todos os atletas estejam cobertos pelo seguro Individual da CBO.
+**6.7** Nos *Eventos Nacionais e Regionais*, somente serão aceitas as inscrições e participações de *atletas filiados*, ou com *filiação temporária vigente*. Essa medida é necessária para assegurar que todos os atletas estejam cobertos pelo seguro individual da CBO.
 
-**6.8** Nos *Eventos Estaduais e Municipais*, o organizador é responsável por adquirir apólice de seguro individual para todos os atletas não filiados que sejam por ele autorizados a se inscrever nestes eventos, por serem *considerados eventos oficiais da CBO* (Regra 24 ROP/CBO).
+**6.8** Nos *Eventos Estaduais e Municipais*, o organizador é responsável por adquirir apólice de seguro individual para todos os atletas não filiados que sejam por ele autorizados a se inscrever nestes eventos, por serem *considerados eventos oficiais da CBO* (Regra 24).
 
-**6.9** O organizador de *qualquer evento oficial da CBO* está ciente e assume que, em caso de não cumprimento do prescrito nos itens 6.7 e 6.8, terá total responsabilidade em caso de acidente com atleta não filiado.
+**6.9** O organizador de *qualquer evento oficial da CBO* está ciente e assume que, em caso de não cumprimento do disposto nos itens 6.7 e 6.8, responderá integralmente por acidente com atleta não filiado.
 
-**6.10** O atleta inscrito em um evento oficial, seja ele brasileiro ou estrangeiro, com filiação temporária, terá direito à premiação ofertada no evento, mas não terá direito à participação em quaisquer tipos de ranking, devendo ser excluídos quando do envio dos resultados à CBO, com a classificação reposicionada.
+**6.10** O atleta inscrito em um evento oficial, seja ele brasileiro ou estrangeiro, com filiação temporária, terá direito à premiação ofertada no evento, mas não terá direito à participação em quaisquer tipos de ranking, devendo ser excluído no envio dos resultados à CBO, com a classificação reposicionada.
 
-**6.11** Atletas estrangeiros, filiados ou não, que competirem nas categorias Elite em eventos válidos para o ranking mundial da IOF (WRE) terão seus resultados validados e enviados à IOF normalmente, desde que também constem como inscritos no IOF EVENTOR. Os seus nomes não serão incluídos no ranking nacional, porém as suas posições nos resultados dos eventos que participarem, permanecerão válidas e não serão removidas para a confecção do ranking das categorias Elite da CBO.
+**6.11** Atletas estrangeiros, filiados ou não, que competirem nas categorias ELITE em eventos válidos para o ranking mundial da IOF (WRE) terão seus resultados validados e enviados à IOF normalmente, desde que também constem como inscritos no IOF EVENTOR. Os seus nomes não serão incluídos no ranking nacional, porém as suas posições nos resultados dos eventos que participarem, permanecerão válidas e não serão removidas para a confecção do ranking das categorias ELITE da CBO.
 
-**6.12** Atletas estrangeiros, filiados ou não, que competirem nas demais categorias, inclusive a categoria Elite nos eventos que **não** são WRE, **não** terão seus resultados validados para fins de Ranking Nacional da CBO. Receberão a premiação equivalente à sua classificação conquistada no evento e, posteriormente, os seus nomes devem ser removidos do resultado final, bem como as suas posições reajustadas para a confecção do Ranking da CBO, **de forma que somente brasileiros elegíveis para representar o Brasil perante a IOF, façam parte deste ranking atletas**.
+**6.12** Atletas estrangeiros, filiados ou não, que competirem nas demais categorias, inclusive a categoria Elite nos eventos que **não** são WRE, **não** terão seus resultados validados para fins de Ranking Nacional da CBO. Receberão a premiação equivalente à sua classificação conquistada no evento e, posteriormente, os seus nomes devem ser removidos do resultado final, bem como as suas posições reajustadas para a confecção do Ranking da CBO, **de forma que somente brasileiros elegíveis para representar o Brasil perante a IOF, façam parte deste ranking**.
 
-**6.13** As filiações temporárias na Confederação Brasileira de Orientação seguirão conforme:
+**6.13** As filiações temporárias na CBO seguirão as seguintes regras:
 
 > **a.** toda e qualquer filiação temporária será realizada exclusivamente por meio do Sistema de Gerenciamento da CBO (SISCBO);  
-> **b.** a filiação temporária deverá informar no mínimo os seguintes dados: nome completo, CPF, data de nascimento, nome da mãe ou responsável se menor de idade, clube, federação, categoria, eMail e telefone;  
-> **c.** a filiação temporária terá validade de 180 dias (6 meses), a contar da data de registro. Vencida as condições definidas neste item, a filiação perderá a validade e não será permitida nova filiação temporária;  
-> **d.** a inscrição para participantes brasileiros com filiação temporária será permitida somente nas categorias ESPECIAIS (no caso dos eventos estaduais e municipais de acordo com o descrito na regra 32.3.2) e “B”. As categorias “A” e “E” são exclusivas para atletas filiados efetivamente e ou estrangeiros;  
-> **e.** atletas de outros países não precisam fazer a 1.2 e podem competir nas categorias por eles escolhidas.  
+> **b.** a filiação temporária deverá informar no mínimo os seguintes dados: nome completo, CPF, data de nascimento, nome da mãe ou responsável se menor de idade, clube, federação, categoria, e-mail e telefone;  
+> **c.** a filiação temporária terá validade de 180 dias (6 meses), a contar da data de registro. Vencidas as condições definidas neste item, a filiação perderá a validade e não será permitida nova filiação temporária;  
+> **d.** a inscrição para participantes brasileiros com filiação temporária será permitida somente nas categorias ESPECIAIS (no caso dos eventos estaduais e municipais de acordo com o descrito na regra 32.3.2) e “B”. As categorias “A” e “E” são exclusivas para atletas filiados efetivamente e/ou estrangeiros;  
+> **e.** atletas de outros países não precisam realizar a filiação temporária e podem competir nas categorias por eles escolhidas.  
 **6.14** O atleta, ao se inscrever em um evento de Orientação, autoriza o uso de suas imagens para fins de divulgação e promoção do esporte.
 
 **6.15** Os menores de 18 anos de idade só poderão participar de competições oficiais da CBO, após a apresentação de autorização dos pais ou responsável legal, conforme **Anexo N**.
 
->**Obs:** a autorização se faz necessária, para que se tenha um controle sobre a participação de atletas menores de idade, grupo que demanda atenção redobrada nas questões de segurança e orientações constantes. A referida autorização será necessária no ato da inscrição. Se recomenda que todos os Clubes tenham um arquivo e controle de todas as autorizações de seus atletas.
+>**Obs.:** A autorização é necessária para que haja controle sobre a participação de atletas menores de idade, grupo que demanda atenção redobrada nas questões de segurança e orientações constantes. A referida autorização será necessária no ato da inscrição. Se recomenda que todos os Clubes tenham um arquivo e controle de todas as autorizações de seus atletas.
 
-**6.16** Os **atletas surdos** participam dos eventos de Orientação, sem qualquer distinção, se inscrevendo e competindo dentro das categorias regulares da modalidade. Ao se inscrever no evento, **o atleta surdo deverá informar no campo OBSERVAÇÕES**, no ato da inscrição no SISCBO, ou enviar um e-mail para a organização, informando sua condição, para que o organizador possa oferecer as condições que possibilitem este competidor participar normalmente do evento.
+**6.16** Os **atletas surdos** participam dos eventos de Orientação, sem qualquer distinção, inscrevendo-se e competindo dentro das categorias regulares da modalidade. Ao se inscrever no evento, **o atleta surdo deverá informar no campo OBSERVAÇÕES**, no ato da inscrição no SISCBO, ou enviar um e-mail para a organização, informando sua condição, para que o organizador possa oferecer as condições que possibilitem este competidor participar normalmente do evento.
 
-**6.17** Para as competições realizadas em vários dias, conforme regra 1.5.4, nas quais os resultados combinados de dois ou mais percursos seguidos durante um dia ou vários dias, formam o resultado final da competição, o atleta que deixar de se inscrever em todos os percursos a serem disputados, não será considerado para o cômputo final de sua respectiva categoria. Exemplos: CAMBOR/Regionais (Floresta), os percursos médio e longo; CAMBOS, os 4 (quatro) percursos Sprint.
+**6.17** Nas competições de vários dias (regra 1.5.4), em que os resultados combinados de dois ou mais percursos, realizados em um ou mais dias, formam o resultado final, o atleta que deixar de se inscrever em todos os percursos a serem disputados não será considerado no cômputo final de sua categoria. Exemplos: CAMBOR/Regionais (Floresta), os percursos médio e longo; CAMBOS, os 4 (quatro) percursos Sprint.
 
->**Obs:** a presente Regra visa evitar o cômputo de resultado de atletas que se inscrevem em um único percurso de um evento multi-dia e intencionam concorrer a premiação final da competição, sem disputar todos os percursos que compõem a competição
+>**Obs.:** A presente Regra visa evitar o cômputo de resultado de atletas que se inscrevem em um único percurso de um evento multi-dia e intencionam concorrer à premiação final da competição, sem disputar todos os percursos que compõem a competição.
 
-**6.18** CONSIDERANDO o disposto na Lei nº 14.597/2023 – Lei Geral do Esporte, especialmente os princípios da autonomia das entidades esportivas, da liberdade de participação e da gestão eficiente, *sobre a Filiação de Atletas às Entidades de Prática e Administração do Esporte Orientação, estes deverão estar filiados a uma única entidade, registrada na Confederação Brasileira de Orientação (CBO),sendo que a escolha da entidade de filiação será de livre decisão do atleta.
+**6.18** Considerando o disposto na Lei nº 14.597/2023 – Lei Geral do Esporte, especialmente os princípios da autonomia das entidades esportivas, da liberdade de participação e da gestão eficiente, *sobre a Filiação de Atletas às Entidades de Prática e Administração do Esporte Orientação, os atletas deverão filiar-se a uma única entidade registrada na CBO, de livre escolha do atleta.
 
->**Obs:** a presente Regra visa garantir maior eficiência na gestão dos cadastros de atletas, simplificar os processos de inscrição em eventos e assegurar conformidade com os princípios da Lei Geral do Esporte. A filiação única respeita o direito de escolha do atleta e fortalece a representatividade das entidades filiadas à CBO, promovendo maior transparência e organização no sistema esportivo da orientação. Fica revogada a Portaria Nº 05/2016, de 29 de abril de 2016. Sugere-se que as federações ajustem seus regulamentos de modo que permitam e incentivem a participação de atletas filiados a outras federações e clubes em seus eventos. Essa abertura contribui para o fortalecimento da modalidade, amplia as oportunidades de competição e participação dos atletas em diferentes competições e campeonatos em todas as regiões.
+>**Obs.:** A presente Regra visa garantir maior eficiência na gestão dos cadastros de atletas, simplificar os processos de inscrição em eventos e assegurar conformidade com os princípios da Lei Geral do Esporte. A filiação única respeita o direito de escolha do atleta e fortalece a representatividade das entidades filiadas à CBO, promovendo maior transparência e organização no sistema esportivo da orientação. Fica revogada a Portaria Nº 05/2016, de 29 de abril de 2016.
+>
+>Sugere-se que as federações ajustem seus regulamentos de modo que permitam e incentivem a participação de atletas filiados a outras federações e clubes em seus eventos. Essa abertura contribui para o fortalecimento da modalidade, amplia as oportunidades de competição e participação dos atletas em diferentes competições e campeonatos em todas as regiões.
 
 ### 7 CUSTOS E TRANSPORTE
 
@@ -482,7 +451,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **7.2** O organizador pode cobrar uma taxa de inscrição para cobrir os custos da competição, cujo valor será mantido tão baixo quanto possível, devendo ser aprovado pelo Árbitro da CBO.
 
-**7.3** A critério dos organizadores de eventos, poderá haver desconto na inscrição dos atletas que sejam alunos do Ensino fundamental, médio e superior, filiados à CBO e classificados nas competições do ano anterior, desde que registrados no programa Cad-Único do Governo Federal e possuidores da carteira do ID Jovem (para atletas de 15 a 29 anos). Neste caso, no ato da inscrição, estes atletas deverão, obrigatoriamente, informar o código da carteira ID Jovem, que será validada pelo organizador no site https://idjovem.juventude.gov.br/validarcarteira
+**7.3** A critério dos organizadores de eventos, poderá haver desconto na inscrição dos atletas que sejam alunos do Ensino fundamental, médio e superior, filiados à CBO e classificados nas competições do ano anterior, desde que registrados no programa CADÚNICO do Governo Federal e possuidores da carteira do ID Jovem (para atletas de 15 a 29 anos). Neste caso, no ato da inscrição, estes atletas deverão, obrigatoriamente, informar o código da carteira ID Jovem, que será validada pelo organizador no site https://idjovem.juventude.gov.br/validarcarteira
 
 **7.3.1** Caso o organizador conceda o desconto previsto na regra 7.3:
 
@@ -496,7 +465,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 |---------|--------|--------|--------|-------|--------|
 |R$ 100,00|R$ 50,00 *(neste exemplo 50%)*|R$ 3,00|R$ 53,00|R$ 10,00|R$ 40,00|
 
-**7.4** Cada clube ou competidor individual é responsável para custear as despesas de viagem para o evento, hospedagem, alimentação, e transporte entre o local da acomodação, centro de eventos e locais de competição. Se o uso de transporte oficial para os locais de competição é obrigatório, a taxa de inscrição incluirá estes custos.
+**7.4** Cada clube ou competidor individual é responsável por custear as despesas de viagem para o evento, hospedagem, alimentação, e transporte entre o local da acomodação, centro de eventos e locais de competição. Se o uso de transporte oficial para os locais de competição é obrigatório, a taxa de inscrição incluirá estes custos.
 
 **7.5** Os custos de transporte e alimentação do Árbitro da CBO e assistente(s), indicados, para o local do evento e dele à(s) origem(ns), deverão ser pagos pela CBO nos eventos nacionais e regionais. Os custos locais durante as visitas de controle e os dias do evento serão pagos pelo organizador ou federação do organizador.
 
@@ -516,11 +485,11 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **8.6** Em competições de revezamento, os pontos de controle deverão ser combinados diferentemente para cada equipe, mas todas as equipes correrão o mesmo percurso global.
 
-**8.7** Nas categorias Elite, não poderão haver percursos com traçado comum para homens e mulheres.
+**8.7** Nas categorias Elite, não poderá haver percursos com traçado comum para homens e mulheres.
 
 **8.8** O tempo do percurso para o atleta vencedor deverá ser o seguinte, em minutos:
 
-|**Categorias CBO**|**Categorias (sexo/idade) H / D**|**SPRINT**|**MÉDIO**|**LONGO**|**REVEZAMENTO (total) SPRINT (x4) / x3**|**REVEZAMENTO (total) FLORESTA (x3)**|
+|**Categorias CBO**|**Categorias (sexo/idade) H / D**|**SPRINT**|**MÉDIO**|**LONGO**|**REVEZAMENTO (total)**|**REVEZAMENTO (total)**|
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
 |INFANTIL|H12 / D12|12-15|25-30|40|45-60 / 35-45|75-90|
 |JUVENIL (Estudantil)|H14 / D14, H16 / D16, H18 / D18|12-15|30-35|60|45-60 / 35-45|75-90|
@@ -547,7 +516,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **9.2** A escala do mapa para percursos de *longa distância* será 1:15000 para as categorias H/D21 Elite, 1:10000 ou 1:7500 para as demais categorias, sendo 1:7500 obrigatória para as categorias H/D50 em diante.
 
-**9.2.1** Se aprovado pelo Árbitro, 1:5000 pode ser usado para M/W70 e mais velhos *em Longa e Média Distância*.
+**9.2.1** Se aprovado pelo Árbitro, 1:5000 pode ser usado para H/D70 e mais velhos *em Longa e Média Distância*.
 
 **9.2.2** No Percurso *WRE*, para corridas de *longa distância*, a escala do mapa deve ser 1:15000 ou (se aprovado pelo IOF Event Adviser) 1:10000
 
@@ -555,7 +524,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **9.3.1** No percurso *WRE*, se aprovado pelo Event Adviser, é possível *usar 1:7500 para Distância Média*.
 
-**9.4** A escala do mapa para percursos sprint e revezamento sprint, será 1:4000 ou 1:3000, sendo 1:3000 recomendada para as categorias H/D50 em diante e crianças até 12 anos.
+**9.4** A escala do mapa para percursos sprint e revezamento sprint, será 1:4000 ou 1:3000, sendo 1:3000 a recomendada para as categorias H/D50 em diante e crianças até 12 anos.
 
 **9.4.1** No percurso *WRE*, se aprovado pelo Event Adviser, é possível *usar 1:3000 para Sprint*.
 
@@ -578,9 +547,16 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 > **b.** Logotipo do evento em local isolado e, em posição de destaque no mapa, seguido das seguintes informações, caso não constem no logotipo: o nome do evento, o local (ou região) do mapa e a data/período da competição.
 
-> **c.** Em local de fácil visualização no mapa, deverá ser impresso a escala e a equidistância do mesmo, por duas vezes, sendo uma na região norte e uma na região sul do mapa.
+> **c.** A escala e a equidistância entre as curvas de nível deverão ser impressas em locais de fácil visualização no mapa, em duas posições distintas: uma na região norte e outra na região sul.
 
-> **d.** O(s) nome(s) do(s) mapeador(es), pelo menos duas setas do norte (uma na região norte e uma na região sul do mapa), o(s) programa(s), software(s) e aplicativo(s) utilizado(s) para desenhar o mapa, com a(s) respectiva(s) licença(s), caso estas não sejam livre, o mapa base, instrumentos/equipamentos utilizados, e edições anteriores deste mapa, com respectivo(s) mapeador(es) (se for o caso).
+> **d.** Deverão constar no mapa as seguintes informações:
+>
+> - Nome(s) do(s) mapeador(es);
+> - No mínimo, duas setas indicativas do norte, sendo uma posicionada na região norte e outra na região sul do mapa;
+> - Nome(s) do(s) programa(s), software(s) e aplicativo(s) utilizados na elaboração do mapa, acompanhados das respectivas informações sobre licenciamento, especialmente quando se tratar de licenças não livres;
+> - Identificação do mapa-base utilizado;
+> - Relação dos instrumentos e equipamentos empregados na elaboração do mapa;
+> - Histórico de edições anteriores do mapa, com a identificação do(s) respectivo(s) mapeador(es), quando aplicável.
 
 > **e.** A legenda dos objetos especiais descritos nas *ISOM* e *ISSprOM*.
 
@@ -631,11 +607,11 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **12.9** O prisma deverá ser posicionado de forma que a presença de uma pessoa picotando não ajude significativamente os outros competidores a encontrarem o ponto de controle.
 
-**12.10** Cada ponto de controle será identificado com um número-código que será fixado na base de leitura do equipamento eletrônico ou no suporte do prisma, de forma que o competidor possa ler e identificar rapidamente o mesmo ao visitar o ponto. Os números menores que 31 e os números com dupla interpretação devem ser evitados (*66, 68, 86, 89, 98, 99, 161, 191, 866, 691, 608*). Os números deverão ser impressos em preto sobre branco, com fonte Arial Negrito e com o tamanho variando entre 3 e 10 cm de espessura de 5 a 10 mm, conforme onde for fixado (na base ou no suporte). Se colocados horizontalmente, os códigos devem ser sublinhados caso possam ser confundidos se forem lidos de cabeça para baixo.
+**12.10** Cada ponto de controle deverá ser identificado por um número-código, fixado na base de leitura do equipamento eletrônico ou no suporte do prisma, em posição que permita ao competidor visualizá-lo e identificá-lo rapidamente durante a passagem pelo ponto. Deverão ser evitados números inferiores a 31, bem como aqueles que possam gerar dupla interpretação (*66, 68, 86, 89, 98, 99, 161, 191, 866, 691, 608*). Os números deverão ser impressos em preto sobre branco, com fonte Arial Negrito, altura variando entre 3 e 10 cm e espessura do traço de 5 a 10 mm, conforme onde forem fixados (na base ou no suporte). Se colocados horizontalmente, os códigos devem ser sublinhados caso possam ser confundidos quando lidos de cabeça para baixo.
 
 **12.11** Para cada 50 (cinquenta) competidores que passarem por hora em um ponto de controle, deve ser colocado mais uma base de picotador.
 
-**12.12** Todo o ponto de controle que gere preocupações com a segurança, deverá ser vigiado.
+**12.12** Todo ponto de controle que gere preocupações com a segurança, deverá ser vigiado.
 
 **12.13** Em competições oficiais, o picotador do ponto de controle deve ser fixo.
 
@@ -664,7 +640,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **14.1.2** Em provas de Sprint, poderão ser usados calção e camiseta cavada, exceto quando informado o contrário no boletim do evento.
 
-**14.2** Nas provas nacionais e regionais é obrigatório o uso de um número de identificação do atleta que proporcione sua visualização clara. A utilização, formato e tamanho serão conforme prescrito pela organização e poderá conter a logomarca de patrocinadores. Nas provas estaduais, fica a critério de cada federação o estabelecimento das regras para uso do número de identificação.
+**14.2** Nas provas nacionais e regionais é obrigatório o uso de um número de identificação do atleta que proporcione sua visualização clara. A utilização, formato e tamanho serão conforme prescritos pela organização e poderá conter a logomarca de patrocinadores. Nas provas estaduais, fica a critério de cada federação o estabelecimento das regras para uso do número de identificação.
 
 **14.3** O atleta deve usar traje com motivos relacionados ao esporte de orientação e seus patrocinadores (caso haja).
 
@@ -698,7 +674,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **16.3** O sorteio da ordem de partida será supervisionado pelo Árbitro da CBO, podendo ser público ou privado, bem como ser feito à mão ou por um computador e deverá atender determinações do conselho de arbitragem.
 
-**16.4** Nas categorias *ELITES* a lista de partida de cada evento será realizada pela ordem inversa da classificação no ranking respectivo, conforme “*Apêndice 6 – Ranking Elites*”, exceto:
+**16.4** Nas categorias *ELITES* a lista de partida de cada evento será realizada pela ordem inversa da classificação no ranking respectivo, conforme “*Apêndice 6 – Sistema de ranking nacional Elite*”, exceto:
 
 **16.4.1** quando a lista de partida for definida por resultados de percursos classificatórios;
 
@@ -715,9 +691,9 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 **16.6** Para uma partida com intervalo, que não seja nas finais de uma competição com percurso de qualificação, a ordem de partida na qualificação será feita por sorteio. Nesse caso, o sorteio será feito começando pelos grupos.
 
 **16.7** Em competições com percursos qualificatórios, a ordem de partida deverá ser feita de maneira que cada uma das seguintes exigências seja cumprida:
-- Os competidores que realizam percursos paralelos deverão partir ao mesmo tempo, com a possível exceção das últimas partidas;
-- Os competidores da mesma federação ou clube não poderão partir sucessivamente; e
-- Os competidores da mesma federação ou clube, que ficarem para partir sucessivamente, no final, terão intervalo de partida matematicamente igual aos atletas da mesma federação ou clube a que pertencem.
+> **a.** Os competidores que realizam percursos paralelos deverão partir ao mesmo tempo, com a possível exceção das últimas partidas;  
+> **b.** Os competidores da mesma federação ou clube não poderão partir sucessivamente; e  
+> **c.** Os competidores da mesma federação ou clube, que ficarem para partir sucessivamente, no final, terão intervalo de partida matematicamente igual aos atletas da mesma federação ou clube a que pertencem.
 
 **16.8** Em competições com percurso de qualificação, a ordem de partida das finais será em ordem inversa à da classificação da(s) qualificatórias, onde os melhores classificados partirão por último. Se dois competidores estão na mesma classificação, será feito sorteio para determinar quem será o primeiro a partir.
 
@@ -737,9 +713,9 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 > **§1º** – Considera-se elegível para aplicação desta regra, todas as categorias que atingirem 60 (sessenta) ou mais atletas inscritos.  
 > **§2º** – A Organização do evento, poderá adotar soluções específicas para equilibrar o tempo total de partida destas categorias com as demais, conforme segue:  
-> - Antecipar o horário de partida em relação ao início regulamentar das demais categorias, desde que haja viabilidade técnica e operacional para a organização.  
-> - Reduzir o intervalo de partida regulamentar e, neste caso, acrescentar pelo menos uma dispersão no percurso.  
-> - Outras soluções poderão ser apresentadas, desde que seja mantido a justiça na competição e devidamente aprovada pela CBO.  
+> **a.** Antecipar o horário de partida em relação ao início regulamentar das demais categorias, desde que haja viabilidade técnica e operacional para a organização.  
+> **b.** Reduzir o intervalo de partida regulamentar e, neste caso, acrescentar pelo menos uma dispersão no percurso.  
+> **c.** Outras soluções poderão ser apresentadas, desde que seja mantido a justiça na competição e devidamente aprovada pela CBO.  
 > **§3º** – Sempre que for necessário aplicar o constante desta regra, a Organização do Evento deverá propor a solução escolhida ao Árbitro do Evento, e este, por sua vez, deverá encaminhar o assunto ao Conselho de Arbitragem e à Comissão Técnica da CBO, solicitando um parecer oficial sobre a proposta apresentada ou soluções consideradas compatíveis com a situação iminente.  
 > **§4º** – Esta regra não se aplica em eventos WRE o qual segue rigorosamente as regras originais da IOF.
 
@@ -850,14 +826,14 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 **21.3.2** A base do ranking Nacional busca *estimular a participação dos atletas em todas as esferas dos Eventos Oficiais (Nacional, Regional, Estadual e Municipal)*, reforçando a relevância do Calendário Nacional da CBO como instrumento de desenvolvimento esportivo e validação do desempenho competitivo.
 
 **21.3.3** *O Ranking Nacional de Orientação (RNO)* será composto pelo somatório das melhores pontuações obtidas pelos atletas, entre as provas de floresta, conforme a seguir:
-- 2 (dois) percursos do CamBOr;  
+- 2 (dois) percursos do CAMBOR;  
 - 1 (um) *Evento Regional*. Serão computados os percursos (médio e longo) do Regional em que o atleta somar mais pontos, entre todos os Eventos que ele participou.  
 - Pontuação final de 1 (um) Campeonato Estadual, conforme regras 21.1.3 e 21.1.5; e  
 - Pontuação de Campeonato Municipal, neste caso, será atribuída por participação, conforme descrito na regra 21.4 e seus desdobramentos.
 
 **21.3.4** O *Ranking Nacional Sprint (RNS)* será composto pelo somatório das melhores pontuações obtidas pelos atletas, entre as provas de Sprint, conforme a seguir:  
-- 3 (três) melhores percursos do CamBOS;  
-- 1 (um) percurso do CamBOr;  
+- 3 (três) melhores percursos do CAMBOS;  
+- 1 (um) percurso do CAMBOR;  
 - 1 (um) Evento Regional. Será computado o melhor resultado entre todos os Eventos Regionais que ele participou.  
 - Pontuação final de 1 (um) Campeonato Estadual, conforme regras 21.1.3 e 21.1.5; e  
 - Pontuação de Campeonato Municipal, neste caso, será atribuída por participação, conforme descrito na regra 21.4 e seus desdobramentos.
@@ -888,9 +864,9 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 
 |**Atleta**|**Clubes**|**ES 1ª etapa**|**ES 2ª etapa**|**ES 3ª etapa**|**ES 4ª etapa**|**ES `nª` etapa**|**ES TOTAL**|**Resultado Class./Pontos**|**EM 1ª etapa**|**EM 2ª etapa**|**EM 3ª etapa**|**EM 4ª etapa**|**ES TOTAL**|**Pontos Enviados a CBO**|**Posição Ranking Estadual**|
 |-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|A|X|40|33|37|35|...|145|1º / 40|5|5|5|0|15|55|2º|
-|B|Y|35|32|40|37|...|144|2º / 37|5|5|5|5|20|57|1º|
-|C|Z|37|40|31|33|...|141|3º / 35|5|5|0|0|10|45|3º|
+|A|X|40|33|37|35|n|145|1º / 40|5|5|5|0|15|55|2º|
+|B|Y|35|32|40|37|n|144|2º / 37|5|5|5|5|20|57|1º|
+|C|Z|37|40|31|33|n|141|3º / 35|5|5|0|0|10|45|3º|
 
 - **ES** = *Eventos Estaduais*  
 - **EM** = *Eventos Municipais*
@@ -918,11 +894,11 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 
 >Observação: os demais atletas que forem classificados (acima do 26º lugar) receberão 20 (vinte) pontos.
 
-**21.7.2** No *Campeonato Brasileiro de Orientação (CamBOr)*, o atleta receberá a soma dos pontos conquistados em cada percurso floresta, para o RNO (longo e médio) e o resultado do percurso Sprint, para o RNS, conforme tabela acima.
+**21.7.2** No *Campeonato Brasileiro de Orientação (CAMBOR)*, o atleta receberá a soma dos pontos conquistados em cada percurso floresta, para o RNO (longo e médio) e o resultado do percurso Sprint, para o RNS, conforme tabela acima.
 
-**21.7.3** No *Campeonato Brasileiro de Orientação Sprint* (CamBOS), para o RNS, o atleta levará a soma da pontuação dos três melhores percursos, conforme tabela acima.
+**21.7.3** No *Campeonato Brasileiro de Orientação Sprint* (CAMBOS), para o RNS, o atleta levará a soma da pontuação dos três melhores percursos, conforme tabela acima.
 
-**21.7.4** Os eventos *CamBOr* e *CamBOS* terão sua validade até a realização do evento homônimo.
+**21.7.4** Os eventos *CAMBOR* e *CAMBOS* terão sua validade até a realização do evento homônimo.
 
 #### 21.8 REPRESENTAÇÕES (categorias “A” e “B”)
 
@@ -969,108 +945,39 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 
 **23.13** As demais pessoas envolvidas com o evento, que infringirem qualquer regra, estão sujeitas a uma ação disciplinar.
 
-## CAPITULO II - COMPETIÇÕES
+## CAPÍTULO II – COMPETIÇÕES
 
 ### 24 COMPETIÇÕES OFICIAIS
 
-**24.1.** As competições oficiais da CBO são as seguintes:
+As competições oficiais da CBO são as seguintes:
 
-**24.1.1** Campeonato Brasileiro de Orientação – (CamBOr)  
-- Campeonato Brasileiro de Orientação ELITE – (CamBOr Elite);  
-- Campeonato Brasileiro de Orientação Infantil – (CamBOr Infantil);  
-- Campeonato Brasileiro de Orientação Juvenil – (CamBOr Juvenil);  
-- Campeonato Brasileiro de Orientação Júnior – (CamBOr Júnior);  
-- Campeonato Brasileiro de Orientação Adulto – (CamBOr Adulto);  
-- Campeonato Brasileiro de Orientação Máster – (CamBOr Máster);  
-- Campeonato Brasileiro de Orientação Estudantil – (CamBOr Estudantil);  
-- Campeonato Brasileiro de Orientação Universitário – (CamBOr Universitário).
+**24.1** Campeonato Brasileiro de Orientação – (CAMBOR);
 
-**24.1.2** Campeonato Brasileiro de Orientação Sprint – (CamBOS)  
-- Campeonato Brasileiro de Orientação ELITE – (CamBOS Elite);  
-- Campeonato Brasileiro de Orientação Infantil – (CamBOS Infantil);  
-- Campeonato Brasileiro de Orientação Juvenil – (CamBOS Juvenil);  
-- Campeonato Brasileiro de Orientação Júnior – (CamBOS Júnior);  
-- Campeonato Brasileiro de Orientação Adulto – (CamBOS Adulto);  
-- Campeonato Brasileiro de Orientação Máster – (CamBOS Máster);  
-- Campeonato Brasileiro de Orientação Estudantil – (CamBOS Estudantil);  
-- Campeonato Brasileiro de Orientação Universitário – (CamBOS Universitário).
+**24.2** Campeonato Brasileiro de Orientação Sprint – (CAMBOS);
 
-**24.1.3** Troféu Brasil de Orientação (5 Dias de Orientação do Brasil);
+**24.3** Troféu Brasil de Orientação (5 Dias de Orientação do Brasil);
 
-**24.1.4** Campeonatos Regionais de Orientação (CopaSUL*, TSEO*, TCO* e CopaNE*);  
-- Campeonato Regional de Orientação ELITE – (Regional* Elite);  
-- Campeonato Regional de Orientação Infantil – (Regional* Infantil);  
-- Campeonato Regional de Orientação Juvenil – (Regional* Juvenil);  
-- Campeonato Regional de Orientação Júnior – (Regional* Júnior);  
-- Campeonato Regional de Orientação Adulto – (Regional* Adulto);  
-- Campeonato Regional de Orientação Máster – (Regional* Máster);  
-- Campeonato Regional de Orientação Estudantil – (Regional* Estudantil);  
-- Campeonato Regional de Orientação Universitário – (Regional* Universitário).
+**24.4** Campeonato Brasileiro de Orientação em Bicicleta (CAMBOR MTB-O);
 
-**24.1.5** Campeonatos Estaduais de Orientação.
+**24.5** Campeonato Brasileiro de TrailO (CAMBOR TRAILO);
 
-**24.1.6** Campeonatos Municipais de Orientação.
+**24.6** Campeonatos Regionais de Orientação (COPASUL*, TSEO*, TCO* e COPANE*);
 
-**24.1.7** Campeonato Brasileiro de Orientação em Bicicleta (CamBOr MTB-O);
+**24.7** Campeonatos Estaduais de Orientação.
 
-**24.1.8** Campeonato Brasileiro de Trail-O (CamBraTO);
+**24.8** Campeonatos Municipais de Orientação.
 
-**24.2** Outras competições podem ser propostas à Conferência dos Presidentes das Federações, que decidirá sobre a realização ou não, de todos os eventos para o ano subsequente.
+**24.9** Outras competições podem ser propostas à Conferência dos Presidentes das Federações, que decidirá sobre a realização ou não, de todos os eventos para o ano subsequente.
 
-**24.3** Nenhuma entidade pode realizar competição de Orientação à revelia da CBO.
+**24.10** Nenhuma entidade pode realizar competição de Orientação à revelia da CBO.
 
-**24.4** Os eventos Estaduais e Municipais poderão seguir regulamentos específicos definidos pelas respectivas federações, desde que sejam respeitadas rigorosamente as ROP/CBO.
-
-**24.5** Eventos regionais poderão valer como etapas para os estaduais aos quais fazem parte, desde que esteja acordado entre as federações organizadoras e previsto no regulamento destes eventos.
-
-**24.6** *Eventos estaduais não poderão ser utilizados como etapas válidas para rankings ou classificações de eventos municipais*. Essas competições possuem *natureza distinta*, com diferenças significativas no *grau de competitividade*, no *nível técnico* e no *contexto organizacional*, não sendo possível equipará-las para fins de pontuação ou classificação.
+**24.11** O *5 DIAS DE ORIENTAÇÃO DO BRASIL* e o *CAMBOR MTB-O* não possuem regulamentação específica nesta edição, em razão da ausência de realização regular dessas competições no Calendário Nacional de Eventos da CBO nos últimos anos. Caso esses eventos retornem ao calendário oficial, serão elaboradas regulamentações específicas para cada disciplina.
 
 ### 25 PROGRAMA DO EVENTO
 
 **25.1** Em todas as provas oficiais de Orientação, o *Hino Nacional Brasileiro* será cantado na *Cerimônia de Abertura*.
 
-**25.2** Os eventos de Orientação são culturais, científicos e competitivos, sendo as datas e a programação propostas pelo organizador e aprovadas pela diretoria técnica da CBO, devendo cada evento competitivo obedecer a seguinte programação:
-
-**25.2.1** `Campeonato Brasileiro de Orientação (CamBOr)`
-- É um evento anual, que ocorrerá em etapa única. A etapa deve incluir um percurso de Sprint, um percurso de distância média e um percurso de distância longa, podendo ainda ter um percurso de revezamento.
-- O Campeonato Brasileiro de Orientação será disputado em *três eventos distintos, realizados simultaneamente*, conforme descrito a seguir:
-
-> **a.** **CamBOr Sub 20** O *Campeonato Brasileiro de Orientação Sub 20* será disputado nas seguintes faixas etárias: Infantil, Juvenil (válido para CamBOr Estudantil) e Júnior (válido para o Brasileiro Universitário).
-
-> **b.** **CamBOr 21** O *Campeonato Brasileiro de Orientação 21* será disputado por atletas de qualquer idade, sem nenhuma restrição, nas seguintes faixas etárias: 21 ELITE e Adulto. Para os atletas das categorias HD21E, matriculados em instituições de ensino, com idades até 25 anos, a competição também será válida para o CamBOr Universitário.
-
-> **c.** **CamBOR Máster (35+)** O *Campeonato Brasileiro de Orientação Máster* será disputado por todas as faixas etárias acima de 35 anos de idade (HD 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, ...).
-
-**25.2.2** `Campeonato Brasileiro de Orientação Sprint (CamBOS)`
-- É um evento bianual, realizados nos anos impares, organizado em etapa única com quatro percursos, sendo um no primeiro dia (diurno ou noturno), dois no segundo dia (diurno e/ou noturno) e um percurso final no terceiro dia, pela manhã.
-- O Campeonato Brasileiro de Orientação Sprint será disputado em *três eventos distintos, realizados simultaneamente*, conforme descrito a seguir:
-
-> **a.** **CamBOS Sub 20** O *Campeonato Brasileiro de Orientação Sprint Sub 20* será disputado nas seguintes faixas etárias: Infantil, Juvenil (válido para CamBOS Estudantil) e Júnior (válido para o CamBOS Universitário).
-
-> **b.** **CamBOS 21** O *Campeonato Brasileiro de Orientação Sprint 21* será disputado por atletas de qualquer idade, sem nenhuma restrição, nas seguintes faixas etárias: 21 ELITE e Adulto. Para os atletas das categorias HD21E, matriculados em instituições de ensino, com idades até 25 anos, a competição também será válida para o Brasileiro Universitário.
-
-> **c.** **CamBOS Máster (35+)** O *Campeonato Brasileiro de Orientação Sprint Máster* será disputado por todas as faixas etárias acima de 35 anos de idade (HD 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, ...).
-
-**25.2.3** `Troféu Brasil de Orientação (5 dias de Orientação do Brasil)`
-- É um evento esporádico, organizado em etapa única com cinco percursos, nos formatos Sprint e floresta de média e longa distâncias e será regulamentado de acordo com suas peculiaridades sempre que for realizado.
-
-**25.2.4** `Campeonatos Regionais de Orientação (CopaSUL, TSEO, TCO e CopaNE)`;
-- São (quatro) eventos anuais, que ocorrerão em etapa única. Cada etapa deve incluir um percurso de Sprint, um percurso de distância média e um percurso de distância longa.
-- Os Campeonatos Regionais de Orientação serão disputados em *três eventos distintos, realizados simultaneamente*, conforme descrito a seguir:
-
-> **a.** **Regional Sub 20** Os *Campeonatos Regionais de Orientação Sub 20* serão disputados nas seguintes faixas etárias: Infantil, Juvenil (válido para Regional Estudantil) e Júnior (válido para o Regional Universitário).
-
-> **b.** **Regional 21** Os *Campeonatos Regionais de Orientação 21* será disputado por atletas de qualquer idade, sem nenhuma restrição, nas seguintes faixas etárias: 21 ELITE e Adulto. Para os atletas das categorias HD21E, matriculados em instituições de ensino, com idades até 25 anos, a competição também será válida para o Regional Universitário.
-
-> **c.** **Regional Máster (35+)** O *Campeonato Regional de Orientação Máster* será disputado por todas as faixas etárias acima de 35 anos de idade (HD 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, ...).
-
-**25.2.5** `Campeonatos Estaduais e Municipais de Orientação` São eventos regulamentados pelas Federações e seus respectivos Clubes, de acordo com as peculiaridades e necessidades de cada estado, cumprindo as normas estabelecidas nas ROP/CBO.
-
-**25.2.6** `Brasileiro de Orientação em Bicicleta (MTB-O)`
-- É um evento esporádico, realizado em etapa única com dois percursos, sendo um no primeiro dia e um no segundo dia.
-
-**25.2.7** `Campeonato Brasileiro de Trail-O (CamBraTO)`
-- Consiste em uma prova individual, em etapa única, e será realizado paralelamente ao CamBOr
+**25.2** Os eventos de Orientação são culturais, científicos e competitivos, sendo as datas e a programação propostas pelo organizador e aprovadas pela diretoria técnica da CBO.
 
 ### 26 DISPOSIÇÕES GERAIS
 
@@ -1087,29 +994,29 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 |**Evento**|**Nível**|**Períodos de restrição**|
 |-------|-------|-------|
 |SAOC / CPL|Internacional|Nenhuma federação deverá organizar eventos no período de um final de semana anterior até um posterior ao evento|
-|CamBOr / CamBOS|Nacional|Nenhuma federação deverá organizar eventos no período de um final de semana anterior até um posterior ao evento|
+|CamBOR / CamBOS|Nacional|Nenhuma federação deverá organizar eventos no período de um final de semana anterior até um posterior ao evento|
 |Copa Nordeste|Regional|Região sede do evento não poderá organizar eventos no período de dois finais de semana anteriores até um posterior ao evento. Demais regiões não poderão organizar eventos no fim de semana do evento|
 |Troféu Sudeste|Regional|Região sede do evento não poderá organizar eventos no período de dois finais de semana anteriores até um posterior ao evento. Demais regiões não poderão organizar eventos no fim de semana do evento|
 |Troféu Cerrado|Regional|Região sede do evento não poderá organizar eventos no período de dois finais de semana anteriores até um posterior ao evento. Demais regiões não poderão organizar eventos no fim de semana do evento|
 |Copa Sul|Regional|Região sede do evento não poderá organizar eventos no período de dois finais de semana anteriores até um posterior ao evento. Demais regiões não poderão organizar eventos no fim de semana do evento|
 
-**27.3** Eventos previstos na regra 24 das ROP, bem como também datas comemorativas e outros de maior importância, poderão ser autorizados desde que:
+**27.3** Eventos previstos na regra 24, bem como também datas comemorativas e outros de maior importância, poderão ser autorizados desde que:
 
 **27.3.1** *para eventos internacionais e nacionais*, mediante autorização expressa da CBO, com apresentação de solicitação por escrito com justificativas e reconhecendo os termos aqui definidos para a liberação do evento; e
 
 **27.3.2** *para eventos regionais*, mediante consulta às federações da região organizadora e aprovação expressa da CBO, com apresentação de solicitação por escrito com justificativas e reconhecendo os termos aqui definidos para a liberação do evento.
 
-**27.3.3** Eventos não previstos na regra 24 das ROP, como treinos, clínicas, curso de iniciação, etc. poderão ser realizados nos períodos de restrição, desde que não sejam programados de modo a trazer prejuízos ao evento que restringe as datas.
+**27.3.3** Eventos não previstos na regra 24, como treinos, clínicas, curso de iniciação, etc. poderão ser realizados nos períodos de restrição, desde que não sejam programados de modo a trazer prejuízos ao evento que restringe as datas.
 
-**27.4** Quando uma região for contemplada com um evento nacional ou internacional (CamBOr, CamBOS ou SAOC) para determinado ano, não haverá Campeonato Regional, salvo haja comum acordo entre as federações daquela região. Assim sendo, o evento regional poderá ser organizado em semestre oposto, por uma entidade não envolvida com a organização do evento nacional/internacional, desde que proposto à CBO.
+**27.4** Quando uma região for contemplada com um evento nacional ou internacional (CAMBOR, CAMBOS ou SAOC) para determinado ano, não haverá Campeonato Regional, salvo haja comum acordo entre as federações daquela região. Assim sendo, o evento regional poderá ser organizado em semestre oposto, por uma entidade não envolvida com a organização do evento nacional/internacional, desde que proposto à CBO.
 
-### 28 CAMPEONATO BRASILEIRO DE ORIENTAÇÃO (CamBOr)
+### 28 CAMPEONATO BRASILEIRO DE ORIENTAÇÃO (CAMBOR)
 
 #### 28.1 Formato da competição
 
-**28.1.1** O CamBOr será organizado no primeiro semestre de cada ano, preferencialmente nos meses de abril e maio, excepcionalmente no mês de junho.
+**28.1.1** O CAMBOR é um evento anual que ocorrerá em etapa única e será organizado no primeiro semestre de cada ano, preferencialmente nos meses de abril e maio, excepcionalmente no mês de junho.
 
-**28.1.2** O CamBOr será realizado em quatro dias de competição, de acordo com o seguinte formato:
+**28.1.2** O CAMBOR será realizado em quatro dias de competição, de acordo com o seguinte formato:
 > **a.** Formato com Prova de Revezamento  
   1. primeiro dia  
      - manhã: Evento modelo; e  
@@ -1125,36 +1032,19 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 
 #### 28.2 Categorias
 
-**28.2.1** O Campeonato Brasileiro de Orientação será disputado nos graus de dificuldade Elite (E), Muito Difícil (A) e Difícil (B), da seguinte forma:
+**28.2.1** O Campeonato Brasileiro de Orientação será disputado nas categorias e graus de dificuldade estabelecidos na Regra 2 destas ROP, sendo composto por *três competições distintas, realizadas de forma concomitante durante o mesmo evento*, conforme descrito nos itens a seguir:
 
-|**Eventos**|**Competições**|**Categorias**|**Idade Limite (até 31 Dez)**|**Ano de Nascimento**|**Graus de Dificuldade**|
-|-------|-------|-------|-------|-------|:-----:|
-|CamBOr Sub 20|Infantil|H12 – D12|até 12 anos|2015 ou após|B|
-|CamBOr Sub 20|Juvenil Estudantil|H14 – D14|até 14 anos|2013 ou após|A-B|
-|CamBOr Sub 20|Juvenil Estudantil|H16 – D16|até 16 anos|2011 ou após|A-B|
-|CamBOr Sub 20|Juvenil Estudantil|H18 – D18|até 18 anos|2009 ou após|A-B|
-|CamBOr Sub 20|Júnior Universitário|H20 – D20|até 20 anos|2007 ou após|A-B|
-|CamBOr|Elite Universitário <25|H21 – D21|sem restrição|qualquer idade|E|
-|CamBOr|Adulto|H21 – D21|sem restrição|qualquer idade|A-B|
-|CamBOr 35+|Máster (>35)|H35 – D35|35 anos ou mais|1992 ou antes|A-B|
-|CamBOr 35+|Máster (>35)|H40 – D40|40 anos ou mais|1987 ou antes|A-B|
-|CamBOr 35+|Máster (>35)|H45 – D45|45 anos ou mais|1982 ou antes|A-B|
-|CamBOr 35+|Máster (>35)|H50 – D50|50 anos ou mais|1977 ou antes|A-B|
-|CamBOr 35+|Máster (>35)|H55 – D55|55 anos ou mais|1972 ou antes|A-B|
-|CamBOr 35+|Máster (>35)|H60 – D60|60 anos ou mais|1967 ou antes|A-B|
-|CamBOr 35+|Máster (>35)|H65 – D65|65 anos ou mais|1962 ou antes|A-B|
-|CamBOr 35+|Máster (>35)|H70 – D70|70 anos ou mais|1957 ou antes|A-B|
-|CamBOr 35+|Máster (>35)|H75 – D75|75 anos ou mais|1952 ou antes|A-B|
-|CamBOr 35+|Máster (>35)|H80 – D80|80 anos ou mais|1947 ou antes|B|
-|CamBOr 35+|Máster (>35)|H85 – D85|85 anos ou mais|1942 ou antes|B|
-|CamBOr 35+|Máster (>35)|H90 – D90|90 anos ou mais|1937 ou antes|B|
-|CamBOr 35+|Máster (>35)|H95 – D95|95 anos ou mais|1932 ou antes|B|
+> **a.** **CAMBOR SUB 20** O *Campeonato Brasileiro de Orientação Sub 20* será disputado nas seguintes faixas etárias: Infantil, Juvenil (válido para CamBOr Estudantil) e Júnior (válido para o Brasileiro Universitário).
+
+> **b.** **CAMBOR 21** O *Campeonato Brasileiro de Orientação 21* será disputado por atletas de qualquer idade, sem nenhuma restrição, nas seguintes faixas etárias: 21 ELITE e Adulto. Para os atletas das categorias HD21E, matriculados em instituições de ensino, com idades até 25 anos, a competição também será válida para o CAMBOR UNIVERSITÁRIO.
+
+> **c.** **CAMBOR MÁSTER (35+)** O *Campeonato Brasileiro de Orientação Máster* será disputado por todas as faixas etárias acima de 35 anos de idade (HD 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, ...).
 
 **28.2.2** Para minimizar a exclusão das categorias N, fica a critério do organizador, oferecer percursos abertos (Aberto Longo, Aberto Médio, etc), para possibilitar a participação de atletas iniciantes, sem caráter competitivo.
 
 #### 28.3 Critérios de classificação
 
-**28.3.1** A classificação do CamBOr para a *Elite (H/D21E)* será por percurso, onde teremos um *Campeão do Sprint*, *Campeão do Médio e Campeão do Longo*.
+**28.3.1** A classificação do CAMBOR para a *Elite (H/D21E)* será por percurso, onde teremos um *Campeão do Sprint*, *Campeão do Médio e Campeão do Longo*.
 
 **28.3.2** A classificação do CAMBOR para as categorias, *Muito Difícil* (A) e *Difícil* (B) será pontuada de forma distinta das categorias *Elite* (H/D21E), onde:
 
@@ -1170,11 +1060,11 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 
 > **b.** os demais atletas que forem classificados (acima do 26º lugar) receberão 20 (vinte) pontos.
 
-> **c.** será declarado *Campeão da Prova de Sprint* de sua categoria, o atleta classificado em primeiro lugar no percurso Sprint do CamBOr.
+> **c.** será declarado *Campeão da Prova de Sprint* de sua categoria, o atleta classificado em primeiro lugar no percurso Sprint do CAMBOR.
 
 > **d.** será declarado *Campeão Brasileiro de Floresta* de sua categoria, o atleta que obtiver o *maior número de pontos*, computados a soma dos percursos *médio e longo*.
 
-> **e.** em caso de empate, ficará melhor classificado o atleta que obtiver a menor soma de tempo somando os dois percursos de floresta; permanecendo o empate, prevalecerá o resultado do percurso longo.
+> **e.** em caso de empate, será melhor classificado o atleta que apresentar a menor soma dos tempos obtidos nos dois percursos de floresta. Persistindo o empate, prevalecerá o resultado obtido no percurso longo.
 
 **28.3.3** Os Clubes e Federações serão classificados em um ranking que obedecerá a ordem decrescente dos pontos obtidos por cada uma das entidades participantes.
 
@@ -1199,14 +1089,11 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 
 **28.4.8** Em caso de um percurso ser anulado pelo Júri Técnico, a premiação será mantida.
 
-#### 28.5 Revezamento de Clubes
-- A competição de Revezamento de Clubes do CamBOr está estabelecida na a regra 34.
-
-### 29 CAMPEONATO BRASILEIRO DE ORIENTAÇÃO SPRINT (CamBOS)
+### 29 CAMPEONATO BRASILEIRO DE ORIENTAÇÃO SPRINT (CAMBOS)
 
 **29.1** Formato da competição
 
-**29.1.1** O Campeonato Brasileiro de Orientação Sprint será realizado em quatro percursos, da seguinte forma:
+**29.1.1** O Campeonato Brasileiro de Orientação Sprint é um evento bianual, realizado nos anos ímpares, organizado em etapa única com quatro percursos, da seguinte forma:
 
 > **a.** 1° percurso na tarde ou noite do primeiro dia;  
 > **b.** 2° e 3° percursos no segundo dia; e  
@@ -1221,36 +1108,19 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
   **b.** quando *do primeiro ao terceiro percurso*, um ou mais percursos *NÃO forem WRE*, o primeiro percurso será pela ordem inversa do *RNS*, e os demais a ordem inversa da classificação do percurso anterior;  
   **c.** a ordem de partida do quarto percurso será elaborada pelo inverso da classificação provisória, considerados os dois melhores resultados no primeiro e segundo dia (Percursos 1, 2 e 3).
 
-**29.1.3** A característica dos percursos de Sprint é a alta velocidade, onde serão testadas as habilidades dos atletas na leitura e interpretação do mapa, com escolhas de rotas em ambientes complexos, tudo em alta velocidade. O percurso deve ser planejado de modo que a velocidade seja mantida, evitando grandes desníveis. Os pontos de controle não devem ser o principal desafio para o atleta e sim a escolha de rota que ele escolheu até chegar a ele exigindo o máximo de concentração durante todo o percurso.
+**29.1.3** A característica dos percursos de Sprint é a alta velocidade, onde serão testadas as habilidades dos atletas na leitura e interpretação do mapa, com escolhas de rotas em ambientes complexos, tudo em alta velocidade. O percurso deve ser planejado de modo que a velocidade seja mantida, evitando grandes desníveis.
 
-**29.1.4** As competições de Sprint devem ser realizadas em lugares em que se dê maior visibilidade ao esporte e o percurso deve ser planejado de modo que os espectadores possam acompanhar o andamento da competição através de pontos de assistência em pontos estratégicos. Poderá ser reforçado com um locutor que narre o desenrolar da competição valorizando a visibilidade.
+**29.1.4** As competições de Sprint devem ser realizadas em lugares em que se dê maior visibilidade ao esporte e o percurso deve ser planejado de modo que os espectadores possam acompanhar o andamento da competição através de pontos de assistência em pontos estratégicos.
 
 **29.2** Categorias
 
-**29.2.1** O Campeonato Brasileiro de Orientação Sprint será disputado nos graus de dificuldade Elite (E), Muito Difícil (A) e Difícil (B), da seguinte forma:
+**29.2.1** O Campeonato Brasileiro de Orientação Sprint será disputado nas categorias e graus de dificuldade, conforme normatizado na regra 2, sendo disputado em *três eventos distintos, realizados simultaneamente*, conforme descrito a seguir:
 
-|**Eventos**|**Competições**|**Categorias**|**Idade Limite (até 31 Dez)**|**Ano de Nascimento**|**Graus de Dificuldade**|
-|-------|-------|-------|-------|-------|:-----:|
-|CamBOS Sub 20|Infantil|H12 – D12|até 12 anos|2015 ou após|B|
-|CamBOS Sub 20|Juvenil Estudantil|H14 – D14|até 14 anos|2013 ou após|A-B|
-|CamBOS Sub 20|Juvenil Estudantil|H16 – D16|até 16 anos|2011 ou após|A-B|
-|CamBOS Sub 20|Juvenil Estudantil|H18 – D18|até 18 anos|2009 ou após|A-B|
-|CamBOS Sub 20|Júnior Universitário|H20 – D20|até 20 anos|2007 ou após|A-B|
-|CamBOS|Elite Universitário <25|H21 – D21|sem restrição|qualquer idade|E|
-|CamBOS|Adulto|H21 – D21|sem restrição|qualquer idade|A-B|
-|CamBOS 35+|Máster (>35)|H35 – D35|35 anos ou mais|1992 ou antes|A-B|
-|CamBOS 35+|Máster (>35)|H40 – D40|40 anos ou mais|1987 ou antes|A-B|
-|CamBOS 35+|Máster (>35)|H45 – D45|45 anos ou mais|1982 ou antes|A-B|
-|CamBOS 35+|Máster (>35)|H50 – D50|50 anos ou mais|1977 ou antes|A-B|
-|CamBOS 35+|Máster (>35)|H55 – D55|55 anos ou mais|1972 ou antes|A-B|
-|CamBOS 35+|Máster (>35)|H60 – D60|60 anos ou mais|1967 ou antes|A-B|
-|CamBOS 35+|Máster (>35)|H65 – D65|65 anos ou mais|1962 ou antes|A-B|
-|CamBOS 35+|Máster (>35)|H70 – D70|70 anos ou mais|1957 ou antes|A-B|
-|CamBOS 35+|Máster (>35)|H75 – D75|75 anos ou mais|1952 ou antes|A-B|
-|CamBOS 35+|Máster (>35)|H80 – D80|80 anos ou mais|1947 ou antes|B|
-|CamBOS 35+|Máster (>35)|H85 – D85|85 anos ou mais|1942 ou antes|B|
-|CamBOS 35+|Máster (>35)|H90 – D90|90 anos ou mais|1937 ou antes|B|
-|CamBOS 35+|Máster (>35)|H95 – D95|95 anos ou mais|1932 ou antes|B|
+> **a.** **CAMBOS SUB 20** O *Campeonato Brasileiro de Orientação Sprint Sub 20* será disputado nas seguintes faixas etárias: Infantil, Juvenil (válido para CamBOS Estudantil) e Júnior (válido para o CamBOS Universitário).
+
+> **b.** **CAMBOS 21** O *Campeonato Brasileiro de Orientação Sprint 21* será disputado por atletas de qualquer idade, sem nenhuma restrição, nas seguintes faixas etárias: 21 ELITE e Adulto. Para os atletas das categorias HD21E, matriculados em instituições de ensino, com idades até 25 anos, a competição também será válida para o Brasileiro Universitário.
+
+> **c.** **CAMBOS MÁSTER (35+)** O *Campeonato Brasileiro de Orientação Sprint Máster* será disputado por todas as faixas etárias acima de 35 anos de idade (HD 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, ...).
 
 **29.2.2** Para minimizar a exclusão das categorias N, fica a critério do organizador, oferecer percursos abertos (Aberto Longo, Aberto Médio, etc), para possibilitar a participação de atletas iniciantes, sem caráter competitivo.
 
@@ -1262,20 +1132,20 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 
 > O vencedor da categoria conquista 1000 pontos e os demais receberão a pontuação proporcional de acordo com o fator tempo a mais em relação ao vencedor.
 
-> **b.** 4° percurso: Fator de pontuação do vencedor = 1100 pontos
+> - 4° percurso: Fator de pontuação do vencedor = 1100 pontos
 
 > O vencedor da categoria conquista 1100 pontos e os demais receberão a pontuação proporcional de acordo com o fator tempo a mais em relação ao vencedor.
 
 **29.3.2** Será declarado Campeão Brasileiro de Orientação Sprint de sua categoria, o atleta que obtiver o maior número de pontos, computados os três melhores resultados, sendo descartado o pior resultado dentre os 4 percursos.
 
-**29.3.3** Em caso de empate, ficará melhor colocado o atleta que:  
+**29.3.3** Em caso de empate, terá melhor classificação o atleta que:  
 > **a.** obtiver o maior número de 1º lugar, 2º lugar, 3º lugar, etc., em todos os quatro percursos;  
 > **b.** permanecendo o empate, a melhor classificação no percurso do terceiro dia; e  
 > **c.** permanecendo o empate, ele será definitivo, recebendo os atletas empatados a mesma classificação e premiação, não havendo a classificação e premiação imediatamente posterior.
 
-**29.3.4** Será declarado *Campeão Brasileiro de Orientação Sprint* o Clube/Federação que obtiver o maior número de pontos conquistados por seus atletas filiados que participam do CamBOS nas seguintes condições:
+**29.3.4** Será declarado *Campeão Brasileiro de Orientação Sprint* o Clube/Federação que obtiver o maior número de pontos conquistados por seus atletas filiados que participam do CAMBOS nas seguintes condições:
 
-- Graus de dificuldade “E”, “A” e “B”: atribuir a pontuação obtida na classificação final do CamBOS de cada atleta em sua categoria.
+- Graus de dificuldade “E”, “A” e “B”: atribuir a pontuação obtida na classificação final do CAMBOS de cada atleta em sua categoria.
 
 **29.3.5** Em caso de empate será declarada campeã a entidade que obtiver o maior número de 1º, 2º ou 3º lugares na classificação final de seus atletas filiados, persistindo o empate a entidade com maior número de atletas inscritos.
 
@@ -1283,7 +1153,7 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 
 **29.4.1** A premiação será de responsabilidade da entidade organizadora, podendo ser troféus e/ou medalhas, devendo ser aprovada pelo Árbitro.
 
-**29.4.2** Para *categorias competitivas* com 20 (vinte) ou mais atletas inscritos, serão premiados do primeiro ao quinto colocados
+**29.4.2** Para *categorias competitivas* com 20 (vinte) ou mais atletas inscritos, serão premiados do primeiro ao quinto colocados.
 
 **29.4.3** Para *categorias competitivas* com até 19 (dezenove) atletas inscritos, serão premiados do primeiro ao terceiro colocados.
 
@@ -1291,18 +1161,49 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 
 **29.4.5** Caso haja a realização de percurso noturno, será obrigatório o uso de lanterna, cabendo ao Diretor de partida impedir a saída de atleta que não possua.
 
-### 30 CAMPEONATO BRASILEIRO DE TRAILO (CamBraTO)
-Conforme normatizado Apêndice 9.
+### 30 CAMPEONATO BRASILEIRO DE TRAILO (CAMBRATO)
+
+**30.1** Formato
+
+O Campeonato Brasileiro de TRAILO (CAMBRATO), conforme normatizado Apêndice 9, consiste em uma prova individual, em etapa única, e será realizado paralelamente ao CAMBOR.
 
 ### 31 CAMPEONATOS REGIONAIS
 
 **31.1** Formato Os eventos regionais obedecerão aos seguintes formatos:
 
-**31.1.1** Os eventos regionais, de cada região geográfica considerada, deverão ser realizados com um percurso Sprint, um percurso longo e um percurso médio.
+**31.1.1** Campeonatos Regionais de Orientação (COPASUL, TSEO, TCO e COPANE), de cada região geográfica considerada, são eventos anuais, que ocorrem em etapa única. Cada etapa deve incluir um percurso de sprint, um percurso de distância média e um percurso de distância longa. A ordem dos percursos pode ser alterada por conveniência da organização, mediante autorização do árbitro e aviso prévio no Boletim nº 1.
 
-**31.1.2** A classificação da categoria Elite (H/D21E) será por percurso, onde teremos um Campeão do Sprint, Campeão do médio e Campeão do longo.
+**31.1.2** Haverá cerimônia de abertura com as deferências às autoridades e cumprimento de protocolo para evento dessa grandeza.
 
-**31.1.3** A classificação das categorias *Muito Difícil* (A) e *Difícil* (B) será conforme a seguir:
+**31.1.3** Cada federação poderá participar, como organizadora, de apenas uma região geográfica, devendo declarar sua decisão à CBO através de documento oficial consignado por seu presidente. Após a declaração da escolha, cada federação só poderá alterar o grupo regional que faz parte após transcorridos 4 (quatro) anos.
+
+**31.1.4** Eventos regionais poderão valer como etapas para os estaduais aos quais fazem parte, desde que esteja acordado entre as federações organizadoras, previsto no regulamento destes eventos estaduais e comunicado previamente à federação organizadora, sem interferir na estrutura do Evento Regional.
+
+**31.2** Categorias
+
+**31.2.1** Campeonatos Regionais de Orientação serão disputados nas categorias e graus de dificuldade estabelecidos na Regra 2 destas ROP, sendo compostos por *três competições distintas, realizadas de forma concomitante durante o mesmo evento*, conforme descrito a seguir:
+
+> **a.** **REGIONAL Sub 20** Os *Campeonatos Regionais de Orientação Sub 20* serão disputados nas seguintes faixas etárias: Infantil, Juvenil (válido para Regional Estudantil) e Júnior (válido para o Regional Universitário).
+
+> **b.** **REGIONAL 21** Os *Campeonatos Regionais de Orientação 21* será disputado por atletas de qualquer idade, sem nenhuma restrição, nas seguintes faixas etárias: 21 ELITE e Adulto. Para os atletas das categorias HD21E, matriculados em instituições de ensino, com idades até 25 anos, a competição também será válida para o Regional Universitário.
+
+> **c.** **REGIONAL MÁSTER (35+)** O *Campeonato Regional de Orientação Máster* será disputado por todas as faixas etárias acima de 35 anos de idade (HD 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, ...).
+
+**31.2.2** Para minimizar a exclusão das categorias N, fica a critério do organizador, oferecer percursos abertos (Aberto Longo, Aberto Médio, etc), para possibilitar a participação de atletas iniciantes, sem caráter competitivo.
+
+**31.2.3** É responsabilidade dos dirigentes dos clubes a adequada distribuição/inscrição dos atletas nas categorias disputadas nos eventos regionais, tanto técnica como física, obedecendo ao previsto nas regras 2.2 a 2.11.
+
+**31.3** Ranking
+
+**31.3.1** Atletas
+
+**31.3.1.1** Os títulos e premiações individuais dos Eventos Regionais são disputados por todos os atletas regularmente inscritos e elegíveis para a categoria correspondente, independentemente da Região à qual seu clube ou federação esteja vinculado.
+
+> **§ Nota Explicativa:** Promover a ampla participação e a integração da comunidade orientista nacional, proporcionando aos atletas oportunidades de competição técnica em diferentes regiões do país. Os Eventos Regionais integram o Calendário Nacional da CBO e o Sistema Nacional de ranking da CBO, no qual buscam identificar e premiar os melhores desempenhos individuais em cada categoria.
+
+**31.3.1.2** A classificação da categoria Elite (H/D21E) será por percurso, onde teremos um Campeão do Sprint, Campeão do médio e Campeão do longo.
+
+**31.3.1.3** A classificação das categorias *Muito Difícil* (A) e *Difícil* (B) será conforme a seguir:
 
 > **a.** em cada percurso (médio e longo) os vinte e seis primeiros classificados receberão a seguinte pontuação:
 
@@ -1310,70 +1211,190 @@ Conforme normatizado Apêndice 9.
 >|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 >|40|37|35|33|32|31|30|29|28|27|26|25|24|23|
 
->|**15º**|**16º**|**17º**|**18º**|**19º**|**20º**|**21º**|**22º**|**23º**|**24º**|**25º**|**26º**|**> 27º**|
+>|**15º**|**16º**|**17º**|**18º**|**19º**|**20º**|**21º**|**22º**|**23º**|**24º**|**25º**|**26º**|**≥ 27º**|
 >|---|---|---|---|---|---|---|---|---|---|---|---|---|
 >|22|21|20|19|18|17|16|15|14|13|12|11|10|
 
 > **b.** os demais atletas que forem classificados (acima do 26º lugar) receberão dez pontos.
 
-> **c.** será declarado *Campeão Regional de Sprint* de sua categoria, o atleta classificado em primeiro lugar no percurso Sprint do *Regional*.
+> **c.** será declarado *Campeão Regional de Sprint* de sua categoria, o atleta classificado em primeiro lugar no percurso Sprint do *Regional*. Em caso de empate na classificação final da prova de Sprint, os atletas empatados compartilharão a mesma colocação, não sendo atribuída a colocação imediatamente subsequente.
 
 > **d.** será declarado *Campeão Regional de Floresta* de sua categoria, o atleta que obtiver o *maior número de pontos*, computados a soma dos percursos *médio e longo*.
 
-> **e.** em caso de empate, ficará melhor classificado o atleta que obtiver a menor soma de tempo somando os dois percursos de floresta; permanecendo o empate, prevalecerá o resultado do percurso longo.
+> **e.** em caso de empate, ficará melhor classificado o atleta que obtiver a menor soma de tempo somando os dois percursos de floresta; permanecendo o empate, prevalecerá o resultado do percurso longo; permanecendo o empate, prevalecerá o resultado do percurso médio; persistindo o empate, a colocação é mantida para ambos os atletas.
 
-**31.1.4** Cada federação poderá participar, como organizadora, de apenas uma região geográfica, devendo declarar sua decisão à CBO através de documento oficial consignado por seu presidente.
+**31.3.2** Entidades
 
-**31.1.5** Após a declaração da escolha, cada federação só poderá alterar o grupo regional que faz parte após transcorridos 4 (quatro) anos.
+**31.3.2.1** Concorrem aos títulos de *Clube Campeão Regional* e *Federação Campeã Regional* somente as entidades filiadas vinculadas à região correspondente ao Evento Regional. Entidades de outras regiões poderão participar do evento, mas não acumularão pontos nem concorrerão à premiação institucional regional.
 
-**31.2** Categorias
+> **§ Nota Explicativa:** Valorizar o desenvolvimento esportivo regional e assegurar que os títulos institucionais dos Eventos Regionais representem o desempenho das entidades integrantes da respectiva região, sem prejuízo da participação de atletas e instituições de outras regiões na competição.
 
-**31.2.1** As formas de disputa dos eventos regionais obedecerão ao padrão CBO de categorias, conforme a tabela a seguir:
+**31.4** Premiação
 
-|**Eventos**|**Competições**|**Categorias**|**Idade Limite (até 31 Dez)**|**Ano de Nascimento**|**Graus de Dificuldade**|
-|-------|-------|-------|-------|-------|:-----:|
-|Regional Sub 20|Infantil|H12 – D12|até 12 anos|2015 ou após|B|
-|Regional Sub 20|Juvenil Estudantil|H14 – D14|até 14 anos|2013 ou após|A-B|
-|Regional Sub 20|Juvenil Estudantil|H16 – D16|até 16 anos|2011 ou após|A-B|
-|Regional Sub 20|Juvenil Estudantil|H18 – D18|até 18 anos|2009 ou após|A-B|
-|Regional Sub 20|Júnior Universitário|H20 – D20|até 20 anos|2007 ou após|A-B|
-|Regional|Elite Universitário <25|H21 – D21|sem restrição|qualquer idade|E|
-|Regional|Adulto|H21 – D21|sem restrição|qualquer idade|A-B|
-|Regional 35+|Máster (>35)|H35 – D35|35 anos ou mais|1992 ou antes|A-B|
-|RegionalS 35+|Máster (>35)|H40 – D40|40 anos ou mais|1987 ou antes|A-B|
-|Regional 35+|Máster (>35)|H45 – D45|45 anos ou mais|1982 ou antes|A-B|
-|Regional 35+|Máster (>35)|H50 – D50|50 anos ou mais|1977 ou antes|A-B|
-|Regional 35+|Máster (>35)|H55 – D55|55 anos ou mais|1972 ou antes|A-B|
-|Regional 35+|Máster (>35)|H60 – D60|60 anos ou mais|1967 ou antes|A-B|
-|Regional 35+|Máster (>35)|H65 – D65|65 anos ou mais|1962 ou antes|A-B|
-|Regional 35+|Máster (>35)|H70 – D70|70 anos ou mais|1957 ou antes|A-B|
-|Regional 35+|Máster (>35)|H75 – D75|75 anos ou mais|1952 ou antes|A-B|
-|Regional 35+|Máster (>35)|H80 – D80|80 anos ou mais|1947 ou antes|B|
-|Regional 35+|Máster (>35)|H85 – D85|85 anos ou mais|1942 ou antes|B|
-|Regional 35+|Máster (>35)|H90 – D90|90 anos ou mais|1937 ou antes|B|
-|Regional 35+|Máster (>35)|H95 – D95|95 anos ou mais|1932 ou antes|B|
+**31.4.1** Todos os atletas inscritos em um Evento Regional que estejam de acordo com as normas estabelecidas na Regra 6, concorrem normalmente às premiações e resultados dos percursos.
 
-**31.2.2** Para minimizar a exclusão das categorias N, fica a critério do organizador, oferecer percursos abertos (Aberto Longo, Aberto Médio, etc), para possibilitar a participação de atletas iniciantes, sem caráter competitivo.
+**31.4.2** Todos os atletas inscritos em um Evento Regional que estejam de acordo com as normas estabelecidas na Regra 6, receberão medalha de participação.
 
-**31.2.3** É responsabilidade dos dirigentes dos clubes a adequada distribuição/inscrição dos atletas nas categorias disputadas nos eventos regionais, tanto técnica como física, obedecendo ao previsto nas regras 2.2 a 2.11.
+**31.4.3** Em caso de um percurso ser anulado pelo Júri Técnico, a premiação será mantida. Ressalta-se ainda, quando um dos percursos floresta for anulado pelo Júri Técnico a premiação será mantida seguindo a colocação do outro percurso.
 
-**31.3** CopaSul (em redação)
+**31.4.4** A premiação será de responsabilidade da entidade organizadora, podendo ser troféus e/ou medalhas, devendo ser aprovada pelo Árbitro.
 
-**31.4** Troféu Sudeste (em redação)
+**31.4.5** Para *categorias competitivas* com 20 (vinte) ou mais atletas inscritos, serão premiados do primeiro ao quinto colocados.
 
-**31.5** Troféu Cerrado (em redação)
+**31.4.6** Para *categorias competitivas* com até 19 (dezenove) atletas inscritos, serão premiados do primeiro ao terceiro colocados.
 
-**31.6** Copa Nordeste (em redação)
+**31.4.7** As categorias *Elite* (H/D21E) serão premiadas separadamente por percurso, ou seja, haverá premiação para o Sprint, para o médio e para o longo.
+
+**31.4.8** As categorias “A” e “B” serão premiadas separadamente no percurso Sprint conforme o resultado final, e no floresta, pela soma de pontos dos resultados obtidos no médio e longo.
+
+**31.4.9** O Clube e a Federação campeões serão premiados com troféu.
+
+**31.4.10** O Clube Campeão do Regional será obtido pelo somatório da pontuação dos seus atletas nos percursos Sprint, Longo e Médio nas seguintes condições:
+
+> **a.** Grau de dificuldade “N” ou categorias especiais – não pontuam;  
+> **b.** Graus de dificuldade “B”, “A” e “E” – atribuir a pontuação obtida por cada atleta do clube em cada um dos percursos disputados.
+
+**31.4.11** A Federação Campeã do regional será apurada pelo somatório da pontuação de seus atletas nos percursos Sprint, Longo e Médio nas seguintes condições:
+
+> **a.** Grau de dificuldade “N” ou categorias especiais – não pontuam;  
+> **b.** Graus de dificuldade “B”, “A” e “E” – atribuir a pontuação obtida por cada atleta da Federação em cada um dos percursos.
+
+**31.4.12** Em caso de empate será declarada campeã a entidade que obtiver o maior número de 1º, 2º ou 3º lugares na classificação final de seus atletas filiados, persistindo o empate a entidade com maior número de atletas inscritos.
+
+**31.4.13** As premiações do revezamento e Sprint deverão ser realizadas imediatamente logo após o término de cada percurso.
+
+**31.5** Ordem de partida
+
+**31.5.1** A ordem de partida dos atletas seguirá as determinantes da Regra 16, com as seguintes condicionantes:  
+- Todas as categorias (exceto H/D21E):  
+  **a.** Percurso Sprint: pela ordem inversa do RNS.  
+  **b.** Percursos Floresta:  
+  - Primeiro dia: pela ordem inversa do RNO;  
+  - Segundo dia: será elaborada pelo inverso da classificação do primeiro dia.  
+- Categorias H/D21E:  
+  **a.** Quando um ou mais percursos forem WRE, a ordem de partida seguirá o previsto na regra WRE IOF;  
+  **b.** Quando NÃO forem WRE:  
+  - Percurso Sprint: pela ordem inversa do RNS.  
+  - Percursos Floresta:  
+    - Primeiro dia: pela ordem inversa do RNO;  
+    - Segundo dia: será elaborada pelo inverso da classificação do primeiro dia.
+
+**31.5.2** Quando a ordem de partida for definida pelo Ranking, os atletas sem pontuação válida no Ranking correspondente largarão primeiro, em ordem definida por sorteio.
+
+**31.6** COPASUL
+
+**31.6.1** Abrangência e Entidades Fundadoras: Competição regional composta pelas federações e clubes da Região Sul do Brasil, Federação Paranaense de Orientação (FPO), Organização de Corridas de Orientação de Santa Catarina (ORIESC) e Federação Gaúcha de Orientação (FGO)
+
+**31.6.2** Rodízio de Sedes: A competição cumpre rodízio regular de organização entre as três Federações e seus respectivos Clubes filiados.
+
+**31.6.3** Histórico de realização de eventos:
+
+|**Evento/Ano**|**Local**|**Organizador**|
+|-------|-------|-------|
+|I Copa Sul 2017|Lapa - PR|FPO / COGA|
+|II Copa Sul 2018|Vacaria - RS|FGO / RUMO VERDE|
+|III Copa Sul 2019|Irani - SC|ORIESC / ORIESC|
+|IV Copa Sul 2020|Ponta Grossa - PR|FPO / COC / COPRIN|
+|V Copa Sul 2021|Caxias do Sul - RS|FGO / CDE|
+|VI Copa Sul 2022|Campo Alegre - SC|ORIESC / COVILLE|
+|VII Copa Sul 2023|Palmas - PR|FPO / COBRA|
+|VIII Copa Sul 2024|Criúva - RS|FGO / COSC|
+|IX Copa Sul 2025|Palhoça - SC|ORIESC / FLORA|
+|X Copa Sul 2026|Prudentópolis - PR|FPO / COLB|
+|XI Copa Sul 2027|Sto Antônio Patrulha - RS|FGO / ROTA 405|
+
+**31.7** Troféu Sudeste (TSEO)
+
+**31.7.1** Abrangência e Entidades Fundadoras: Pioneiro das competições regionais no Brasil, criado em comum acordo entre a Federação de Orientação do Rio de Janeiro (FORJ), a Federação de Orientação de São Paulo (FOSP) e a Federação Mineira de Orientação (FMO)
+
+**31.7.2** Rodízio de Sedes: A competição cumpre rodízio regular de organização entre as três Federações e seus respectivos Clubes filiados.
+
+**31.7.3** Histórico de realização de eventos:
+
+|**Evento/Ano**|**Local**|**Organizador**|
+|-------|-------|-------|
+|I TSEO 2008|Eng. Paulo de Frintim - RJ|FORJ / FOSP|
+|II TSEO 2009|Tremembé/SP|FORJ / FOSP / FMO|
+|III TSEO 2011|Queimados/RJ|FORJ / AOUFRJ|
+|IV TSEO 2012|São José dos Campos/SP|FOSP|
+|V TSEO 2013|São João del Rey/MG|FMO|
+|VI TSEO 2014|Itaguaí/RJ|FORJ / Kaapora OC|
+|VII TSEO 2015|Itu/SP|FOSP|
+|VIII TSEO 2016|Paty do Alferes/RJ|FORJ / COMPass / Elite CO|
+|IX TSEO 2017|Santa Luzia/MG|FMO /|
+|X TSEO 2018|Cachoeira Paulista/SP|FOSP /|
+|XI TSEO 2019|Arraial do Cabo/RJ|FORJ|
+|XII TSEO 2022|São João del Rei/MG|FOSP|
+|XIII TSEO 2023|Ipiabas (Barra do Piraí)/RJ|FORJ / CBO|
+|XIV TSEO 2024|Caçapava/SP|FOSP|
+|XV TSEO 2025|Varginha/MG|FMO / CBO|
+|XVI TSEO 2026|Quati/RJ|FORJ|
+|XVII TSEO 2027|Palmares Paulista/SP|FOSP / COCAT|
+
+**31.8** Troféu Cerrado (TCO)
+
+**31.8.1** Abrangência e Entidades Fundadoras: Competição regional que engloba as federações e clubes do Distrito Federal (FODF), do Estado de Goiás (FOG) e de Mato Grosso do Sul (FOMS).
+
+**31.8.2** Lema e Identidade Oficial: com o objetivo de fortalecer e divulgar o TCO, todos os documentos de divulgação do evento (boletins, banner, folder, convites, etc..) deverá constar a expressão “Troféu Cerrado de Orientação, unindo o Centro-Oeste do Brasil por meio do esporte Orientação”).
+
+**31.8.3** Rodízio de Sedes: A competição cumpre rodízio regular de organização entre as três Federações e seus respectivos Clubes filiados.
+
+**31.8.4** Histórico de realização de eventos:
+
+|**Evento/Ano**|**Local**|**Organizador**|
+|-------|-------|-------|
+|I TCO 2012|Goiás|FOG / COER / CORAT|
+|II TCO 2013|GO / DF|FOG / FODF|
+|III TCO 2014|GO / DF|FOG / FODF|
+|IV TCO 2015|Cristalina/GO|COSEC / FOG|
+|V TCO 2016|Distrito Federal|FODF|
+|VI TCO 2017|Brazlândia/DF|FODF / COASSEB|
+|VII TCO 2018|Ipameri/GO|FOG / COER|
+|VIII TCO 2019|Planaltina/DF|FODF|
+|IX TCO 2022|Cristalina/GO|COSEC / FOG|
+|X TCO 2023|Brasília/DF|FODF / CBO|
+|XI TCO 2024|Hidrolândia/GO|FOG|
+|XII TCO 2025|Região de Bonito/MS|FOMS|
+|XIII TCO 2026|Distrito Federal|FODF / CBO|
+|XIV TCO 2027|Caldas Novas/GO|FOG / COER|
+
+**31.9** Copa Nordeste (COPANE)
+
+**31.9.1** Abrangência e Entidades Fundadoras: Competição regional que engloba as cinco Federações da Região Nordeste: Federação de Orientação do Ceará (FECORI), Federação de Orientação do Rio Grande do Norte (FORN), Federação de Orientação da Paraíba (FOP), Federação de Orientação de Pernambuco (FEOPE) e Federação Baiana de Orientação (FBO).
+
+**31.9.2** Rodízio de Sedes: A competição cumpre rodízio regular de organização entre as cinco federações e seus clubes afiliados.
+
+**31.9.3** Histórico de realização de eventos:
+
+|**Evento/Ano**|**Local**|**Organizador**|
+|-------|-------|-------|
+|I COPANE 2011|Fortaleza - CE|FECORI|
+|II COPANE 2012|João Pessoa/PB|FOP / Clubes Locais|
+|III COPANE 2013|São José de Mipibu/RN|FORN / COP|
+|IV COPANE 2014|Maceió/AL|Organização Local / PST-FoEs|
+|V COPANE 2015|Mata de São João/BA (Praia do Forte / Imbassaí)|FBO|
+|VI COPANE 2016|Cumbuco (Caucaia)/CE|FECORI|
+|VII COPANE 2017|Mataraca / Barra de Camaratuba/PB|FOP|
+|VIII COPANE 2018|Porto de Galinhas/PE|FEOPE|
+|IX COPANE 2019|Barra do Cunhaú/RN|FORN / Mandacaru Nordeste|
+|X COPANE 2022|Lucena/PB|FOP|
+|XI COPANE 2023|Salvador/BA|FBO|
+|XII COPANE 2024|Canguaretama/RN|FORN|
+|2025|Não realizada (CAMBOS no CE)|-|
+|XIII COPANE 2026|Porto de Galinhas/PE|FEOPE|
+|XIV COPANE 2027|Fortim/CE|FECORI|
+
+**31.9.4** Vinculação Obrigatória de Categoria: O atleta deve se inscrever obrigatoriamente na mesma categoria em que compete no Campeonato Estadual de sua federação de origem no ano vigente, sendo permitida a alteração apenas para um grau de dificuldade superior.
 
 ### 32 CAMPEONATOS  ESTADUAIS
 
-**32.1** *Formato:* os regulamentos dos eventos estaduais deverão ser elaborados em cumprimento as *ROP* da CBO, devendo ser apresentados até 1 (um) mês antes do início da competição em tela, para a Diretoria Técnica da CBO, visando a análise e ratificação/retificação pela Comissão de Regras. A não observância desta regra poderá acarretar a não aceitação do ranking estadual da federação.
+**32.1** *Formato:* Os Campeonatos Estaduais de Orientação são eventos regulamentados pelas respectivas Federações Estaduais. Os regulamentos deverão ser elaborados em conformidade com as *ROP* da CBO e submetidos à Diretoria Técnica da CBO, com antecedência mínima de 1 (um) mês da data de início da competição, para análise e aprovação pela Comissão de Regras. A não observância deste procedimento poderá acarretar a não homologação do ranking estadual da Federação para fins de reconhecimento pela CBO.
 
 **32.2** Os campeonatos estaduais (*Sprint* ou *Floresta*) deverão ter, *para ser válida sua pontuação no Ranking Nacional*, no mínimo três percursos no somatório de pontos do resultado final. Esta imposição busca manter uma condição mínima para não haver grandes disparidades nas formações de ranking.
 
 **32.3** Categorias
 
-**32.3.1** O modelo de categorias para os *estaduais* ficará a **critério da federação** (Modelo CBO ou modelo aglutinado), utilizando a tabela de categorias definida na regra 2.1, para fins de distribuição dos atletas.
+**32.3.1** O modelo de categorias para os *estaduais* ficará a **critério da federação** (Modelo CBO ou modelo aglutinado), utilizando a tabela de categorias definida na regra 2, para fins de distribuição dos atletas.
 
 **32.3.2** Nos eventos **estaduais as Federações** poderão criar **CATEGORIAS ESPECIAIS** para suprir a extinção das categorias “N” (Novatos), conforme descrito na Regra 2.1.8. Neste caso o próprio organizador definirá o valor das taxas de inscrições para estas categorias, sendo responsável por todas as medidas técnicas e administrativas decorrentes desta decisão, bem como a segurança destes atletas conforme normatizado nas regras 6.8 e 6.9.
 
@@ -1381,7 +1402,7 @@ Conforme normatizado Apêndice 9.
 
 **32.4** Ranking
 
-**32.4.1** No caso de categorias aglutinadas, os atletas serão reposicionados no resultado final do estadual quanto à pontuação dentro de sua categoria de idade e grau de dificuldade, para questões do cômputo de pontos para o ranking nacional, conforme a regra 2.1 das ROP, seguindo modelo na tabela abaixo:
+**32.4.1** No caso de categorias aglutinadas, os atletas serão reposicionados no resultado final do estadual quanto à pontuação dentro de sua categoria de idade e grau de dificuldade, para questões do cômputo de pontos para o ranking nacional, conforme a regra 2.1, seguindo modelo na tabela abaixo:
 
 |**Classificação final (estadual)**|**Repasse para o Ranking CBO**|**Repasse para o Ranking CBO**|
 |-------|-------|-------|
@@ -1395,11 +1416,13 @@ Conforme normatizado Apêndice 9.
 
 **32.4.2** O reposicionamento é de responsabilidade da diretoria da federação de cada estado. Os resultados estaduais não reposicionados serão desconsiderados pela diretoria da CBO para fins de ranking.
 
-**32.4.3** A federação é responsável por enviar a CBO os resultados de todos os atletas participantes do estadual e dos municipais para fins de ranking, conforme modelo da regra 21.5.5.
+**32.4.3** *Eventos estaduais não poderão ser utilizados como etapas válidas para rankings ou classificações de eventos municipais*. Essas competições possuem *natureza distinta*, com diferenças significativas no *grau de competitividade*, no *nível técnico* e no *contexto organizacional*, não sendo possível equipará-las para fins de pontuação ou classificação.
+
+**32.4.4** A federação é responsável por enviar a CBO os resultados de todos os atletas participantes do estadual e dos municipais (mesmo que o atleta seja de outra federação/clube), para fins de ranking, conforme modelo da regra 21.5.5.
 
 ### 33 CAMPEONATOS  MUNICIPAIS
 
-**33.1** Os regulamentos dos eventos municipais serão controlados pelas Federações e deverão ser elaborados em cumprimento as ROP/CBO. A não observância desta regra poderá acarretar a não aceitação para fins de inclusão dos pontos no ranking.
+**33.1** Formato Os regulamentos dos eventos municipais são de responsabilidade das respectivas Federações Estaduais e seus Clubes, que deverão assegurar sua conformidade com as REGRAS DE ORIENTAÇÃO PEDESTRE (ROP). O descumprimento das disposições deste regulamento poderá acarretar a não homologação dos resultados do evento para fins de atribuição de pontos aos atletas nos rankings oficiais da CBO.
 
 **33.2** Os Campeonatos Municipais, têm como objetivo fortalecer a estrutura organizacional da orientação em todas as esferas, promovendo um desenvolvimento homogêneo de acordo com as especificidades da modalidade em nível local.
 
@@ -1413,17 +1436,16 @@ Conforme normatizado Apêndice 9.
 
 **33.4** Excepcionalmente, os Árbitros dos eventos municipais poderão ser do próprio Clube, caso exista apenas um no município. Neste caso deve atuar de acordo com as funções específicas para um Árbitro de Evento e possuir Licença de Árbitro válida, expedida pelo Conselho de Arbitragem da CBO. Essa medida contribui para a sustentabilidade financeira e operacional dos clubes locais.
 
-**33.6** Os campeonatos municipais (Sprint ou floresta), **não exigem número mínimo de etapas** para ser válida sua pontuação no Ranking Nacional. Isso ocorre porque os eventos municipais atribuem pontuação por participação, sem impacto competitivo direto, devido às grandes variações de formato e nível técnico. Essa medida atende tanto atletas que valorizam o ranking quanto aqueles que priorizam a vivência esportiva, sem gerar distorções entre os diferentes níveis de competição que existem hoje.
+**33.5** Os campeonatos municipais (Sprint ou floresta), **não exigem número mínimo de etapas** para ser válida sua pontuação no Ranking Nacional. Isso ocorre porque os eventos municipais atribuem pontuação por participação, sem impacto competitivo direto, devido às grandes variações de formato e nível técnico. Essa medida atende tanto atletas que valorizam o ranking quanto aqueles que priorizam a vivência esportiva, sem gerar distorções entre os diferentes níveis de competição que existem hoje.
 
-**33.7** Categorias
+**33.6** Categorias
 
-**33.7.1** O modelo de categorias para os **municipais** ficará **a critério da respectiva Federação** (Modelo CBO ou modelo aglutinado), utilizando a tabela de categorias definida na regra 2.1, para fins de distribuição dos atletas.
+**33.6.1** O modelo de categorias para os **municipais** ficará **a critério da respectiva Federação** (Modelo CBO ou modelo aglutinado), utilizando a tabela de categorias definida na regra 2.1, para fins de distribuição dos atletas.
 
-**33.7.2** Nos eventos **municipais as Federações** poderão criar **CATEGORIAS ESPECIAIS** para suprir a extinção das categorias “N” (Novatos), conforme descrito na Regra 2.1.8. Neste caso o próprio organizador definirá o valor das taxas de inscrições para estas categorias, sendo responsável por todas as medidas técnicas e administrativas decorrentes desta decisão, bem como a segurança destes atletas conforme normatizado nas regras 6.8 e 6.9.
+**33.6.2** Nos eventos **municipais as Federações** poderão criar **CATEGORIAS ESPECIAIS** para suprir a extinção das categorias “N” (Novatos), conforme descrito na Regra 2.1.8. Neste caso o próprio organizador definirá o valor das taxas de inscrições para estas categorias, sendo responsável por todas as medidas técnicas e administrativas decorrentes desta decisão, bem como a segurança destes atletas conforme normatizado nas regras 6.8 e 6.9.
 
-**33.7.3** É responsabilidade dos dirigentes dos clubes a adequada distribuição/inscrição dos atletas nas categorias disputadas nos eventos municipais, tanto técnica como física, seguindo fielmente as orientações previstas na regra 2 e seus complementos.
+**33.6.3** É responsabilidade dos dirigentes dos clubes a adequada distribuição/inscrição dos atletas nas categorias disputadas nos eventos municipais, tanto técnica como física, seguindo fielmente as orientações previstas na regra 2 e seus complementos.
 
-**33.7.4** O grau de dificuldade “N”, por não ser considerado competitivo, tem o objetivo de aprendizado do atleta, entretanto todos os que participarem das categorias com este grau de dificuldade poderão receber medalhas de participação ou por classificação, ficando a critério do organizador a forma que as medalhas serão distribuídas, definido no boletim do evento.
 
 ### 34 COMPETIÇÕES DE REVEZAMENTO DE EQUIPES
 
@@ -1433,11 +1455,11 @@ Conforme normatizado Apêndice 9.
 
 **34.3** A competição será disputada por trios masculinos (H), femininos (D) e/ou misto (M) devendo ter um atleta do sexo oposto aos demais, conforme os eventos a seguir:
 
-**34.3.1** *Revezamento do CamBOr*  
-- trios de atletas do mesmo clube, sendo distribuídos de acordo com o gênero e faixas etárias; e  
-- trios de atletas de qualquer clube, sendo categoria única, sem restrição de idade e gênero.
+**34.3.1** *Revezamento do CAMBOR*  
+- Trios de atletas do mesmo clube, sendo distribuídos de acordo com o gênero e faixas etárias;  
+- Trios de atletas de qualquer clube, sendo categoria única, sem restrição de idade e gênero.
 
-**34.3.2** *Revezamento do CamBOr Master*  
+**34.3.2** *Revezamento do CAMBOR MÁSTER*  
 - Não haverá restrições à composição dos trios quanto aos clubes e/ou federações dos participantes, cujo principal objetivo é o congraçamento entre os atletas participantes.
 
 **34.4** As categorias do revezamento de equipes, independente da competição que a enquadra, serão divididas de acordo com os gêneros, faixas etárias e graus de dificuldade, conforme segue:
@@ -1454,11 +1476,11 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 |HD VIP / H VIP / D VIP|Acima de 65 anos|B|
 |ABERTO (atletas de qualquer clube ou gênero)|Qualquer idade|B|
 
-**34.5** Para o CamBOr, os clubes serão os responsáveis para realizar as inscrições de todas as suas equipes, através de um representante nomeado exclusivamente para isso, que deverá cumprir as informações divulgadas nos boletins do evento, referentes ao procedimento a ser adotado para efetivar estas inscrições.
+**34.5** Para o CAMBOR, os clubes serão os responsáveis para realizar as inscrições de todas as suas equipes, através de um representante nomeado exclusivamente para isso, que deverá cumprir as informações divulgadas nos boletins do evento, referentes ao procedimento a ser adotado para efetivar estas inscrições.
 
 **34.6** Na organização dos trios mistos, **obrigatoriamente** o 3º atleta deverá ser uma Dama.
 
-**34.7** Será permitido realizar alterações nas constituições dos trios, somente dentro das respectivas categorias, *até às 14 horas do dia anterior* à competição de revezamento (limite máximo). Os casos excepcionais, quando houverem, serão decididos pelo Árbitro do evento.
+**34.7** Será permitida a alteração da composição dos trios, exclusivamente dentro das respectivas categorias, *até as 14h do dia anterior* à realização da competição de revezamento. Solicitações excepcionais, devidamente justificadas, serão submetidas à apreciação e decisão do Árbitro do evento.
 
 **34.8** As inscrições na categoria *Aberto* poderão ser efetivadas em comum acordo por um dos representantes dos Clubes formadores deste trio, ou ainda individualmente, pelos próprios atletas de forma avulsa, porém, neste caso, fica a critério do organizador constituir os trios arbitrariamente, sem direito a contestação pelos atletas ou clubes.
 
@@ -1472,7 +1494,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 
 **34.10.2** Mediante autorização do controlador de partida e, após executadas todas as fases da pré-partida, os primeiros atletas atrasados poderão partir, sendo considerada a contagem do seu tempo a partir do horário oficial de início da competição. Os 2º e 3º atletas que chegarem atrasados serão penalizados, acrescentando-se ao seu tempo de percurso o tempo decorrido desde o horário oficial de início da competição, até a entrada dos mesmos no dispositivo.
 
-**34.10.3** A critério do árbitro do evento, após 1 hora (para Percurso Sprint) ou 1 hora e 30 minutos (para percurso floresta) da partida dos primeiros atletas, todos os atletas remanescentes dos trios de revezamento, que por ventura ainda não tenham partido devido o atleta anterior de seu trio ainda não ter chegado, poderão ser autorizados a partir sob a supervisão do controlador de partida. Os números dos trios e o horário de partida serão devidamente anotados, fins controle e ajuste aos seus tempos de percurso na apuração.
+**34.10.3** A critério do árbitro do evento, após 1 hora (para Percurso Sprint) ou 1 hora e 30 minutos (para percurso floresta) da partida dos primeiros atletas, todos os atletas remanescentes dos trios de revezamento, que porventura ainda não tenham partido devido o atleta anterior de seu trio ainda não ter chegado, poderão ser autorizados a partir sob a supervisão do controlador de partida. Os números dos trios e o horário de partida serão devidamente anotados, fins controle e ajuste aos seus tempos de percurso na apuração.
 
 **34.10.4** Na transição dos trios e na chegada deverá ser observado o seguinte:  
 > **a.** durante a transição o atleta sucessor somente poderá partir mediante o toque de mão do seu antecessor na chegada.  
@@ -1482,7 +1504,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 
 **34.11** A classificação final das equipes por categoria será de acordo com a ordem de chegada dentro das respectivas categorias.
 
-**34.12** *No caso do revezamento de clubes do CamBOr*, a apuração do resultado final da competição entre clubes atribuirá a pontuação de acordo com a classificação de cada trio em sua respectiva categoria, conforme a seguir:
+**34.12** *No caso do revezamento de clubes do CAMBOR*, a apuração do resultado final da competição entre clubes atribuirá a pontuação de acordo com a classificação de cada trio em sua respectiva categoria, conforme a seguir:
 
 **34.12.1** Trios formados por atletas do mesmo Clube
 > **a.** de acordo com a classificação de cada trio em sua respectiva categoria até o 26º lugar, cada clube receberá o somatório dos pontos obtidos *individualmente x 3* conforme a seguir:
@@ -1502,7 +1524,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 > **b.** esta normatização tem caráter inclusivo, proporcionando a participação de atletas avulsos pontuando para seus respectivos clubes, além de oportunizar que as entidades com menor expressão no contexto esportivo nacional somem pontos para o *Ranking Brasileiro de Clubes*.  
 > **c.** será concedida a pontuação mínima para a categoria, não inferior a 30 (trinta) pontos, para todas as equipes que correram em um percurso que foi anulado pelo Júri Técnico.
 
-**34.13** Será declarado *Campeão do Revezamento de Clubes* do CamBOr, o clube que obtiver o maior número de pontos, conforme o item 34.12.1.
+**34.13** Será declarado *Campeão do Revezamento de Clubes* do CAMBOR, o clube que obtiver o maior número de pontos, conforme o item 34.12.1.
 
 **34.14** Em caso de empate ficará mais bem classificado o clube que:  
 > **a.** obtiver o maior número de 1º lugar, 2º lugar e 3º lugar de trios formados por atletas do mesmo clube;  
@@ -1517,11 +1539,11 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 
 **34.18** Em caso de um percurso ser anulado pelo júri técnico, a premiação será mantida.
 
-**34.19** O Clube campeão, bem como o 2º e 3º classificados do *Revezamento de Clubes* do CamBOr serão premiados com troféus.
+**34.19** O Clube campeão, bem como o 2º e 3º classificados do *Revezamento de Clubes* do CAMBOR serão premiados com troféus.
 
-**34.20** Todos os atletas (menos *ELITES*, Ranking Especial), que participarem do *Revezamento de Clubes* do CamBOr receberão um bônus de 10 (dez) pontos, individualmente, no Ranking de Atletas da CBO, independentes de categoria e classificação, exceto os desclassificados.
+**34.20** Todos os atletas (menos *ELITES*, Ranking Especial), que participarem do *Revezamento de Clubes* do CAMBOR receberão um bônus de 10 (dez) pontos, individualmente, no Ranking de Atletas da CBO, independentes de categoria e classificação, exceto os desclassificados.
 
-## CAPITULO III
+## CAPÍTULO III – ARBITRAGEM
 
 ### 35 ARBITRAGEM
 
@@ -1531,7 +1553,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 
 **35.3** As federações estaduais deverão designar um Árbitro para todos os eventos sob suas responsabilidades.
 
-**35.4** Todos os Árbitros para eventos da CBO deverão ter licença de Árbitro da CBO, sendolhe vedado ter qualquer responsabilidade com alguma equipe participante.
+**35.4** Todos os Árbitros para eventos da CBO deverão ter licença de Árbitro da CBO, sendo-lhe vedado ter qualquer responsabilidade com alguma equipe participante.
 
 **35.5** O Árbitro da CBO assegurará que todas as regras serão seguidas. As omissões e os enganos devem ser evitados, devendo a imparcialidade reinar absoluta. O Árbitro da CBO tem autoridade para exigir e fazer ajustes que julgar necessários para satisfazer às exigências do evento e uma vez que forem feitas as determinações, nada mais poderá ser mudado, sem que o mesmo delibere sobre tais alterações.
 
@@ -1553,16 +1575,16 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 
 **35.9** Um ou mais assistentes podem ser designados pelo Conselho de Arbitragem para auxiliar o Árbitro da CBO, particularmente no que tange aos campos de cartografia, percursos, finanças, patrocinadores e mídia.
 
-**35.10** O Árbitro da CBO fará até 3 visitas: a primeira, logo que for designado; a segunda, entre uma ano e seis meses antes da competição; e a terceira, 3 a 4 meses antes da competição. Após cada visita, o Árbitro emitirá um Relatório de Visita e, após a competição, enviará à diretoria técnica da CBO, com cópias para o Organizador e para o Conselho de Arbitragem, o Relatório final de sua atuação como Árbitro.
+**35.10** O Árbitro da CBO fará até 3 visitas: a primeira, logo que for designado; a segunda, entre um ano e seis meses antes da competição; e a terceira, 3 a 4 meses antes da competição. Após cada visita, o Árbitro emitirá um Relatório de Visita e, após a competição, enviará à diretoria técnica da CBO, com cópias para o Organizador e para o Conselho de Arbitragem, o Relatório final de sua atuação como Árbitro.
 
 ### 36 RECLAMAÇÕES
 **36.1** Uma reclamação pode ser feita ao Diretor do Evento sobre infrações destas regras ou às diretrizes da organização ou irregularidade detectada antes ou durante o evento.
 
 **36.2** O prazo para a apresentação de uma reclamação, no que se refere a resultados, será de até 30 minutos após a divulgação dos **resultados parciais** do percurso/competição, considerando que:
 
-> **§1º** – Todos os resultados parciais divulgados logo após o encerramento das apurações de uma competição, validade dos percursos e tempos, possuem caráter estritamente **provisório**.  
-> **§2º** – Compete exclusivamente ao Organizador divulgar amplamente e compartilhar de forma imediata, pelos meios oficiais de comunicação disponibilizados no evento (editais físicos e/ou digitais), a publicação dos resultados provisórios, registrando expressamente o **horário de início e término** do prazo regulamentar para o protocolo de reclamações.  
-> **§3º** – Os resultados só atingirão o “status” de **oficiais** (*Official Results*) após o término do prazo de 30 minutos para interposição de Reclamações ou, havendo contestação, após o julgamento definitivo das reclamações pelo Diretor do Evento ou pelo Árbitro no caso de eventuais protestos apresentados ao **Júri Técnico**.
+> **a.** Todos os resultados parciais divulgados logo após o encerramento das apurações de uma competição, validade dos percursos e tempos, possuem caráter estritamente **provisório**.  
+> **b.** Compete exclusivamente ao Organizador divulgar amplamente e compartilhar de forma imediata, pelos meios oficiais de comunicação disponibilizados no evento (editais físicos e/ou digitais), a publicação dos resultados provisórios, registrando expressamente o **horário de início e término** do prazo regulamentar para o protocolo de reclamações.  
+> **c.** Os resultados só atingirão o “status” de **oficiais** (*Official Results*) após o término do prazo de 30 minutos para interposição de Reclamações ou, havendo contestação, após o julgamento definitivo das reclamações pelo Diretor do Evento ou pelo Árbitro no caso de eventuais protestos apresentados ao **Júri Técnico**.
 
 **36.3** Uma reclamação somente pode ser feita por competidores e/ou representantes de clubes ou federações.
 
@@ -1606,7 +1628,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 > **c.** Um responsável técnico da organização.
 
 **38.4** Prerrogativas e procedimentos  
-> **a.** Os membros do júri técnico devem conhecer as ROP e as informações específicas do evento constantes em todas as publicações relacionadas (boletins, avisos e erratas).  
+> **a.** Os membros do júri técnico devem conhecer este regulamento e as informações específicas do evento constantes em todas as publicações relacionadas (boletins, avisos e erratas).  
 > **b.** As decisões serão tomadas mediante votação, por meio do levantamento de um braço ou mesmo por escrito conforme o caso. O árbitro deve liderar o júri, mas não tem direito a voto. O responsável técnico da organização não tem direito a voto, sendo que seu papel é apenas consultivo;  
 > **c.** Qualquer julgamento que diga respeito a faltas às regras da competição ou ao esportivismo, que possa levar à desclassificação de um ou mais atletas concorrentes, bem como a anulação de uma categoria, não pode ser levado a efeito sem que os três membros do júri estejam presentes, além do Árbitro do evento.  
 > **d.** O Árbitro do Evento realizará esforços no sentido de reunir todos os elementos materiais e as testemunhas necessárias susceptíveis de esclarecer o júri. O Árbitro é responsável por elaborar um relatório escrito, contendo todas as decisões e medidas tomadas pelo Júri Técnico.  
@@ -1638,7 +1660,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 
 **40.2** *O Árbitro terá 30 dias* para encaminhar o seu relatório à CBO, para os eventos nacionais e regionais, ou para a diretoria da respectiva federação, nos casos das competições estaduais ou municipais.
 
-## CAPITULO IV
+## CAPÍTULO IV – EQUIPE NACIONAL
 ### 41 EQUIPE NACIONAL
 
 **41.1** Todos os dirigentes e atletas devem fazer o máximo de esforços para que qualquer pessoa que representar o Brasil em eventos internacionais use dignamente a Bandeira do Brasil, uniforme e distintivo da CBO.
@@ -1677,7 +1699,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 > **e.** Assegurar aos pais ou responsáveis, no caso de orientistas menores de idade, que os atletas sob sua responsabilidade serão conduzidos com segurança e de maneira adequada, no transcorrer das competições; e  
 > **f.** Organizar o plano esportivo anual (Anexo L).
 
-**42.4** Todo o dirigente que chefiar a delegação Brasileira deverá fazer um relatório de seu trabalho e apresentar à CBO, até 30 dias após o retorno do mesmo.
+**42.4** Todo dirigente que chefiar a Delegação Brasileira deverá elaborar um relatório das atividades desenvolvidas durante sua missão e encaminhá-lo à CBO no prazo máximo de 30 (trinta) dias, contados a partir de seu retorno ao Brasil.
 
 ## Apêndice 1 - COMISSÃO ORGANIZADORA
 **1.** Todas as competições oficiais de orientação devem ser conduzidas por uma comissão organizadora.
@@ -1689,7 +1711,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
   2. TRAÇADOR(ES) DE PERCURSOS;
   3. MAPEADOR(ES);
   4. CONTROLADOR DE PARTIDA, com mais cinco auxiliares por estrutura de partida;
-  5. CONTROLADOR DE CHEGADA, com mais cinco auxiliares por estrutura de chegada;
+  5. CONTROLADOR DE CHEGADA, c/ mais cinco auxiliares por estrutura de chegada;
   6. GERENTE DE ARENA;
   7. ASSISTÊNCIA MÉDICA E RESGATE;
   8. CONTROLADOR DE ESTACIONAMENTO E ACESSO, com mais três auxiliares;
@@ -1758,7 +1780,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 
 **13.** Em evento que for usado o Sistema de Picotador Mecânico, em casos excepcionais, deverá ser emitido um informativo técnico normatizando todos os procedimentos de apuração e classificação. Neste caso pode se consultar as regras anteriores da CBO que, ainda traziam os procedimentos com este sistema.
 
-**14.** Está autorizado o uso do Sistema SPORTident Air + system (raio de ~30cm), em todas as provas dos eventos Nacionais e Regionais da CBO, desde que os equipamentos necessários para o perfeito funcionamento, apresentem as condições ideais. Devendo ainda todos os atletas serem informados através de boletim ou informativos de como o sistema estará configurado.  Cabe ressaltar que o tipo de SI-Card a ser usado pelo atleta faz parte do material individual de cada um.
+**14.** Está autorizado o uso do Air + system (raio de ~30cm), em todas as provas dos eventos Nacionais e Regionais da CBO, desde que os equipamentos necessários para o perfeito funcionamento, apresentem as condições ideais. Devendo ainda todos os atletas serem informados através de boletim ou informativos de como o sistema estará configurado.  Cabe ressaltar que o tipo de SI-Card a ser usado pelo atleta faz parte do material individual de cada um.
 
 ## Apêndice 3 - CONSCIÊNCIA ECOLÓGICA
 
@@ -1865,7 +1887,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 
 **3.5** Não complicar as escolhas de rota O traçador pode ver escolhas de rota que nunca serão usadas e pode desperdiçar tempo construindo problemas complicados. O traçador de percursos deve ter em mente que os atletas em competição não perdem tempo planejando a rota.
 
-**3.6** Evitar percursos que não exijam a parte física Devem ser montados percursos de forma que os competidores tenham um equilíbrio entre a corrida e o jogo técnico para o nível e habilidade deles, se necessário para isso, utilizandose dos tempos dos atletas de cada categoria nas 3 (três) competições anteriores do mesmo nível, para avaliação e estabelecimento do nível técnico e físico dos percursos propostos.
+**3.6** Evitar percursos que não exijam a parte física Devem ser montados percursos de forma que os competidores tenham um equilíbrio entre a corrida e o jogo técnico para o nível e habilidade deles, se necessário para isso, utilizando-se dos tempos dos atletas de cada categoria nas 3 (três) competições anteriores do mesmo nível, para avaliação e estabelecimento do nível técnico e físico dos percursos propostos.
 
 ### 4. O TRAÇADOR DE PERCURSO
 
@@ -1898,7 +1920,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 > **a.** do atendimento às legislações ambientais e de segurança vigentes aplicáveis e demais requisitos relacionados;  
 > **b.** da minimização dos riscos à vida e da manutenção da integridade física e mental de todas as pessoas envolvidas direta ou indiretamente com os eventos oficiais da CBO;  
 > **c.** do fomento da prática da modalidade de forma responsável em áreas naturais com o intuito de promover o desenvolvimento da orientação no Brasil;  
-> **d.** do uso responsável de recursos naturais e busca constante de alternativas de redução da utilização dos mesmos; e  
+> **d.** do uso responsável dos recursos naturais e da busca contínua por alternativas que reduzam seu consumo; e  
 > **e.** da minimização dos impactos ambientais e sociais gerados.
 
 ### 4. RESPONSABILIDADES
@@ -1988,7 +2010,7 @@ As regras gerais de segurança encontram-se descritas a seguir:
 
 **6.2.3** Atendimento a vítima: O Gestor de Segurança, ou a primeira pessoa que tiver contato com o acidentado, deverá manter a calma e avaliar a situação antes do início das ações de socorro, a fim de verificar possíveis riscos e perigos adicionais que possam estar presentes no cenário e a possibilidade de a vítima ainda estar viva, de acordo com a gravidade da lesão (Ex.: Esmagamento do crânio indicativo de óbito);
 
-**6.2.4** Os socorristas deverão iniciar as ações por meio da avaliação preliminar da vítima, observando existência de deformidades indicativas de ossos quebrados, danos na coluna, hemorragias, perfurações ou esmagamento de órgãos, presença dos sinais vitais, priorizando as manobras de reanimação cárdio-pulmonar, contenção de hemorragias, imobilização de membros e transporte da vítima, nessa ordem ou conforme o caso;
+**6.2.4** Os socorristas deverão iniciar as ações por meio da avaliação preliminar da vítima, observando existência de deformidades indicativas de ossos quebrados, danos na coluna, hemorragias, perfurações ou esmagamento de órgãos, presença dos sinais vitais, priorizando as manobras de reanimação cardiopulmonar, contenção de hemorragias, imobilização de membros e transporte da vítima, nessa ordem ou conforme o caso;
 
 **6.2.5** Transporte da vítima: após a prestação dos primeiros socorros imediatos, a vítima deverá ser colocada na maca de emergência e transportada até o local de acesso da ambulância ou veículo de socorro, se for o caso;
 
@@ -2029,7 +2051,7 @@ As técnicas de gestão de riscos e segurança adotadas pela Confederação Bras
 
 **7.1.2** Perigo: Fonte ou situação com potencial para provocar danos. Relatar na Planilha a fonte ou situação com potencial para provocar Danos. NOTA: o termo perigo pode ser qualificado de maneira a definir a sua origem ou a natureza do Dano esperado (por exemplo: perigo de choque elétrico, perigo de colisão, perigo de corte, perigo tóxico, perigo de fogo, perigo de afogamento);
 
-**7.1.3** Danos: Modificação causada à saúde segurança do atleta ou colaborador decorrente das atividades. Especificar na Planilha em termos de lesão, doença, dano à propriedade, dano ao meio ambiente do local da atividade, ou uma combinação destes;
+**7.1.3** Danos: Alteração prejudicial à saúde ou à segurança do atleta ou colaborador, resultante das atividades. Na Planilha, descrever como lesão, doença, dano à propriedade, dano ao meio ambiente do local da atividade ou uma combinação desses;
 
 **7.1.4** Nível de Risco:
 
@@ -2152,7 +2174,7 @@ Estas Diretrizes devem fazer do planejamento e execução do Plano de Gestão de
 
 > **e.** Ingestão de Líquidos (Hidratação) Durante exercícios vigorosos em ambientes quentes, ocorre perda significativa de líquidos pelo suor, o que pode comprometer o desempenho e aumentar o risco de problemas térmicos. Para reduzir a desidratação: Antes do exercício: Ingerir 5 a 7 ml de líquido por kg de peso corporal entre 2 e 4 horas antes da atividade (aprox. 350 - 490 ml para uma pessoa de 70 kg). Opcionalmente, consumir mais 3 a 5 ml/kg cerca de 20 - 30 minutos antes. Pequenas quantidades de sódio podem ajudar na retenção de líquidos. Durante o exercício: Iniciar a hidratação desde o começo e manter intervalos regulares. Consumir 400 a 800 ml por hora, ajustando conforme intensidade, taxa de suor e condições ambientais. Em atividades com duração superior a 60 minutos, utilizar bebidas esportivas contendo carboidratos (6–8%) e sódio para repor energia e eletrólitos. Após o exercício: Repor aproximadamente 150% do peso perdido durante a atividade (ex.: perda de 500 g → ingerir 750 ml), avaliando pela variação de peso corporal e cor da urina. Essas orientações ajudam a manter o equilíbrio hídrico, prevenir desidratação e garantir segurança durante esforços prolongados no calor. A desidratação raramente é a única causa de doenças relacionadas ao calor, mas manter uma ingestão adequada de líquidos, ajuda no controle da temperatura corporal. Carboidratos e eletrólitos presentes em bebidas esportivas contribuem para manter o desempenho em eventos de resistência. A ingestão de água superior à perda de suor em eventos que duram várias horas pode levar à condição prejudicial chamada hiponatremia (baixo nível de sódio no sangue).
 
-> **f.** Ondas de calor, clima excepcionalmente quente e viagens É necessário cuidado extra durante ondas de calor fora de época ou clima incomumente quente ou úmido, ou ao viajar de uma região fria para um clima quente ou úmido. Nessas circunstâncias, os atletas não estão aclimatados e correm maior risco de doenças relacionadas ao calor se mantiverem a mesma intensidade de exercício do clima frio.
+> **f.** Ondas de calor, clima excepcionalmente quente e viagens É necessário adotar cuidados adicionais durante ondas de calor fora de época, períodos de temperaturas ou umidade excepcionalmente elevadas, bem como ao viajar de regiões frias para regiões de clima quente ou úmido. Nessas circunstâncias, os atletas ainda não estão aclimatados às novas condições climáticas e, portanto, apresentam maior risco de desenvolver doenças relacionadas ao calor, especialmente se mantiverem a mesma intensidade de esforço físico praticada em condições de clima frio.
 
 > **g.** Idade e Condições Médicas Se você teve recentemente febre alta, infecção, diarreia ou vômito, NÃO deve participar de exercícios intensos. Pessoas com mais de 65 anos ou que sofrem de diversas condições médicas, que tomam medicamentos ou estão grávidas podem ter dificuldades para se exercitar no calor. Exemplos incluem: asma, diabetes, problemas cardíacos, epilepsia, sobrepeso e obesidade. Medicamentos podem incluir até aqueles comprados sem prescrição. Se não tiver certeza sobre os efeitos, consulte seu médico ou farmacêutico.
 
@@ -2167,7 +2189,7 @@ Estas Diretrizes devem fazer do planejamento e execução do Plano de Gestão de
   - Continue o resfriamento. Se possível, utilize uma banheira rasa de lona ou plástico com água gelada (5-10 minutos)
   - Se necessário, continue o resfriamento durante o transporte ao hospital Observação: Após o exercício, a temperatura corporal só pode ser medida com precisão no reto, pois boca e axila subestimam seriamente a temperatura real. Temperatura retal acima de 41°C é perigosa. A medição retal deve ser feita apenas por médico ou enfermeiro.
 
-## Apêndice 6 - SISTEMA DE RANKING NACIONAL ELITE (2027) / RANKING NACIONAL DE ORIENTAÇÃO (RNO) e RANKING NACIONAL SPRINT (RNS)
+## Apêndice 6 - SISTEMA DE RANKING NACIONAL ELITE / RANKING NACIONAL DE ORIENTAÇÃO (RNO) e RANKING NACIONAL SPRINT (RNS)
 
 ### 1. INTRODUÇÃO
 O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no sistema N3 Sport Points utilizado pela IOF, buscando proporcionar a formação de um ranking nacional mais justo e criando um ambiente de desenvolvimento de nossos atletas colocando estes em melhores condições de representar o país em eventos internacionais.
@@ -2186,7 +2208,7 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 
 **3.1** O Ranking Nacional CBO está dividido em Provas Sprint (RANKING NACIONAL SPRINT) e Provas de Floresta, distância Longa e Média (RANKING NACIONAL DE ORIENTAÇÃO), se fazendo melhor justiça na seleção de atletas para cada disciplina, seguindo a similaridade com o novo formato das competições da IOF.
 
-**3.2** Os pontos do Ranking Nacional devem ser ponderados de acordo com o nível do evento. Devem ser atribuídos mais pontos aos atletas que têm melhor resultado nos eventos de mais alto nível da CBO (CamBOr/CamBOs).
+**3.2** Os pontos do Ranking Nacional devem ser ponderados de acordo com o nível do evento. Devem ser atribuídos mais pontos aos atletas que têm melhor resultado nos eventos de mais alto nível da CBO (CAMBOR/CamBOs).
 
 **3.3** Em cada prova, as diferenças pontuais devem ser lineares em relação ao tempo; cada minuto deve valer o mesmo número de pontos a partir do tempo mais baixo até o mais alto.
 
@@ -2202,7 +2224,7 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 
 **4.2.2** RNS, Será formado pelo somatório das 5 (cinco) melhores pontuações obtidas, por cada atleta, entre todos os ERN de Sprint.
 
-**4.2.3** Os resultados ERN nacionais (CamBOr e CamBOS) e ERN regionais (Copa Sul, Copane, Troféu Cerrado e Troféu Sudeste), que formam o RNO e RNS, deixarão de ser computados quando da execução da competição homônima (por substituição). 4.2.3.1 Caso a competição homônima não for realizada no prazo de 24 meses, os resultados daquele ERN deixarão de ser computados no RNO ou RNS (prazo limite).
+**4.2.3** Os resultados ERN nacionais (CAMBOR e CAMBOS) e ERN regionais (Copa Sul, Copane, Troféu Cerrado e Troféu Sudeste), que formam o RNO e RNS, deixarão de ser computados quando da execução da competição homônima (por substituição). 4.2.3.1 Caso a competição homônima não for realizada no prazo de 24 meses, os resultados daquele ERN deixarão de ser computados no RNO ou RNS (prazo limite).
 
 **4.2.4** Os ERN Estaduais, deixarão de ser computados quando decorridos 12 meses de sua realização (por retirada).
 
@@ -2222,7 +2244,7 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 
 **6.1** Os tempos de realização das provas, de cada atleta, serão transformados em pontuação não ponderada, utilizando uma fórmula única. Esta pontuação será recalculada, para que o vencedor receba o fator de pontuação e os demais atletas receberão a pontuação ponderada proporcional.
 
-**6.2** EVENTOS NACIONAIS (CamBOr e CamBOS)
+**6.2** EVENTOS NACIONAIS (CAMBOR e CAMBOS)
 
 **6.2.1** RNO - Percursos floresta, longo e médio:
 
@@ -2334,7 +2356,7 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 
 **8.7.** Para a formação do ranking Elites, em caso de empate, a precedência é a vantagem do último confronto direto em provas nas competições; persistindo o empate, segue para o confronto direto anterior e assim sucessivamente.
 
-## Apêndice 7 - MÍDIA, PUBLICIDADE E PATROCINIO
+## Apêndice 7 - MÍDIA, PUBLICIDADE E PATROCÍNIO
 ### 1. DISPOSIÇÕES GERAIS
 
 **1.1** Em todos os eventos oficiais deve ser usada a logomarca oficial da CBO nos boletins, mapas, banners, informativos, etc., como forma de valorizar a marca da instituição, disponível no site da confederação.
@@ -2369,20 +2391,20 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 >§ 4º Durante a cerimônia de premiação os atletas agraciados com o diploma receberão estes simbolicamente preenchidos manualmente e, posteriormente, o Secretário Geral da CBO enviará o arquivo do diploma devidamente preenchido, via Whatsapp ou por e-mail.  
 >§ 5º Esta premiação é de responsabilidade exclusiva da CBO, sem ônus para os organizadores dos eventos. Figura 1 – Layout da medalha IOF-WRE-CBO Figura 2 – Layout do diploma IOF-WRE-CBO
 
-## Apêndice 9 - Campeonato Brasileiro de TrailO – (CamBraTO)
+## Apêndice 9 - Campeonato Brasileiro de TrailO – (CAMBRATO)
 *Regras para o Campeonato Brasileiro de TrailO*
 
 ### Artigo 1 - Definições
 
 **1.** O TrailO é uma disciplina que visa a capacidade de interpretação de um mapa e da sua relação com o terreno. Cada praticante visita, geralmente numa sequência definida, os pontos de controle dispostos no terreno. Usando o mapa que lhe é fornecido, com o auxílio de uma bússola, o praticante decide entre vários pontos de controle aquele que corresponde ao centro de um círculo desenhado no mapa, de acordo com a sua representação no cartão de descrição. A resposta é registrada em um cartão de controle ou em um chip, caso um sistema eletrônico seja utilizado.
 
-**1.1** O *Campeonato Brasileiro de TrailO* (CamBraTO), consiste em uma prova individual, em etapa única, e será realizado paralelamente ao CamBOr, sempre sob a supervisão da *Comissão de TrailO da CBO*, que indicará um Árbitro exclusivo para a competição, que em conjunto com a comissão organizadora optarão por qual modalidade será disputada.
+**1.1** O *Campeonato Brasileiro de TrailO* (CAMBRATO), consiste em uma prova individual, em etapa única, e será realizado paralelamente ao CAMBOR, sempre sob a supervisão da *Comissão de TrailO da CBO*, que indicará um Árbitro exclusivo para a competição, que em conjunto com a comissão organizadora optarão por qual modalidade será disputada.
 
-**1.2** A realização do CamBraTO, incluindo mapeamento, traçado e premiação é de responsabilidade dos organizadores do evento base, sob supervisão e coordenação do Árbitro de TrailO.
+**1.2** A realização do CAMBRATO, incluindo mapeamento, traçado e premiação é de responsabilidade dos organizadores do evento base, sob supervisão e coordenação do Árbitro de TrailO.
 
-**1.3** A equipe de montagem e arbitragem será específica do CamBraTO, podendo, após esta missão prioritária, auxiliar nas demais funções do evento base.
+**1.3** A equipe de montagem e arbitragem será específica do CAMBRATO, podendo, após esta missão prioritária, auxiliar nas demais funções do evento base.
 
-**1.4** Para evitar prejuízo aos atletas e permitir maior participação, o CamBraTO será realizado em dia que não coincida com outras provas oficiais do CamBOr.
+**1.4** Para evitar prejuízo aos atletas e permitir maior participação, o CAMBRATO será realizado em dia que não coincida com outras provas oficiais do CAMBOR.
 
 **2.** O meio de deslocamento pode ser:
 
@@ -2397,25 +2419,25 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 
 > **a.** Momento da competição:
 
->>**i.** Diurna;  
->>**ii.** Noturna.
+>> - Diurna;  
+>> - Noturna.
 
 >**b.** A ordem pela qual os pontos são visitados:
 
->>**i.** Em ordem específica (a sequência é predefinida);  
->>**ii.** Sem uma ordem específica (o praticante é livre de escolher a sequência de pontos a visitar).
+>> - Em ordem específica (a sequência é predefinida);  
+>> - Sem uma ordem específica (o praticante é livre de escolher a sequência de pontos a visitar).
 
 >**c.** O formato:
 
->>**i.** PreO (a prova consiste num determinado número de pontos de controle com limite de tempo total de execução de prova, com penalização se ultrapassado, acrescidos de alguns pontos cronometrados);  
->>**ii.** TempO (a prova consiste em pontos cronometrados apenas);  
->>**iii.** Sprint PreO (a prova consiste num determinado número de pontos de controle, com apenas respostas A ou Z, com limite de tempo reduzido).
+>> - PreO (a prova consiste num determinado número de pontos de controle com limite de tempo total de execução de prova, com penalização se ultrapassado, acrescidos de alguns pontos cronometrados);  
+>> - TempO (a prova consiste em pontos cronometrados apenas);  
+>> - Sprint PreO (a prova consiste num determinado número de pontos de controle, com apenas respostas A ou Z, com limite de tempo reduzido).
 
 ### Artigo 2 - Disposições Gerais
 
 **1.** A CBO segue, por definição-base, as regras internacionais para as provas de TrailO, Especificações Internacionais para Mapas de Sprint de Orientação (ISSprOM), Especificações Internacionais para Mapas de Orientação (ISOM), Princípios para o Traçado de Percursos, Diretrizes Técnicas de TrailO e Descrição dos Pontos de Controle.
 
-**2.** A CBO pode, eventualmente, permitir desvios pontuais a este conjunto de normas e regulamentos, desde que aprovados pela Comissão de TrailO da CBO, a pedido do Árbitro designado exclusivamente para o CamBraTO.
+**2.** A CBO pode, eventualmente, permitir desvios pontuais a este conjunto de normas e regulamentos, desde que aprovados pela Comissão de TrailO da CBO, a pedido do Árbitro designado exclusivamente para o CAMBRATO.
 
 ### Artigo 3 – Categorias
 
@@ -2426,9 +2448,9 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 
 **3.** Apenas os praticantes portadores de incapacidade física permanente, que lhes confira uma desvantagem significativa, têm direito a inscrever-se na categoria “PC”. É permitido a um atleta da classe “PC” inscrever-se em competição de “PreO” na categoria “Aberta”.
 
->§ A elegibilidade para a categoria "PC" deverá ser confirmada pela Comissão de TrailO da CBO, mediante apresentação de documento devidamente assinado por médico onde se ateste o tipo de incapacidade física e o seu caráter permanente.
+>§1º A elegibilidade para a categoria "PC" deverá ser confirmada pela Comissão de TrailO da CBO, mediante apresentação de documento devidamente assinado por médico onde se ateste o tipo de incapacidade física e o seu caráter permanente.
 
->§ A manutenção de silêncio durante a prova é obrigatória. É proibido realizar as provas ajudando ou obtendo ajuda de outros participantes, assim como perturbar a concentração de outros praticantes.
+>§2º A manutenção de silêncio durante a prova é obrigatória. É proibido realizar as provas ajudando ou obtendo ajuda de outros participantes, assim como perturbar a concentração de outros praticantes.
 
 ### Artigo 4 - Assistência aos Participantes da Categoria "PC"
 
@@ -2440,7 +2462,7 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 
 ### Artigo 5 - Informações do evento
 
-**1.** Informações acerca do CamBraTO devem ser dadas sob a forma de Boletim específico, publicados a parte dos boletins do CamBOr.
+**1.** Informações acerca do CAMBRATO devem ser dadas sob a forma de Boletim específico, publicados a parte dos boletins do CAMBOR.
 
 **2.** O Boletim deve incluir as seguintes informações técnicas:
 
@@ -2452,7 +2474,7 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 
 ### Artigo 6 - Ordem de Partida
 
-**1.** A partida dos praticantes deve ser aprovada pelo Árbitro do CamBraTO e, em regra, fazse de forma individual, por ordem pré-estabelecida e observando um intervalo de tempo previamente definido.
+**1.** A partida dos praticantes deve ser aprovada pelo Árbitro do CAMBRATO e, em regra, fazse de forma individual, por ordem pré-estabelecida e observando um intervalo de tempo previamente definido.
 >§ Ajustada de forma a respeitar um intervalo de tempo de pelo menos 1 minuto entre atletas da mesma categoria.
 
 ### Artigo 7 - Terreno
@@ -2619,4 +2641,4 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 **3.** Para categorias com até 19 (dezenove) atletas inscritos serão premiados do primeiro ao terceiro colocados.
 
 > [!NOTE]
-> Todos os anexos as ROP da CBO, estão disponíveis no site da CBO em: https://www.cbo.org.br/arquivo?caminho=Regras
+> Todos os anexos as ROP da CBO, estão disponíveis no site da CBO em: cbo.org.br/arquivo?caminho=CBO/01-CBO/Regras
