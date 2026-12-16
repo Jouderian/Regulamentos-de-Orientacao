@@ -10,7 +10,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 ## 1. Disposições Gerais
 
-**Art. 1º** – O presente regulamento unifica as diretrizes para a realização do *Campeonato Cearense de Orientação* (CCO), do *Campeonato Cearense de Orientação Sprint* (CCOS) e do *Campeonato Municipal de Orientação* (CMO – *Troféus dos Clubes*). Às omissões neste regulamento aplicam-se as [Regras de Orientação Pedestre (ROP)](https://azimuteweb.s3.sa-east-1.amazonaws.com/CBO/CBO/01-CBO/Regras/Regras%20para%20Orienta%C3%A7%C3%A3o%20Pedestre/01.ROP_2026.pdf) vigentes da [Confederação Brasileira de Orientação (CBO)](https://www.cbo.org.br/).
+**Art. 1º** – O presente regulamento unifica as diretrizes para a realização do *Campeonato Cearense de Orientação* (CCO), do *Campeonato Cearense de Orientação Sprint* (CCOS) e do *Campeonato Municipal de Orientação* (CMO – *Troféus dos Clubes*). Às omissões neste regulamento aplicam-se as [Regras de Orientação Pedestre (ROP)](https://azimuteweb.s3.sa-east-1.amazonaws.com/CBO/CBO/01-CBO/Regras/Regras%20para%20Orienta%C3%A7%C3%A3o%20Pedestre/01%20MINUTA%20ROP%20CBO%202027%20-%2002%20nov.pdf) vigentes da [Confederação Brasileira de Orientação (CBO)](https://www.cbo.org.br/).
 
 **Art. 2º** – Considera-se por atleta ou clube filiado à **Federação Cearense de Orientação** (FECORI) aquele que estiver devidamente registrado e em dia com suas obrigações a esta entidade.
 
