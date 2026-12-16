@@ -10,23 +10,17 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 ## 1. Disposições Gerais
 
-**Art. 1º** – O presente regulamento unifica as diretrizes para a realização do *Campeonato Cearense de Orientação* (CCO), do *Campeonato Cearense de Orientação Sprint* (CCOS) e do *Campeonato Municipal de Orientação* (CMO – *Troféus dos Clubes*). Às omissões neste regulamento aplicam-se as [Regras de Orientação Pedestre (ROP)](https://azimuteweb.s3.sa-east-1.amazonaws.com/CBO/CBO/01-CBO/Regras/Regras%20para%20Orienta%C3%A7%C3%A3o%20Pedestre/01%20MINUTA%20ROP%20CBO%202027%20-%2002%20nov.pdf) vigentes da [Confederação Brasileira de Orientação (CBO)](https://www.cbo.org.br/).
+**Art. 1º** – O presente regulamento unifica as diretrizes para a realização do *Campeonato Cearense de Orientação* (CCO), do *Campeonato Cearense de Orientação Sprint* (CCOS) e do *Campeonato Municipal de Orientação* (CMO – *Troféus dos Clubes*). Às omissões neste regulamento aplicam-se as [Regras de Orientação Pedestre (ROP)](https://azimuteweb.s3.sa-east-1.amazonaws.com/CBO/CBO/01-CBO/Regras/Regras%20para%20Orienta%C3%A7%C3%A3o%20Pedestre/01%20MINUTA%20ROP%20CBO%202027%20-%2002%20nov.pdf) vigentes da [**Confederação Brasileira de Orientação** (CBO)](https://www.cbo.org.br/).
 
-**Art. 2º** – Considera-se por atleta ou clube filiado à **Federação Cearense de Orientação** (FECORI) aquele que estiver devidamente registrado e em dia com suas obrigações a esta entidade.
+**Art. 2º** – Considera-se por atleta ou clube filiado à **Federação Cearense de Orientação** (FECORI) aquele que estiver devidamente registrado e em dia com suas obrigações junto à CBO e à FECORI.
 
-> **Parágrafo 1º:** O registro do atleta na FECORI se dará quando:
+> **Parágrafo 1º:** A FECORI utilizará o número de registro da CBO como identificação do atleta.
 
->> **a.** Efetivar seu registro na CBO e indicar a FECORI como sua federação;
+> **Parágrafo 2º:** O registro de um clube na FECORI se dará conforme *Capítulo IX* do *Estatuto da FECORI*.
 
->> **b.** Estiver em dia com as obrigações junto à CBO/FECORI.
+> **Parágrafo 3º:** As obrigações de taxas da FECORI são definidas no *Regimento de Taxas* vigente, aplicadas ao evento, e constarão nos Boletins que serão divulgados.
 
-> **Parágrafo 2º:** A FECORI utilizará o número de registro da CBO como identificação do atleta.
-
-> **Parágrafo 3º:** O registro de um clube na FECORI se dará conforme *Capítulo IX* do *Estatuto da FECORI*.
-
-> **Parágrafo 4º:** As obrigações de taxas da FECORI são definidas no *Regimento de Taxas* vigente, aplicadas ao evento, e constarão nos Boletins que serão divulgados.
-
-> **Parágrafo 5º:** Outras obrigações são previstas no *Estatuto da FECORI*.
+> **Parágrafo 4º:** Outras obrigações são previstas no *Estatuto da FECORI*.
 
 ## 2. Das Competições
 
@@ -77,7 +71,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 ## 3. Das Categorias e Uniformes
 
-**Art. 8º** – O atleta deve escolher uma das categorias competitivas descritas no item 2 da ROP (*Elite*, *Alfa* ou *Bravo*) ou uma das **Categorias Especiais** adotadas pela FECORI na forma dos itens **2.1.8**, **32.3.2** e **33.6.2** da ROP: **Aberto Curto**, **Aberto Médio**, **Aberto Longo** e **Acompanhado** (*Curto* ou *Médio*).
+**Art. 8º** – O atleta deve escolher uma das categorias competitivas descritas no item 2 da ROP (*Elite*, *Alfa* ou *Bravo*) ou uma das **Categorias Especiais** adotadas pela FECORI na forma dos itens 2.1.8, 32.3.2 e 33.6.2 da ROP: **Aberto Curto**, **Aberto Médio**, **Aberto Longo** e **Acompanhado** (*Curto* ou *Médio*).
 
 > **Parágrafo 1º:** Recomenda-se que a primeira inscrição de um atleta iniciante, bem como a participação de crianças menores de 10 (dez) anos, ocorra na categoria **Acompanhado**.
 
@@ -111,7 +105,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 5º:** Caso o sistema de inscrição não esteja disponível por questões técnicas, a alternativa para inscrição será informada em boletim. Os atletas são responsáveis pelos dados informados à CBO.
 
-> **Parágrafo 6º (CMO):** No Campeonato Municipal de Orientação, há isenção da taxa de competição da CBO (item **33.5** da ROP). Eventuais taxas da FECORI aplicadas aos organizadores e os valores de inscrição constarão no *Regimento de Taxas* vigente e nos boletins informativos de cada etapa.
+> **Parágrafo 6º (CMO):** No Campeonato Municipal de Orientação, há isenção da taxa de competição da CBO (item 33.5 da ROP). Eventuais taxas da FECORI aplicadas aos organizadores e os valores de inscrição constarão no *Regimento de Taxas* vigente e nos boletins informativos de cada etapa.
 
 **Art. 12** – Aos menores de dezoito anos é exigida a autorização expressa do responsável para sua participação.
 
@@ -123,7 +117,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 1º:** Os organizadores não podem ser responsabilizados por acidentes ocorridos durante o evento, mas devem disponibilizar meios para prestar os primeiros socorros e transporte para o hospital ou posto de saúde mais próximo.
 
-> **Parágrafo 2º:** Pessoas iniciantes devem se inscrever nas **Categorias Especiais** (*Acompanhado* ou *Aberto*). Pessoas não filiadas à CBO podem se inscrever nas **Categorias Especiais** ou na categoria **Bravo (`B`)**, devendo estar cobertas por **filiação temporária à CBO** (item **6.13** da ROP) ou por **seguro individual** providenciado pelo organizador do evento (itens **2.1.9**, **6.8** e **6.9** da ROP).
+> **Parágrafo 2º:** Pessoas iniciantes devem se inscrever nas **Categorias Especiais** (*Acompanhado* ou *Aberto*). Pessoas não filiadas à CBO podem se inscrever nas **Categorias Especiais** ou na categoria **Bravo**, devendo estar cobertas por **filiação temporária à CBO** (item 6.13 da ROP) ou por **seguro individual** providenciado pelo organizador do evento (itens 2.1.9, 6.8 e 6.9 da ROP).
 
 **Art. 14** – Os participantes autorizam o uso gratuito de sua imagem, vídeo, voz ou dados biográficos capturados durante a etapa/evento em materiais institucionais e promocionais, sem limite de tempo ou uso, no Brasil ou no exterior.
 
@@ -165,7 +159,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo Único:** A contestação só poderá ser feita em relação ao resultado final do campeonato.
 
-**Art. 27** – O objetivo, composição e prerrogativas do Júri Técnico obedecem às DIRETRIZES PARA OS JÚRIS EM EVENTOS OFICIAIS da CBO e ao item 38 da ROP.
+**Art. 27** – O objetivo, composição e prerrogativas do Júri Técnico obedecem às *Diretrizes Para os Júris em Eventos Oficiais* da CBO e ao item 38 da ROP.
 
 ## 7. Da Segurança
 
@@ -177,7 +171,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 ## 8. Da Pontuação e Apuração do Campeonato
 
-**Art. 31** – Conforme o item **21.5.1** da ROP, em cada categoria, os 26 (vinte e seis) primeiros colocados em cada etapa/percurso receberão a seguinte pontuação: *40, 37, 35, 33, 32, 31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11*.
+**Art. 31** – Conforme o item 21.5.1 da ROP, em cada categoria, os 26 (vinte e seis) primeiros colocados em cada etapa/percurso receberão a seguinte pontuação: *40, 37, 35, 33, 32, 31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11*.
 
 > **Parágrafo 1º:** Atletas classificados a partir da 27ª colocação que concluírem o percurso receberão 10 pontos.
 
@@ -185,9 +179,21 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 3º:** Participantes das **Categorias Especiais** não pontuam no campeonato.
 
-> **Parágrafo 4º (CCO):** Na última etapa do CCO, a pontuação receberá acréscimo de 25% (fator multiplicador de 1,25), conforme a seguinte tabela para os 26 (vinte e seis) primeiros colocados: *50,00; 46,25; 43,75; 41,25; 40,00; 38,75; 37,50; 36,25; 35,00; 33,75; 32,50; 31,25; 30,00; 28,75; 27,50; 26,25; 25,00; 23,75; 22,50; 21,25; 20,00; 18,75; 17,50; 16,25; 15,00; 13,75*; aplicando-se **12,50** pontos a partir da 27ª colocação (Parágrafo 1º) e **1,25** ponto nos casos do Parágrafo 2º. Para o envio ao ranking nacional da CBO, a pontuação será convertida para a tabela padrão do Art. 31.
+> **Parágrafo 4º (CCO):** Na última etapa do CCO, a pontuação receberá acréscimo de 25% (fator multiplicador de 1,25), observando os seguintes critérios:
 
-> **Parágrafo 5º (CMO):** A tabela de pontuação prevista no *caput* e nos Parágrafos 1º e 2º aplica-se ao CMO exclusivamente para a classificação interna do campeonato, sem o acréscimo de 25% previsto no Parágrafo 4º, sendo campeão o atleta que obtiver a maior pontuação ao final das etapas (aplicando-se o critério de desempate do Art. 34, Parágrafo 2º). Para fins de ranking nacional da CBO, a FECORI encaminhará os resultados considerando a pontuação de participação prevista na ROP (5 pontos por etapa).
+>> **a.** Para os 26 (vinte e seis) primeiros colocados, aplica-se a pontuação: *50,00; 46,25; 43,75; 41,25; 40,00; 38,75; 37,50; 36,25; 35,00; 33,75; 32,50; 31,25; 30,00; 28,75; 27,50; 26,25; 25,00; 23,75; 22,50; 21,25; 20,00; 18,75; 17,50; 16,25; 15,00; 13,75*;
+
+>> **b.** Aplica-se **12,50** pontos a partir da 27ª colocação (Parágrafo 1º) e **1,25** ponto nos casos do Parágrafo 2º;
+
+>> **c.** Para o envio ao ranking nacional da CBO, a pontuação será convertida para a tabela padrão do Art. 31.
+
+> **Parágrafo 5º (CMO):** A pontuação do CMO observa os seguintes critérios:
+
+>> **a.** A tabela prevista no *caput* e nos Parágrafos 1º e 2º aplica-se exclusivamente para a classificação interna do campeonato, sem o acréscimo de 25% previsto no Parágrafo 4º;
+
+>> **b.** Será campeão o atleta que obtiver a maior pontuação ao final das etapas, aplicando-se o critério de desempate do Art. 34, Parágrafo 2º;
+
+>> **c.** Para fins de ranking nacional da CBO, a FECORI encaminhará os resultados considerando a pontuação de participação prevista na ROP (5 pontos por etapa).
 
 **Art. 32** – O competidor poderá trocar de categoria em diferentes etapas/eventos, porém a pontuação não será cumulativa entre categorias. Valerá para classificação a categoria de melhor resultado (ou a mais recente, em caso de empate).
 
@@ -197,7 +203,15 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 **Art. 33** – **Pontuação de Voluntários:** Atletas convocados formalmente por seus clubes para atuarem na equipe organizadora — ou convocados pela FECORI para atuar como árbitro — e impedidos de competir, poderão receber a média da pontuação de suas outras participações, desde que autorizados pelo árbitro e cujo percurso da categoria não tenha sido anulado:
 
-> **Parágrafo 1º (CCO):** O atleta precisa participar de pelo menos metade das etapas realizadas no campeonato anual — *considerando apenas as etapas que realmente aconteceram, excluindo as canceladas, e arredondando o número para baixo* — para ter direito à pontuação. A média é calculada com base em todas as etapas em que o atleta se inscreveu, exceto a etapa de voluntário, aplicando-se o descarte previsto no Art. 34 somente após o cálculo da média. Quando a atuação como voluntário ocorrer na última etapa do CCO, a média obtida será acrescida de 25% (fator multiplicador de 1,25), nos termos do Art. 31, Parágrafo 4º. A pontuação resultante de cada etapa de voluntário é arredondada para duas casas decimais, com a terceira casa igual ou maior que cinco arredondando para cima, antes de ser somada ao total do atleta, que corresponderá à soma das pontuações de cada etapa já arredondadas.
+> **Parágrafo 1º (CCO):** A pontuação de voluntário no CCO observa os seguintes critérios:
+
+>> **a.** O atleta precisa participar de pelo menos metade das etapas realizadas no campeonato anual (considerando apenas as etapas que realmente aconteceram, excluindo as canceladas, e arredondando o número para baixo) para ter direito à pontuação;
+
+>> **b.** A média é calculada com base em todas as etapas em que o atleta se inscreveu, exceto a etapa de voluntário, aplicando-se o descarte previsto no Art. 34 somente após o cálculo da média;
+
+>> **c.** Quando a atuação como voluntário ocorrer na última etapa do CCO, a média obtida será acrescida de 25% (fator multiplicador de 1,25), nos termos do Art. 31, Parágrafo 4º;
+
+>> **d.** A pontuação resultante de cada etapa de voluntário é arredondada para duas casas decimais, com a terceira casa igual ou maior que cinco arredondando para cima, antes de ser somada ao total do atleta, que corresponderá à soma das pontuações de cada etapa já arredondadas.
 
 > **Parágrafo 2º (CCOS):** A média é calculada com base nos outros percursos do mesmo evento. Servirá também para definir a ordem de partida inversa no último percurso.
 
@@ -233,7 +247,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 2º:** Nas categorias **Alfa** e **Bravo**, os campeões, vice-campeões e terceiros lugares receberão **medalhas**.
 
-> **Parágrafo 3º:** As **Categorias Especiais**, por não possuírem caráter competitivo, não têm classificação nem pódio, recebendo os atletas que tenham participado em pelo menos 3 (três) etapas do campeonato medalha de participação no início da cerimônia de premiação, sem distinção de colocação, nos termos do item **20.1.4** da ROP.
+> **Parágrafo 3º:** As **Categorias Especiais**, por não possuírem caráter competitivo, não têm classificação nem pódio, recebendo os atletas que tenham participado em pelo menos 3 (três) etapas do campeonato medalha de participação no início da cerimônia de premiação, sem distinção de colocação, nos termos do item 20.1.4 da ROP.
 
 **Art. 39** – Os **3 (três) clubes melhor pontuados** ao final de cada campeonato serão premiados com **troféus**.
 
@@ -249,10 +263,10 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 **Art. 40** – O **Campeonato Municipal de Orientação (CMO)**, com denominação histórica *Troféus dos Clubes*, é disputado na modalidade Floresta (percurso médio ou longo), em 2 (duas) etapas municipais organizadas por clubes filiados à FECORI, cabendo à FECORI a chancela técnica, a arbitragem e o envio dos resultados à CBO.
 
-> **Parágrafo 1º:** O árbitro de cada etapa do CMO será nomeado pela FECORI, podendo pertencer ao clube organizador apenas quando for o único árbitro no município e possuir licença válida da CBO, nos termos do item **33.4** da ROP.
+> **Parágrafo 1º:** O árbitro de cada etapa do CMO será nomeado pela FECORI, podendo pertencer ao clube organizador apenas quando for o único árbitro no município e possuir licença válida da CBO, nos termos do item 33.4 da ROP.
 
-> **Parágrafo 2º:** A inscrição do evento do CMO no sistema da CBO (sisCBO) poderá ser realizada pelo clube organizador ou pela FECORI, nos termos do item **33.3** da ROP.
+> **Parágrafo 2º:** A inscrição do evento do CMO no sistema da CBO (sisCBO) poderá ser realizada pelo clube organizador ou pela FECORI, nos termos do item 33.3 da ROP.
 
-> **Parágrafo 3º:** É vedada a contagem cruzada de etapas entre campeonatos: etapas estaduais (CCO e CCOS) não contam para o CMO, e etapas do CMO não contam para o CCO ou o CCOS, conforme o item **24.6** da ROP.
+> **Parágrafo 3º:** É vedada a contagem cruzada de etapas entre campeonatos: etapas estaduais (CCO e CCOS) não contam para o CMO, e etapas do CMO não contam para o CCO ou o CCOS, conforme o item 24.6 da ROP.
 
 *Fortaleza/CE, 15 de Dezembro de 2027.*
