@@ -10,6 +10,7 @@ trigger: always_on
 ## Idioma e Nomenclatura
 
 - Conteúdo do projeto (documentos, regulamentos, manuais) e mensagens de commit em **pt-BR**.
+- Evitar ao máximo o uso de travessão (`—`) nas orações, independente de espaço antes ou depois, e o tempo verbal no futuro do pretérito do modo indicativo.
 - Arquivos e pastas do projeto em **camelCase** (`regulamentoCompeticoes.md`); dentro de `.agents/`, padrão sistêmico em **kebab-case** (`project-vision/spec.md`).
 - `AGENTS.md` e `CLAUDE.md` são exceção: o nome é fixado pelas ferramentas que os leem.
 
