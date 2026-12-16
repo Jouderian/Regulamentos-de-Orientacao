@@ -189,6 +189,34 @@ def _garantir_estilo_tabela(doc):
         estilos.append(parse_xml(ESTILO_TABELA_XML))
 
 
+ESTILOS_TEXTO = {'first paragraph', 'body text', 'compact', 'block text'}
+
+
+def _alinhar_paragrafo_texto(p, texto):
+    """Aplica alinhamento justificado ao parágrafo, mantendo à esquerda se houver quebra manual ou preenchimento."""
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+
+    # Quebra de linha manual dentro de parágrafo justificado estica a linha anterior: fica à esquerda.
+    # O mesmo vale para linha de preenchimento (sublinhados seguidos), que não quebra e deixa a anterior esticada.
+    com_quebra = bool(p._p.xpath('.//w:br[not(@w:type="page")]')) or re.search(r'_{8,}', texto)
+    p.alignment = WD_ALIGN_PARAGRAPH.LEFT if com_quebra else WD_ALIGN_PARAGRAPH.JUSTIFY
+
+
+def justificar_paragrafos(docx_path):
+    """Aplica alinhamento justificado aos parágrafos de corpo do .docx gerado."""
+    try:
+        import docx
+    except ImportError:
+        erro("justificar os parágrafos exige a biblioteca python-docx: pip install python-docx")
+
+    doc = docx.Document(docx_path)
+    for p in doc.paragraphs:
+        estilo = (p.style.name or '').lower()
+        if estilo in ESTILOS_TEXTO:
+            _alinhar_paragrafo_texto(p, p.text.strip())
+    doc.save(docx_path)
+
+
 def formatar_normativo(docx_path):
     """Aplica ao .docx do normativo a diagramação de leitura humana (ver comentário da seção)."""
     try:
@@ -200,7 +228,6 @@ def formatar_normativo(docx_path):
 
     doc = docx.Document(docx_path)
     largura = _largura_util_twips(doc)
-    estilos_texto = {'first paragraph', 'body text', 'compact', 'block text'}
     primeiro_anexo = True
     titulo_feito = False
 
@@ -227,7 +254,7 @@ def formatar_normativo(docx_path):
                 primeiro_anexo = False
             continue
 
-        if estilo not in estilos_texto:
+        if estilo not in ESTILOS_TEXTO:
             continue
 
         if texto.startswith('Termo ') and p.runs and all(r.bold for r in p.runs if r.text.strip()):
@@ -235,10 +262,7 @@ def formatar_normativo(docx_path):
                 r.font.small_caps = True
                 r.font.size = Pt(14)
 
-        # Quebra de linha manual dentro de parágrafo justificado estica a linha anterior: fica à esquerda.
-        # O mesmo vale para linha de preenchimento (sublinhados seguidos), que não quebra e deixa a anterior esticada.
-        com_quebra = bool(p._p.xpath('.//w:br[not(@w:type="page")]')) or re.search(r'_{8,}', texto)
-        p.alignment = WD_ALIGN_PARAGRAPH.LEFT if com_quebra else WD_ALIGN_PARAGRAPH.JUSTIFY
+        _alinhar_paragrafo_texto(p, texto)
         # Linha de assinatura escrita como "> ___" dentro de item de lista sai com o ">" literal: o sinal é descartado.
         for anterior, r in zip(p.runs, p.runs[1:]):
             if r.text.startswith('> ') and anterior._r.xpath('.//w:br'):
@@ -330,6 +354,7 @@ def main():
         return
 
     gerar_docx(limpar_frontmatter(texto), docx_destino)
+    justificar_paragrafos(docx_destino)
     gerar_pdf(docx_destino, pdf_destino)
 
     print(f"\nDocumentos de {os.path.basename(pasta_destino)} gerados e atualizados com sucesso:")
