@@ -69,15 +69,17 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 ## 3. Das Categorias e Uniformes
 
-**Art. 8º** – O atleta deve escolher uma das categorias descritas no item 2 da ROP para a competição.
+**Art. 8º** – O atleta deve escolher uma das categorias competitivas descritas no item 2 da ROP (*Elite*, *Alfa* ou *Bravo*) ou uma das **Categorias Especiais** adotadas pela FECORI na forma dos itens **2.1.8**, **32.3.2** e **33.6.2** da ROP: **Aberto Curto**, **Aberto Médio**, **Aberto Longo** e **Acompanhado** (*Curto* ou *Médio*).
 
-> **Parágrafo Único:** Recomenda-se que a primeira inscrição de um atleta iniciante seja em uma das categorias acompanhadas.
+> **Parágrafo 1º:** Recomenda-se que a primeira inscrição de um atleta iniciante, bem como a participação de crianças menores de 10 (dez) anos, ocorra na categoria **Acompanhado**.
 
-**Art. 9º** – As categorias acompanhadas são categorias de apresentação do esporte. Os atletas inscritos participarão do percurso acompanhados de um atleta experiente designado pelo clube organizador da etapa, após este ter concluído seu percurso na competição ou não competir na etapa. Para estas categorias não há classificação na etapa, percurso ou no campeonato.
+> **Parágrafo 2º:** As Categorias Especiais utilizam percursos de nível técnico *Fácil*, diferenciados por extensão (*Curto*, *Médio* e *Longo*, com distâncias definidas em boletim pelo organizador), facultando-se ao organizador oferecer em boletim as subcategorias **Duplas** ou **Estudantes** sobre os percursos *Fácil Curto* ou *Fácil Médio*.
 
-> **Parágrafo 1º:** É facultado a cada clube oferecer um atleta experiente para acompanhar os atletas das categorias "acompanhados".
+**Art. 9º** – A categoria **Acompanhado** (*Curto* ou *Médio*) é uma categoria especial de apresentação do esporte. Os atletas inscritos participarão do percurso acompanhados de um atleta experiente designado pelo clube organizador da etapa, após este ter concluído seu percurso na competição ou não competir na etapa. Para esta categoria não há classificação na etapa, percurso ou no campeonato.
 
-> **Parágrafo 2º:** No caso exclusivo do **CCOS**, atletas das categorias acompanhadas (*HN1*, *HN2*, *HN3*, *DN1*, *DN2* e *DN3*) só podem se inscrever e participar dos percursos diurnos.
+> **Parágrafo 1º:** É facultado a cada clube oferecer um atleta experiente para acompanhar os atletas da categoria **Acompanhado**.
+
+> **Parágrafo 2º:** No caso exclusivo do **CCOS**, atletas das categorias **Acompanhado** e **Aberto Curto** só podem se inscrever e participar dos percursos diurnos.
 
 **Art. 10** – O uniforme do atleta deve atender ao item 14 da ROP.
 
@@ -111,7 +113,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 1º:** Os organizadores não podem ser responsabilizados por acidentes ocorridos durante o evento, mas devem disponibilizar meios para prestar os primeiros socorros e transporte para o hospital ou posto de saúde mais próximo.
 
-> **Parágrafo 2º:** Para pessoas iniciantes, devem se inscrever no percurso acompanhado ou novato. Pessoas não filiadas à CBO podem se inscrever no percurso acompanhado, aberto, novato ou bravo.
+> **Parágrafo 2º:** Pessoas iniciantes devem se inscrever nas **Categorias Especiais** (*Acompanhado* ou *Aberto*). Pessoas não filiadas à CBO podem se inscrever nas **Categorias Especiais** ou na categoria **Bravo (`B`)**, devendo estar cobertas por **filiação temporária à CBO** (item **6.13** da ROP) ou por **seguro individual** providenciado pelo organizador do evento (itens **2.1.9**, **6.8** e **6.9** da ROP).
 
 **Art. 14** – Os participantes autorizam o uso gratuito de sua imagem, vídeo, voz ou dados biográficos capturados durante a etapa/evento em materiais institucionais e promocionais, sem limite de tempo ou uso, no Brasil ou no exterior.
 
@@ -121,7 +123,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 **Art. 16** – A devolução das taxas de inscrição é prevista apenas quando o evento/etapa for cancelado ou se a data for alterada e o atleta optar por não participar. Caso o adiamento decorra de órgãos externos ou medidas legais, a devolução não é obrigatória.
 
-**Art. 17** – Caso o número de inscritos supere a quantidade de SI-Cards disponíveis, a prioridade será das categorias Elite, Alfa, Bravo e Novato (nesta ordem). Atletas não contemplados receberão estorno da taxa de aluguel.
+**Art. 17** – Caso o número de inscritos supere a quantidade de SI-Cards disponíveis, a prioridade será das categorias **Elite**, **Alfa**, **Bravo** e **Categorias Especiais** (nesta ordem). Atletas não contemplados receberão estorno da taxa de aluguel.
 
 ## 5. Da Apuração, Partida e Classificação
 
@@ -171,7 +173,9 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 2º:** Atletas de percursos anulados e atletas não classificados receberão 1 ponto pela participação.
 
-> **Parágrafo 3º:** Participantes das categorias Acompanhado e percurso aberto não pontuam.
+> **Parágrafo 3º:** Participantes das **Categorias Especiais** não pontuam no campeonato.
+
+> **Parágrafo 4º (CCO):** Na última etapa do CCO, a pontuação receberá acréscimo de 25% (fator multiplicador de 1,25), conforme a seguinte tabela para os 26 (vinte e seis) primeiros colocados: *50,00; 46,25; 43,75; 41,25; 40,00; 38,75; 37,50; 36,25; 35,00; 33,75; 32,50; 31,25; 30,00; 28,75; 27,50; 26,25; 25,00; 23,75; 22,50; 21,25; 20,00; 18,75; 17,50; 16,25; 15,00; 13,75*; aplicando-se **12,50** pontos a partir da 27ª colocação (Parágrafo 1º) e **1,25** ponto nos casos do Parágrafo 2º. Para o envio ao ranking nacional da CBO, a pontuação será convertida para a tabela padrão do Art. 31.
 
 **Art. 32** – O competidor poderá trocar de categoria em diferentes etapas/eventos, porém a pontuação não será cumulativa entre categorias. Valerá para classificação a categoria de melhor resultado (ou a mais recente, em caso de empate).
 
@@ -181,7 +185,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 **Art. 33** – **Pontuação de Voluntários:** Atletas convocados formalmente por seus clubes para atuarem na equipe organizadora — ou convocados pela FECORI para atuar como árbitro — e impedidos de competir, poderão receber a média da pontuação de suas outras participações, desde que autorizados pelo árbitro e cujo percurso da categoria não tenha sido anulado:
 
-> **Parágrafo 1º (CCO):** O atleta precisa participar de pelo menos metade das etapas realizadas no campeonato anual — *considerando apenas as etapas que realmente aconteceram, excluindo as canceladas, e arredondando o número para baixo* — para ter direito à pontuação. A média é calculada com base nas etapas em que o atleta se inscreveu, exceto a etapa de voluntário, aplicando-se previamente o descarte previsto no Art. 34.
+> **Parágrafo 1º (CCO):** O atleta precisa participar de pelo menos metade das etapas realizadas no campeonato anual — *considerando apenas as etapas que realmente aconteceram, excluindo as canceladas, e arredondando o número para baixo* — para ter direito à pontuação. A média é calculada com base em todas as etapas em que o atleta se inscreveu, exceto a etapa de voluntário, aplicando-se o descarte previsto no Art. 34 somente após o cálculo da média. Quando a atuação como voluntário ocorrer na última etapa do CCO, a média obtida será acrescida de 25% (fator multiplicador de 1,25), nos termos do Art. 31, Parágrafo 4º. A pontuação resultante de cada etapa de voluntário é arredondada para duas casas decimais, com a terceira casa igual ou maior que cinco arredondando para cima, antes de ser somada ao total do atleta, que corresponderá à soma das pontuações de cada etapa já arredondadas.
 
 > **Parágrafo 2º (CCOS):** A média é calculada com base nos outros percursos do mesmo evento. Servirá também para definir a ordem de partida inversa no último percurso.
 
@@ -195,6 +199,8 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 2º:** Em caso de empate individual, prevalece o melhor resultado no último percurso. Persistindo o empate, considerar-se-á o percurso anterior, e assim sucessivamente. Persistindo o empate, o atleta com maior idade fica melhor classificado.
 
+> **Parágrafo 3º:** Para fazer jus ao descarte previsto neste artigo, o atleta deverá estar inscrito na respectiva etapa. Na etapa em que o atleta tiver certeza de que não participará, poderá optar, no momento da inscrição, pela modalidade específica de não participação, com desconto de 50% (cinquenta por cento) sobre o valor da inscrição da etapa, recebendo pontuação zero e mantendo o direito ao descarte.
+
 **Art. 35** – A pontuação dos clubes (em ambas as competições) será dada pela soma dos pontos dos seus **três atletas filiados à CBO melhores classificados em cada categoria**, por etapa/percurso. Clubes não filiados à CBO não participam do resultado de clubes.
 
 > **Parágrafo Único:** Em caso de empate entre clubes, vence o que tiver mais primeiros lugares, depois segundos, sucessivamente até o desempate.
@@ -207,16 +213,20 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 **Art. 37** – Outros prêmios poderão ser concedidos durante o campeonato, a cargo dos organizadores das etapas ou eventos.
 
-**Art. 38** – Os **atletas** campeões, vice-campeões e terceiros lugares em cada categoria (incluindo Novatos) serão premiados em cada campeonato, na forma dos parágrafos deste artigo.
+**Art. 38** – Os **atletas** campeões, vice-campeões e terceiros lugares em cada categoria competitiva (*Elite*, *Alfa* e *Bravo*) serão premiados em cada campeonato, na forma dos parágrafos deste artigo.
 
 > **Parágrafo 1º:** Nas categorias **Elite**, os campeões, vice-campeões e terceiros lugares receberão **troféus**.
 
-> **Parágrafo 2º:** Nas demais categorias, os campeões, vice-campeões e terceiros lugares receberão **medalhas**.
+> **Parágrafo 2º:** Nas categorias **Alfa** e **Bravo**, os campeões, vice-campeões e terceiros lugares receberão **medalhas**.
+
+> **Parágrafo 3º:** As **Categorias Especiais**, por não possuírem caráter competitivo, não têm classificação nem pódio, recebendo os atletas que tenham participado em pelo menos 3 (três) etapas do campeonato medalha de participação no início da cerimônia de premiação, sem distinção de colocação, nos termos do item **20.1.4** da ROP.
 
 **Art. 39** – Os **3 (três) clubes melhor pontuados** ao final de cada campeonato serão premiados com **troféus**.
 
 > **Parágrafo 1º:** Têm direito à premiação final apenas atletas filiados à CBO que participarem de no mínimo metade dos percursos/etapas realizados e estiverem em situação regular.
 
-> **Parágrafo 2º:** Na ausência do atleta ou representante de clube na cerimônia, o prêmio poderá ser despachado com custas ressarcidas pelo recebedor.
+> **Parágrafo 2º:** O atleta que não puder comparecer à cerimônia poderá indicar à FECORI, antes do início dela, um representante para receber sua premiação, sendo vedado ao representante subir ao pódio. Na ausência do atleta e de representante, ou na ausência de representante de clube, o prêmio poderá ser despachado com custas ressarcidas pelo recebedor.
 
-*Fortaleza/CE, 27 de abril de 2027.*
+> **Parágrafo 3º:** Durante a cerimônia de premiação, o atleta deverá respeitar o espaço correspondente à sua colocação no pódio, sendo proibido o uso de bandeiras, devendo dar preferência ao uso de flâmula.
+
+*Fortaleza/CE, 15 de Dezembro de 2027.*
