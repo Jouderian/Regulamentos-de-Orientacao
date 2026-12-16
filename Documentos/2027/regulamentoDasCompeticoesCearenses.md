@@ -46,7 +46,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 | 1ª | 16/Mai | COqueiro | ??? (QA/FECORI ??) |
 | 2ª | 06/Jun | COFORT | ??? (QA/FECORI ??) |
 | 3ª | 22/Ago | COCAP | ??? (QA/FECORI ??) |
-| 4ª | ??/Out | Rumba | ??? (QA/FECORI ??) |
+| 4ª | 24/Out | FECCORI | ??? (QA/FECORI ??) |
 
 ### Calendário do XIII Campeonato Cearense de Orientação Sprint
 > **Nota de Planejamento:** As datas abaixo são preliminares/sugestões sugeridas para planejamento do calendário. As datas definitivas oficiais deverão ser informadas pela FECORI.
@@ -67,7 +67,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 **Art. 7º** – Os Boletins com as orientações e especificações sobre cada etapa/percurso serão de responsabilidade do *Diretor do Evento*, que os emitirá com anuência do *Árbitro*, conforme itens 5.1 e 35.6 da ROP.
 
-> **Parágrafo Único:** Cabe ao árbitro do evento elaborar o relatório previsto nas *DIRETRIZES PARA EVENTOS* da CBO e encaminhá-lo à FECORI em até 30 (trinta) dias, conforme o item 40.2 da ROP.
+> **Parágrafo Único:** Cabe ao árbitro do evento elaborar o relatório previsto nas *Diretrizes Para Eventos* da CBO e encaminhá-lo à FECORI em até 30 (trinta) dias, conforme o item 40.2 da ROP.
 
 ## 3. Das Categorias e Uniformes
 
@@ -171,7 +171,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 ## 8. Da Pontuação e Apuração do Campeonato
 
-**Art. 31** – Conforme o item 21.5.1 da ROP, em cada categoria, os 26 (vinte e seis) primeiros colocados em cada etapa/percurso receberão a seguinte pontuação: *40, 37, 35, 33, 32, 31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11*.
+**Art. 31** – Para a apuração interna dos campeonatos, em cada categoria, os 26 (vinte e seis) primeiros colocados em cada etapa/percurso receberão a seguinte pontuação: *40, 37, 35, 33, 32, 31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11*.
 
 > **Parágrafo 1º:** Atletas classificados a partir da 27ª colocação que concluírem o percurso receberão 10 pontos.
 
@@ -179,21 +179,19 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 3º:** Participantes das **Categorias Especiais** não pontuam no campeonato.
 
-> **Parágrafo 4º (CCO):** Na última etapa do CCO, a pontuação receberá acréscimo de 25% (fator multiplicador de 1,25), observando os seguintes critérios:
+> **Parágrafo 4º (CCO):** Na última etapa do CCO, a pontuação interna receberá acréscimo de 25% (fator multiplicador de 1,25), observando os seguintes critérios:
 
 >> **a.** Para os 26 (vinte e seis) primeiros colocados, aplica-se a pontuação: *50,00; 46,25; 43,75; 41,25; 40,00; 38,75; 37,50; 36,25; 35,00; 33,75; 32,50; 31,25; 30,00; 28,75; 27,50; 26,25; 25,00; 23,75; 22,50; 21,25; 20,00; 18,75; 17,50; 16,25; 15,00; 13,75*;
 
->> **b.** Aplica-se **12,50** pontos a partir da 27ª colocação (Parágrafo 1º) e **1,25** ponto nos casos do Parágrafo 2º;
+>> **b.** Aplica-se **12,50** pontos a partir da 27ª colocação (Parágrafo 1º) e **1,25** ponto nos casos do Parágrafo 2º.
 
->> **c.** Para o envio ao ranking nacional da CBO, a pontuação será convertida para a tabela padrão do Art. 31.
+> **Parágrafo 5º (CMO):** Em caso de empate na classificação final do CMO, aplica-se o critério do Art. 34, Parágrafo 2º.
 
-> **Parágrafo 5º (CMO):** A pontuação do CMO observa os seguintes critérios:
+> **Parágrafo 6º (Ranking Nacional da CBO):** O envio dos resultados à CBO pela FECORI seguirá integralmente os critérios da ROP:
 
->> **a.** A tabela prevista no *caput* e nos Parágrafos 1º e 2º aplica-se exclusivamente para a classificação interna do campeonato, sem o acréscimo de 25% previsto no Parágrafo 4º;
+>> **a.** Para o **CCO** e o **CCOS**, aplicam-se os itens 2.1.7, 6.10, 6.12, 21.1.4, 21.1.5, 21.5 e 32.4 da ROP;
 
->> **b.** Será campeão o atleta que obtiver a maior pontuação ao final das etapas, aplicando-se o critério de desempate do Art. 34, Parágrafo 2º;
-
->> **c.** Para fins de ranking nacional da CBO, a FECORI encaminhará os resultados considerando a pontuação de participação prevista na ROP (5 pontos por etapa).
+>> **b.** Para o **CMO**, aplica-se o item 21.4 da ROP.
 
 **Art. 32** – O competidor poderá trocar de categoria em diferentes etapas/eventos, porém a pontuação não será cumulativa entre categorias. Valerá para classificação a categoria de melhor resultado (ou a mais recente, em caso de empate).
 
@@ -241,13 +239,13 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 **Art. 37** – Outros prêmios poderão ser concedidos durante o campeonato, a cargo dos organizadores das etapas ou eventos.
 
-**Art. 38** – Os **atletas** campeões, vice-campeões e terceiros lugares em cada categoria competitiva (*Elite*, *Alfa* e *Bravo*) serão premiados em cada campeonato, na forma dos parágrafos deste artigo.
+**Art. 38** – Em cada campeonato, os **atletas** das categorias competitivas (*Elite*, *Alfa* e *Bravo*) serão premiados do 1º (primeiro) ao 3º (terceiro) colocado nas categorias com até 19 (dezenove) atletas inscritos, e do 1º (primeiro) ao 5º (quinto) colocado nas categorias com 20 (vinte) ou mais atletas inscritos, nos termos dos itens 20.1.2 e 20.1.3 da ROP e na forma dos parágrafos deste artigo.
 
-> **Parágrafo 1º:** Nas categorias **Elite**, os campeões, vice-campeões e terceiros lugares receberão **troféus**.
+> **Parágrafo 1º:** Nas categorias **Elite**, os atletas premiados receberão **troféus**.
 
-> **Parágrafo 2º:** Nas categorias **Alfa** e **Bravo**, os campeões, vice-campeões e terceiros lugares receberão **medalhas**.
+> **Parágrafo 2º:** Nas categorias **Alfa** e **Bravo**, os atletas premiados receberão **medalhas**.
 
-> **Parágrafo 3º:** As **Categorias Especiais**, por não possuírem caráter competitivo, não têm classificação nem pódio, recebendo os atletas que tenham participado em pelo menos 3 (três) etapas do campeonato medalha de participação no início da cerimônia de premiação, sem distinção de colocação, nos termos do item 20.1.4 da ROP.
+> **Parágrafo 3º:** As **Categorias Especiais**, por não possuírem caráter competitivo, não têm classificação nem pódio, recebendo todos os atletas que delas participarem medalha de participação no início da cerimônia de premiação, sem distinção de colocação, nos termos do item 20.1.4 da ROP.
 
 **Art. 39** – Os **3 (três) clubes melhor pontuados** ao final de cada campeonato serão premiados com **troféus**.
 
@@ -269,4 +267,4 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 3º:** É vedada a contagem cruzada de etapas entre campeonatos: etapas estaduais (CCO e CCOS) não contam para o CMO, e etapas do CMO não contam para o CCO ou o CCOS, conforme o item 24.6 da ROP.
 
-*Fortaleza/CE, 15 de Dezembro de 2027.*
+*Fortaleza/CE, 15 de dezembro de 2027.*
