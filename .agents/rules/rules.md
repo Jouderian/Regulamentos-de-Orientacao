@@ -53,6 +53,7 @@ trigger: always_on
 - **`.md` de edição fechada** só recebe correção de transcrição contra o PDF publicado; mudança normativa exige nova edição.
 - **Mesmo nome-base.** O `.md`, o `.docx` e o `.pdf` de um documento só variam na extensão (ex.: `regulamentoDasCompeticoesCearenses`).
 - **Ordem cronológica inversa.** Em tabelas, listas e notas de controle e documentação (`README.md`, specs, tarefas), anos e edições vão do mais novo para o mais velho (2027, 2026, 2025...).
+- **Escopo do regulamento estadual.** O regulamento estadual trata apenas das peculiaridades regionais; sempre que possível, cita os dispositivos da ROP em vez de repetir regras já definidas pela CBO.
 
 ## Fonte de Consulta dos Documentos
 
