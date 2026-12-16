@@ -22,6 +22,7 @@ Uso:
 
 Sem argumento, usa o regulamento em elaboração de Documentos/<ano>/.
 """
+import difflib
 import glob
 import os
 import re
@@ -33,6 +34,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 NOME = 'regulamentoDasCompeticoesCearenses'
 TEMPLATE = os.path.join(RAIZ, 'Documentos', 'template_estilos.docx')
 W_NS = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
+COR_ALTERACAO = '0055CC'
 
 
 def erro(msg):
@@ -68,6 +70,113 @@ def localizar_fonte(argumento):
     if len(candidatos) != 1:
         erro(f"esperava 1 regulamento em elaboração em Documentos/<ano>/, mas há {len(candidatos)}.")
     return candidatos[0]
+
+
+def localizar_vigente(fonte):
+    """Localiza a edição `vigente` equivalente em Documentos/<ano>/ para comparação."""
+    nome_arq = os.path.basename(fonte)
+    fonte_abs = os.path.abspath(fonte)
+    candidatos = [
+        c for c in sorted(glob.glob(os.path.join(RAIZ, 'Documentos', '*', nome_arq)))
+        if os.path.abspath(c) != fonte_abs and extrair_status(ler(c)) == 'vigente'
+    ]
+    return candidatos[-1] if candidatos else None
+
+
+def _normalizar_texto(texto):
+    return re.sub(r'\s+', ' ', texto).strip()
+
+
+def _colorir_paragrafo_azul(paragrafo, cor=COR_ALTERACAO):
+    """Aplica cor azul explícita a todos os runs (inclusive hiperlinks) do parágrafo."""
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+
+    for r in paragrafo._p.findall('.//' + qn('w:r')):
+        rpr = r.find(qn('w:rPr'))
+        if rpr is None:
+            rpr = OxmlElement('w:rPr')
+            r.insert(0, rpr)
+        color = rpr.find(qn('w:color'))
+        if color is None:
+            color = OxmlElement('w:color')
+            rpr.append(color)
+        for attr in ('w:themeColor', 'w:themeTint', 'w:themeShade'):
+            color.attrib.pop(qn(attr), None)
+        color.set(qn('w:val'), cor)
+
+
+def _assinatura_tabela(tabela):
+    return [tuple(_normalizar_texto(c.text) for c in row.cells) for row in tabela.rows]
+
+
+def destacar_alteracoes(docx_novo, docx_anterior, cor=COR_ALTERACAO):
+    """Destaca em azul no `.docx` novo os parágrafos e células alterados ou inseridos."""
+    from docx import Document
+
+    doc_novo = Document(docx_novo)
+    doc_ant = Document(docx_anterior)
+
+    textos_ant = [_normalizar_texto(p.text) for p in doc_ant.paragraphs]
+    textos_nov = [_normalizar_texto(p.text) for p in doc_novo.paragraphs]
+    sm_par = difflib.SequenceMatcher(None, textos_ant, textos_nov)
+    qtd_par = 0
+    for tag, _i1, _i2, j1, j2 in sm_par.get_opcodes():
+        if tag in ('insert', 'replace'):
+            for idx in range(j1, j2):
+                if textos_nov[idx]:
+                    _colorir_paragrafo_azul(doc_novo.paragraphs[idx], cor=cor)
+                    qtd_par += 1
+
+    # Compara tabelas pelo cabeçalho (ou posição) e destaca linhas/células novas ou alteradas.
+    tabs_ant = [_assinatura_tabela(t) for t in doc_ant.tables]
+    usadas_ant = set()
+    qtd_cel = 0
+    for tab_nov in doc_novo.tables:
+        rows_nov = _assinatura_tabela(tab_nov)
+        if not rows_nov:
+            continue
+        cab_nov = rows_nov[0]
+        idx_ant = next(
+            (k for k, t_ant in enumerate(tabs_ant)
+             if k not in usadas_ant and t_ant and t_ant[0] == cab_nov),
+            None,
+        )
+        if idx_ant is None:
+            for row in tab_nov.rows:
+                for cell in row.cells:
+                    for p in cell.paragraphs:
+                        if _normalizar_texto(p.text):
+                            _colorir_paragrafo_azul(p, cor=cor)
+                    qtd_cel += 1
+            continue
+
+        usadas_ant.add(idx_ant)
+        rows_ant = tabs_ant[idx_ant]
+        sm_tab = difflib.SequenceMatcher(None, rows_ant, rows_nov)
+        for tag, i1, i2, j1, j2 in sm_tab.get_opcodes():
+            if tag == 'insert':
+                for r_idx in range(j1, j2):
+                    for cell in tab_nov.rows[r_idx].cells:
+                        for p in cell.paragraphs:
+                            if _normalizar_texto(p.text):
+                                _colorir_paragrafo_azul(p, cor=cor)
+                        qtd_cel += 1
+            elif tag == 'replace':
+                for offset in range(j2 - j1):
+                    r_nov = tab_nov.rows[j1 + offset]
+                    r_ant_vals = rows_ant[i1 + offset] if (i1 + offset) < i2 else ()
+                    for c_idx, cell in enumerate(r_nov.cells):
+                        val_nov = rows_nov[j1 + offset][c_idx]
+                        val_ant = r_ant_vals[c_idx] if c_idx < len(r_ant_vals) else None
+                        if val_nov != val_ant:
+                            for p in cell.paragraphs:
+                                if _normalizar_texto(p.text):
+                                    _colorir_paragrafo_azul(p, cor=cor)
+                            qtd_cel += 1
+
+    doc_novo.save(docx_novo)
+    return qtd_par, qtd_cel
 
 
 def limpar_frontmatter(texto):
@@ -355,6 +464,17 @@ def main():
 
     gerar_docx(limpar_frontmatter(texto), docx_destino)
     justificar_paragrafos(docx_destino)
+
+    fonte_vigente = localizar_vigente(fonte)
+    if fonte_vigente:
+        with tempfile.TemporaryDirectory() as tmp:
+            docx_ant_tmp = os.path.join(tmp, 'vigente.docx')
+            gerar_docx(limpar_frontmatter(ler(fonte_vigente)), docx_ant_tmp)
+            qtd_par, qtd_cel = destacar_alteracoes(docx_destino, docx_ant_tmp)
+            ano_ant = os.path.basename(os.path.dirname(fonte_vigente))
+            print(f"Destaque em azul aplicado ({qtd_par} parágrafo(s) e {qtd_cel} célula(s) "
+                  f"alterados em relação a {ano_ant}).")
+
     gerar_pdf(docx_destino, pdf_destino)
 
     print(f"\nDocumentos de {os.path.basename(pasta_destino)} gerados e atualizados com sucesso:")

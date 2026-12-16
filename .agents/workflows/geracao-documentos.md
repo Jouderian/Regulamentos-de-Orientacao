@@ -35,7 +35,8 @@ O script realiza o processo completo de forma integrada:
 1. Localiza o regulamento com `status: em-elaboracao` em `Documentos/<ano>/` e grava o `.docx` e o `.pdf` na mesma pasta. Edição vigente ou arquivada é recusada: o `.pdf` dela está congelado ([ADR-006](../wiki/decisions/ADR-006-edicoes-por-ano-e-arquivos-congelados.md)).
 2. Remove o bloco de metadados frontmatter (`--- ... ---`) antes de repassar o texto puro ao Pandoc via `stdin`, garantindo que nenhum metadado vaze para o documento final.
 3. Compila o `.docx` aplicando o template oficial `Documentos/template_estilos.docx`.
-4. Converte o `.docx` em `.pdf` de forma transparente via Microsoft Word (COM).
+4. Compara o `.docx` gerado com o da edição `vigente` anterior (mesmo nome-base em `Documentos/<ano>/`) e aplica cor azul (`#0055CC`) aos parágrafos e células de tabela novos ou alterados (exige `pip install python-docx`).
+5. Converte o `.docx` em `.pdf` de forma transparente via Microsoft Word (COM).
 
 ### Normativo
 
