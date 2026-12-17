@@ -7,7 +7,9 @@ import tempfile
 import unittest
 
 from docx import Document
+from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
+from docx.shared import Cm, Twips
 
 SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gerar-documentos.py')
 spec = importlib.util.spec_from_file_location('gerar_documentos', SCRIPT)
@@ -89,6 +91,102 @@ class DestacarAlteracoesTest(unittest.TestCase):
             self.assertEqual(_cores_paragrafo(res.tables[0].cell(1, 1).paragraphs[0]), [mod.COR_ALTERACAO])
             self.assertEqual(_cores_paragrafo(res.tables[0].cell(2, 0).paragraphs[0]), [mod.COR_ALTERACAO])
             self.assertEqual(_cores_paragrafo(res.tables[1].cell(0, 0).paragraphs[0]), [mod.COR_ALTERACAO])
+
+
+def _runs_formatados(paragrafo):
+    saida = []
+    for r in paragrafo._p.findall('.//' + qn('w:r')):
+        txt = ''.join(t.text or '' for t in r.findall(qn('w:t')))
+        rpr = r.find(qn('w:rPr'))
+        sc = rpr is not None and rpr.find(qn('w:smallCaps')) is not None
+        bold = rpr is not None and rpr.find(qn('w:b')) is not None
+        saida.append((txt, sc, bold))
+    return saida
+
+
+class FormatarDocumentoWordTest(unittest.TestCase):
+    def test_recuo_direita_zero_e_versalete_negrito(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            arq = os.path.join(tmp, 'doc.docx')
+            doc = Document()
+
+            p1 = doc.add_paragraph(
+                'Etapas do Campeonato Cearense de Orientação e do '
+                'Campeonato Cearense de Orientação Sprint.'
+            )
+            p1.paragraph_format.right_indent = Cm(1.5)
+
+            p2 = doc.add_paragraph(
+                'Organizado pelo Campeonato Municipal de Orientação com apoio da '
+                'Federação Cearense de Orientação.'
+            )
+            p2.paragraph_format.right_indent = Cm(0.5)
+
+            # Simula hiperlink contendo Confederação Brasileira de Orientação
+            p3 = doc.add_paragraph('Normas da ')
+            hl = OxmlElement('w:hyperlink')
+            r_hl = OxmlElement('w:r')
+            t_hl = OxmlElement('w:t')
+            t_hl.text = 'Confederação Brasileira de Orientação (CBO)'
+            r_hl.append(t_hl)
+            hl.append(r_hl)
+            p3._p.append(hl)
+
+            tab = doc.add_table(rows=1, cols=1)
+            cell_p = tab.cell(0, 0).paragraphs[0]
+            cell_p.text = 'Chancela da Federação Cearense de Orientação'
+            cell_p.paragraph_format.right_indent = Cm(1.0)
+
+            p4 = doc.add_paragraph('Regulamento das Competições Cearenses de Orientação')
+
+            doc.save(arq)
+
+            mod.formatar_documento_word(arq)
+            res = Document(arq)
+
+            for p in res.paragraphs:
+                self.assertEqual(p.paragraph_format.right_indent, Twips(0))
+            self.assertEqual(res.tables[0].cell(0, 0).paragraphs[0].paragraph_format.right_indent, Twips(0))
+
+            self.assertEqual(
+                _runs_formatados(res.paragraphs[0]),
+                [
+                    ('Etapas do ', False, False),
+                    ('Campeonato Cearense de Orientação', True, False),
+                    (' e do ', False, False),
+                    ('Campeonato Cearense de Orientação Sprint', True, False),
+                    ('.', False, False),
+                ],
+            )
+            self.assertEqual(
+                _runs_formatados(res.paragraphs[1]),
+                [
+                    ('Organizado pelo ', False, False),
+                    ('Campeonato Municipal de Orientação', True, False),
+                    (' com apoio da ', False, False),
+                    ('Federação Cearense de Orientação', True, True),
+                    ('.', False, False),
+                ],
+            )
+            self.assertEqual(
+                _runs_formatados(res.paragraphs[2]),
+                [
+                    ('Normas da ', False, False),
+                    ('Confederação Brasileira de Orientação', True, True),
+                    (' (CBO)', False, False),
+                ],
+            )
+            self.assertEqual(
+                _runs_formatados(res.tables[0].cell(0, 0).paragraphs[0]),
+                [
+                    ('Chancela da ', False, False),
+                    ('Federação Cearense de Orientação', True, True),
+                ],
+            )
+            self.assertEqual(
+                _runs_formatados(res.paragraphs[3]),
+                [('Regulamento das Competições Cearenses de Orientação', True, True)],
+            )
 
 
 if __name__ == '__main__':

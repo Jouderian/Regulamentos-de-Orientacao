@@ -38,6 +38,22 @@ O script realiza o processo completo de forma integrada:
 4. Compara o `.docx` gerado com o da edição `vigente` anterior (mesmo nome-base em `Documentos/<ano>/`) e aplica cor azul (`#0055CC`) aos parágrafos e células de tabela novos ou alterados (exige `pip install python-docx`).
 5. Converte o `.docx` em `.pdf` de forma transparente via Microsoft Word (COM).
 
+### Formatação exigida no Word gerado
+
+O arquivo `.docx` gerado precisa aplicar (conforme [`rules.md`](../rules/rules.md)):
+- **Recuo à direita de `0 cm`** em todos os parágrafos.
+- **Versalete** às seguintes expressões:
+  - *Campeonato Cearense de Orientação*;
+  - *Campeonato Cearense de Orientação Sprint*;
+  - *Campeonato Municipal de Orientação*;
+  - *Confederação Brasileira de Orientação*;
+  - *Federação Cearense de Orientação*;
+  - *Regulamento das Competições Cearenses de Orientação*.
+- **Negrito** (além da versalete) às seguintes expressões:
+  - *Confederação Brasileira de Orientação*;
+  - *Federação Cearense de Orientação*;
+  - *Regulamento das Competições Cearenses de Orientação*.
+
 ### Normativo
 
 O `.md` de `Documentos/normativos/` (ADR-008) gera só o `.pdf`, em qualquer fase (`em-elaboracao` ou `vigente`), passando o caminho ao script:
