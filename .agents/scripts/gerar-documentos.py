@@ -34,7 +34,26 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 NOME = 'regulamentoDasCompeticoesCearenses'
 TEMPLATE = os.path.join(RAIZ, 'Documentos', 'template_estilos.docx')
 W_NS = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
+XML_SPACE = '{http://www.w3.org/XML/1998/namespace}space'
 COR_ALTERACAO = '0055CC'
+EXPRESSOES_VERSALETE = (
+    'Campeonato Cearense de Orientação Sprint',
+    'Campeonato Cearense de Orientação',
+    'Campeonato Municipal de Orientação',
+    'Confederação Brasileira de Orientação',
+    'Federação Cearense de Orientação',
+    'Regulamento das Competições Cearenses de Orientação',
+)
+EXPRESSOES_NEGRITO = frozenset({
+    'Confederação Brasileira de Orientação',
+    'Federação Cearense de Orientação',
+    'Regulamento das Competições Cearenses de Orientação',
+})
+_PADRAO_EXPRESSOES = re.compile(
+    r'(?<!\w)('
+    + '|'.join(re.escape(e) for e in sorted(EXPRESSOES_VERSALETE, key=len, reverse=True))
+    + r')(?!\w)'
+)
 
 
 def erro(msg):
@@ -326,6 +345,145 @@ def justificar_paragrafos(docx_path):
     doc.save(docx_path)
 
 
+def _iterar_todos_paragrafos(doc):
+    for p in doc.paragraphs:
+        yield p
+    for tabela in doc.tables:
+        for row in tabela.rows:
+            for cell in row.cells:
+                for p in cell.paragraphs:
+                    yield p
+
+
+def _garantir_flag_rpr(rpr, tag):
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+
+    el = rpr.find(qn(tag))
+    if el is None:
+        rpr.append(OxmlElement(tag))
+    else:
+        el.attrib.pop(qn('w:val'), None)
+
+
+def _aplicar_estilo_run(r, versalete=False, negrito=False):
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+
+    rpr = r.find(qn('w:rPr'))
+    if rpr is None:
+        rpr = OxmlElement('w:rPr')
+        r.insert(0, rpr)
+    if versalete:
+        _garantir_flag_rpr(rpr, 'w:smallCaps')
+    if negrito:
+        _garantir_flag_rpr(rpr, 'w:b')
+
+
+def _criar_run_texto(modelo_r, texto):
+    from copy import deepcopy
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+
+    novo = deepcopy(modelo_r)
+    for child in list(novo):
+        if child.tag != qn('w:rPr'):
+            novo.remove(child)
+    t = OxmlElement('w:t')
+    t.text = texto
+    if texto != texto.strip():
+        t.set(XML_SPACE, 'preserve')
+    novo.append(t)
+    return novo
+
+
+def _formatar_segmento_runs(runs):
+    if not runs:
+        return
+    from docx.oxml.ns import qn
+
+    partes = []
+    pos = 0
+    for r in runs:
+        texto = ''.join(t.text or '' for t in r.findall(qn('w:t')))
+        if texto:
+            partes.append((r, texto, pos, pos + len(texto)))
+            pos += len(texto)
+    if not partes:
+        return
+
+    texto_total = ''.join(t for _, t, _, _ in partes)
+    matches = [
+        (m.start(), m.end(), m.group(1) in EXPRESSOES_NEGRITO)
+        for m in _PADRAO_EXPRESSOES.finditer(texto_total)
+    ]
+    if not matches:
+        return
+
+    for r, r_texto, r_ini, r_fim in partes:
+        sobrepostos = [
+            (m_ini, m_fim, neg)
+            for m_ini, m_fim, neg in matches
+            if m_fim > r_ini and m_ini < r_fim
+        ]
+        if not sobrepostos:
+            continue
+
+        pedacos = []
+        cursor = 0
+        for m_ini, m_fim, neg in sobrepostos:
+            s = max(0, m_ini - r_ini)
+            e = min(len(r_texto), m_fim - r_ini)
+            if s > cursor:
+                pedacos.append((r_texto[cursor:s], False, False))
+            pedacos.append((r_texto[s:e], True, neg))
+            cursor = e
+        if cursor < len(r_texto):
+            pedacos.append((r_texto[cursor:], False, False))
+
+        if len(pedacos) == 1 and pedacos[0][1]:
+            _aplicar_estilo_run(r, versalete=True, negrito=pedacos[0][2])
+            continue
+
+        pai = r.getparent()
+        idx = list(pai).index(r)
+        for offset, (txt, vers, neg) in enumerate(pedacos):
+            novo = _criar_run_texto(r, txt)
+            if vers or neg:
+                _aplicar_estilo_run(novo, versalete=vers, negrito=neg)
+            pai.insert(idx + offset, novo)
+        pai.remove(r)
+
+
+def _formatar_expressoes_paragrafo(paragrafo):
+    from docx.oxml.ns import qn
+
+    tags_texto = {qn('w:rPr'), qn('w:t')}
+    segmento = []
+    for r in paragrafo._p.findall('.//' + qn('w:r')):
+        if all(c.tag in tags_texto for c in r):
+            segmento.append(r)
+        else:
+            _formatar_segmento_runs(segmento)
+            segmento = []
+    _formatar_segmento_runs(segmento)
+
+
+def formatar_documento_word(docx_path):
+    """Aplica recuo à direita de 0 cm e formatação em versalete/negrito no .docx gerado."""
+    try:
+        from docx import Document
+        from docx.shared import Twips
+    except ImportError:
+        erro("formatar o documento exige a biblioteca python-docx: pip install python-docx")
+
+    doc = Document(docx_path)
+    for p in _iterar_todos_paragrafos(doc):
+        p.paragraph_format.right_indent = Twips(0)
+        _formatar_expressoes_paragrafo(p)
+    doc.save(docx_path)
+
+
 def formatar_normativo(docx_path):
     """Aplica ao .docx do normativo a diagramação de leitura humana (ver comentário da seção)."""
     try:
@@ -457,6 +615,7 @@ def main():
             docx_tmp = os.path.join(tmp, os.path.basename(docx_destino))
             gerar_docx(limpar_frontmatter(texto), docx_tmp)
             formatar_normativo(docx_tmp)
+            formatar_documento_word(docx_tmp)
             gerar_pdf(docx_tmp, pdf_destino)
         print(f"\nPDF do normativo gerado e atualizado com sucesso (status: {status}):")
         print(f"  - {os.path.relpath(pdf_destino, RAIZ)} ({os.path.getsize(pdf_destino)} bytes)")
@@ -464,6 +623,7 @@ def main():
 
     gerar_docx(limpar_frontmatter(texto), docx_destino)
     justificar_paragrafos(docx_destino)
+    formatar_documento_word(docx_destino)
 
     fonte_vigente = localizar_vigente(fonte)
     if fonte_vigente:
