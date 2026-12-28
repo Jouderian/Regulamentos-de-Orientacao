@@ -10,7 +10,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 ## 1. Disposições Gerais
 
-**Art. 1º** – O presente regulamento unifica as diretrizes para a realização do *Campeonato Cearense de Orientação* (CCO), do *Campeonato Cearense de Orientação Sprint* (CCOS) e do *Campeonato Municipal de Orientação* (CMO – *Troféus dos Clubes*). Às omissões neste regulamento aplicam-se as [Regras de Orientação Pedestre (ROP)](https://azimuteweb.s3.sa-east-1.amazonaws.com/CBO/CBO/01-CBO/Regras/Regras%20para%20Orienta%C3%A7%C3%A3o%20Pedestre/01%20MINUTA%20ROP%20CBO%202027%20-%2002%20nov.pdf) vigentes da [**Confederação Brasileira de Orientação** (CBO)](https://www.cbo.org.br/).
+**Art. 1º** – O presente regulamento unifica as diretrizes para a realização do *Campeonato Cearense de Orientação* (CCO), do *Campeonato Cearense de Orientação Sprint* (CCOS) e do *Campeonato Municipal de Orientação* (CMO – *Troféus dos Clubes*). Às omissões neste regulamento aplicam-se as [Regras de Orientação Pedestre (ROP)](https://azimuteweb.s3.sa-east-1.amazonaws.com/CBO/CBO/01-CBO/Regras/Regras%20para%20Orienta%C3%A7%C3%A3o%20Pedestre/01.ROP_2027.pdf) vigentes da [**Confederação Brasileira de Orientação** (CBO)](https://www.cbo.org.br/).
 
 **Art. 2º** – Considera-se por atleta ou clube filiado à **Federação Cearense de Orientação** (FECORI) aquele que estiver devidamente registrado e em dia com suas obrigações junto à CBO e à FECORI.
 
@@ -34,7 +34,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 **Art. 5º** – O **CMO**, com denominação histórica *Troféus dos Clubes*, é disputado na modalidade Floresta (percurso médio ou longo), em 2 (duas) etapas municipais organizadas por clubes filiados à FECORI, cabendo à FECORI a chancela técnica, a arbitragem e o envio dos resultados à CBO.
 
-> **Parágrafo Único:** A inscrição do evento do **CMO** no sistema da CBO (sisCBO) poderá ser realizada pelo clube organizador ou pela FECORI, nos termos do item 33.3 da ROP.
+> **Parágrafo Único:** A inscrição do evento do **CMO** no sistema oficial da CBO (sisCBO) é obrigatória e poderá ser realizada pelo clube organizador ou pela FECORI, nos termos do item 33.3.1 da ROP.
 
 **Art. 6º** – As competições serão realizadas, se possível, em áreas de fácil acesso, agradáveis e com infraestrutura compatível ao número de participantes. O terreno deve ser propício à prática de orientação e o conjunto das ações dos organizadores deve ser previamente aprovado pelo árbitro do evento.
 
@@ -98,7 +98,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 3º:** Cada clube pode oferecer um atleta experiente para acompanhar os participantes da categoria **Acompanhado**.
 
-**Art. 11** – O uniforme do atleta deve atender ao item 14 da ROP.
+**Art. 11** – O uniforme e os equipamentos do atleta (incluindo GPS, câmeras e dispositivos de gravação) devem atender ao item 14 da ROP.
 
 > **Parágrafo 1º:** É obrigatório o uso de um número de identificação do atleta que proporcione sua visualização clara, devendo ser fixado no uniforme.
 
@@ -120,7 +120,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 5º:** Caso o sistema de inscrição não esteja disponível por questões técnicas, a alternativa para inscrição será informada em boletim. Os atletas são responsáveis pelos dados informados à CBO.
 
-> **Parágrafo 6º (CMO):** No Campeonato Municipal de Orientação, há isenção da taxa de competição da CBO (item 33.5 da ROP). Eventuais taxas da FECORI aplicadas aos organizadores e os valores de inscrição constarão no *Regimento de Taxas* vigente e nos boletins informativos de cada etapa.
+> **Parágrafo 6º (CMO):** No Campeonato Municipal de Orientação, há isenção da taxa de competição da CBO (item 33.3.2 da ROP). Eventuais taxas da FECORI aplicadas aos organizadores e os valores de inscrição constarão no *Regimento de Taxas* vigente e nos boletins informativos de cada etapa.
 
 **Art. 13** – Aos menores de dezoito anos é exigida a autorização expressa do responsável para sua participação.
 
@@ -160,15 +160,19 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 2º:** O intervalo entre as partidas em cada categoria atenderá ao item 16.12 da ROP.
 
+> **Parágrafo 3º:** Os procedimentos de partida, inclusive para atletas atrasados e respectiva contagem de tempo, atendem ao item 17 da ROP.
+
 **Art. 24** – O atleta que não concluir ou desistir do percurso é obrigado a registrar sua passagem pela faixa de chegada ou informar ao Controlador de Chegada o mais rápido possível, devendo entregar o mapa e o chip (SI-Card), conforme item 3.12 da ROP.
 
 > **Parágrafo Único:** O não cumprimento desta regra gerará penalização, tornando a etapa/percurso não passível de descarte.
 
 ## 6. Das Infrações, Desclassificação e Júri Técnico
 
-**Art. 25** – As causas de desclassificação são as previstas nos itens 3.9, 3.17, 3.20, 18.7, 19.9 e 23 da ROP e, ainda, deixar de informar a utilização de SI-Card diferente do registrado para o competidor.
+**Art. 25** – As causas de desclassificação são as previstas nos itens 3.9, 3.15, 3.17, 3.18, 3.19, 18.7, 19.9 e 23 da ROP e, ainda, deixar de informar a utilização de SI-Card diferente do registrado para o competidor.
 
 **Art. 26** – O fluxo de contestações obedece aos itens 36, 37 e 39 da ROP.
+
+> **Parágrafo Único:** A taxa para solicitação de leitura de memória da base eletrônica (item 36.6 da ROP) segue o valor definido no *Regimento de Taxas* vigente da FECORI ou, na omissão deste, o valor previsto na ROP.
 
 **Art. 27** – Após a divulgação do resultado final do campeonato, detecções de infrações a este regulamento relativas exclusivamente a esse resultado final podem ser comunicadas à FECORI, por escrito, em até 48 horas. A FECORI terá 24 horas para analisar e emitir decisão.
 
@@ -206,7 +210,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 >> **b.** Para o **CMO**, aplica-se o item 21.4 da ROP.
 
-> **Parágrafo 7º:** É vedada a contagem cruzada de etapas entre campeonatos: etapas estaduais (CCO e CCOS) não contam para o CMO, e etapas do CMO não contam para o CCO ou o CCOS, conforme o item 24.6 da ROP.
+> **Parágrafo 7º:** É vedada a contagem cruzada de etapas entre campeonatos: etapas estaduais (CCO e CCOS) não contam para o CMO (item 32.4.3 da ROP), e etapas do CMO não contam para o CCO ou o CCOS.
 
 **Art. 33** – O competidor poderá trocar de categoria em diferentes etapas/eventos, porém a pontuação não será cumulativa entre categorias. Valerá para classificação a categoria de melhor resultado (ou a mais recente, em caso de empate).
 
@@ -230,9 +234,9 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 3º (CMO):** Não se aplica a pontuação de voluntários ao Campeonato Municipal de Orientação.
 
-> **Parágrafo 3º:** Qualquer atleta poderá se candidatar a participar como voluntário da organização de um evento, desde que a entidade organizadora aceite, mas só receberão a média da pontuação aqueles enquadrados neste artigo.
+> **Parágrafo 4º:** Qualquer atleta poderá se candidatar a participar como voluntário da organização de um evento, desde que a entidade organizadora aceite, mas só receberão a média da pontuação aqueles enquadrados neste artigo.
 
-> **Parágrafo 4º:** A lista com os voluntários que serão beneficiados com a média deve ser reportada ao árbitro e à FECORI ao término da apuração (CCOS) ou em até 15 dias (CCO).
+> **Parágrafo 5º:** A lista com os voluntários que serão beneficiados com a média deve ser reportada ao árbitro e à FECORI ao término da apuração (CCOS) ou em até 15 dias (CCO).
 
 **Art. 35** – **Exclusivo do CCO:** A classificação individual geral será calculada com base no somatório dos pontos obtidos pelo atleta em todas as etapas, descartando-se obrigatoriamente uma etapa, aquela com a menor pontuação, desde que o campeonato tenha sido disputado em mais de três etapas.
 
