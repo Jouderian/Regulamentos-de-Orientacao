@@ -1,7 +1,6 @@
 ---
 ano: 2027
-status: em-elaboracao
-description: Minuta das Regras de Orientação Pedestre (ROP) 2027 da CBO (em elaboração)
+description: Regras de Orientação Pedestre (ROP) 2027 da CBO
 ---
 
 # Regras de Orientação Pedestre (ROP) - 2027
@@ -12,7 +11,7 @@ description: Minuta das Regras de Orientação Pedestre (ROP) 2027 da CBO (em el
 
 A cada temporada, buscamos aprimorar nossos processos, ouvindo a comunidade orientista e incorporando boas práticas que elevem o nível técnico e organizacional dos nossos eventos. Acreditamos que competir é mais do que buscar resultados, é viver intensamente os valores do fair play, da superação pessoal e do respeito mútuo.
 
-As *ROP 2027* foram cuidadosamente estruturadas para facilitar o acesso às informações, com seções organizadas por temas e tipos de eventos, além de um índice que permite uma navegação ágil e objetiva.
+A ROP 2027 foram cuidadosamente estruturadas para facilitar o acesso às informações, com seções organizadas por temas e tipos de eventos, além de um índice que permite uma navegação ágil e objetiva.
 
 Desejamos que esta temporada seja marcada por grandes conquistas, aprendizados e momentos inesquecíveis. Que, ao final de 2027, possamos celebrar juntos os frutos do esforço coletivo, enfrentando os desafios com coragem, sabedoria e espírito esportivo.
 
@@ -24,7 +23,7 @@ Que 2027 seja um marco de superação e conquistas!
 
 ## Índice
 
-### CAPÍTULO I - REGRAS DE ORIENTAÇÃO PEDESTRE DA CBO (ROP)
+### CAPÍTULO I - REGRAS DE ORIENTAÇÃO PEDESTRE (ROP)
 
 01. [Definições](#1-DEFINIÇÕES)
 
@@ -169,7 +168,7 @@ Que 2027 seja um marco de superação e conquistas!
 
 **2.1** As competições oficiais da CBO serão disputadas nas várias categorias previstas nas regras da IOF, de acordo com o sexo, idade e grau de dificuldade, com as peculiaridades de cada competição prevista na regra 24 e relacionadas.
 
-**2.1.1** SEXO: “H” Homens e “D” Damas.
+**2.1.1** GÊNERO: “H” Homens e “D” Damas.
 
 **2.1.2** IDADE: sem limites.
 
@@ -207,7 +206,7 @@ Que 2027 seja um marco de superação e conquistas!
 
 **2.1.8** Devido à recente extinção das categorias “N” (Novatos) nos eventos nacionais e regionais, compete às federações criarem CATEGORIAS ESPECIAIS próprias com este grau de dificuldade (por exemplo: duplas, acompanhados, estudantes, clínicas de iniciação, entre outras), para serem disputadas exclusivamente nos eventos estaduais e municipais. Essa medida visa integrar públicos específicos de atletas iniciantes, atendendo às necessidades e peculiaridades de cada região. A CBO incentiva e apoia esta iniciativa, por considerá-la uma excelente estratégia para atrair novos praticantes para a modalidade.
 
-**2.1.9** A CBO alerta às Federações e Clubes que a responsabilidade pela integridade física de todos os participantes de um evento oficial é dos organizadores, conforme descrito nas regras 6.8 e 6.9 ROP. Assim sendo, recomenda que todos os atletas inscritos nas CATEGORIAS ESPECIAIS sejam segurados isoladamente para participar dos eventos estaduais e municipais, ou que sejam filiados temporariamente à CBO conforme descrito na regra 6.13, pois desta forma estarão cobertos pelo Seguro CBO.
+**2.1.9** A CBO alerta às Federações e Clubes que a responsabilidade pela integridade física de todos os participantes de um evento oficial é dos organizadores, conforme descrito nas regras 6.8 e 6.9. Assim sendo, recomenda que todos os atletas inscritos nas CATEGORIAS ESPECIAIS sejam segurados isoladamente para participar dos eventos estaduais e municipais, ou que sejam filiados temporariamente à CBO conforme descrito na regra 6.13, pois desta forma estarão cobertos pelo Seguro CBO.
 
 **2.2** Os competidores com 20 anos ou menos pertencem a cada categoria até o fim do ano calendário em que atingem a idade determinada. Eles têm o direito de competir nas categorias de maior idade até e incluindo a 21.
 
@@ -240,7 +239,7 @@ Que 2027 seja um marco de superação e conquistas!
 
 ### 3 ROTINA DO ATLETA
 
-Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina dentro da área de prova, conforme ilustrada nos Anexos “A”, “B” e “C, desta ROP:
+Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina dentro da área de prova, conforme ilustrada nos Anexos “A”, “B” e “C”:
 
 **3.1** Ao chegar ao local da prova, o atleta deverá consultar a lista de partida e conferir o chip que está atribuído ao seu nome. Qualquer atualização de dados ou mudança de chip deverá ser informada a secretaria/apuração do evento antes de sua partida.
 
@@ -253,15 +252,15 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 **3.4** Quando o relógio da partida, que pode ser manual *, der o sinal do seu minuto de partida, o atleta deverá mostrar o chip para conferência e entrar na área 1 do anexo “A”, para realizar a limpeza e a verificação do chip nas bases descritas com LIMPAR e CHECAR.  
   * O relógio manual pode ser um placar de 4 algarismos, funcionando três minutos adiantados, e o sinal pode ser um silvo de apito ou qualquer outro sinal sonoro escolhido pela organização.
 
-**3.4.1** Ao ingressar na Área 1 do Anexo A, o atleta assume a responsabilidade por verificar e assegurar que todos os seus dados estejam em conformidade com o disposto no item 3.1.1.
+**3.4.1** Ao ingressar na área 1 do Anexo A, o atleta assume a responsabilidade por verificar e assegurar que todos os seus dados estejam em conformidade com o disposto no item 3.1.1.
 
 **3.4.2** É responsabilidade do atleta realizar corretamente os procedimentos de limpeza e checagem do chip antes de sua partida. O não cumprimento desses procedimentos acarretará a desclassificação do atleta. Caso identifique qualquer falha no funcionamento do chip durante os procedimentos de checagem, o atleta deverá comunicar imediatamente o fato ao controlador de partida, a quem caberá providenciar a substituição do equipamento.
 
-**3.4.3** Caso seja necessária a substituição do chip, o atleta não sofrerá qualquer penalização em seu tempo de prova em decorrência dessa substituição. Se a troca não for concluída até o momento da partida (Estágio 3), o competidor será realocado para um intervalo de partida vago em sua categoria. Na impossibilidade dessa realocação, como última alternativa, deverá partir imediatamente após o último atleta de sua categoria no mesmo percurso.
+**3.4.3** Caso seja necessária a substituição do chip, o atleta não sofrerá qualquer penalização em seu tempo de prova em decorrência dessa substituição. Se a troca não for concluída até o momento da partida (Estágio 3), o competidor será realocado para um intervalo de partida vago em sua categoria. Na impossibilidade dessa realocação, como última alternativa, deverá partir imediatamente após o último atleta de sua categoria no mesmo percurso, sempre respeitando o intervalo entre os atletas.
 
 **3.4.4** Por questões de segurança, é recomendado que pessoas idosas, pessoas que tenham algum tipo de dificuldade de locomoção e pessoas surdas, portem consigo um apito, para a execução de seu percurso, a ser usado em caso de emergências. A aquisição deste equipamento é de responsabilidade dos atletas.
 
-**3.5** No próximo sinal entra na área 2 e apanha o cartão de descrição.
+**3.5** No próximo sinal entra na área 2, apanha e confere o cartão de descrição correto.
 
 **3.6** No próximo sinal entra na área 3 e identifica sua categoria no mapa, não sendo permitido estudar o traçado do percurso.
 
@@ -275,43 +274,39 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **3.10** Após passar pela faixa de chegada, o orientista deverá entregar o mapa (caso estejam recolhendo) e apresentar seu chip para cópia dos registros armazenados no mesmo. A leitura de chip somente será realizada até 15 minutos após a chegada do último atleta. Caso não realize a leitura no período previsto, o orientista será desclassificado.
 
-**3.11** Caso o atleta tenha utilizado o espaço de picote impresso no mapa, para registrar sua passagem em uma base que verificou falha no sistema eletrônico, deverá declarar tal procedimento e entregar o mapa para que seja identificado como seu e levado para a apuração.
+**3.11** Caso o atleta tenha utilizado o espaço de picote impresso no mapa, para registrar sua passagem em uma base que verificou falha no sistema eletrônico, deverá declarar tal procedimento ao Controlador de Chegada e entregar o mapa para que seja identificado como seu e levado para a apuração.
 
 **3.12** O atleta que não concluir a prova deverá reportar-se à equipe de chegada/apuração para informar sua desistência e entregar o mapa, caso estejam recolhendo.
 
-**3.13** O orientista que perder seu horário de partida deve se apresentar ao controlador de partida, informar seu atraso e aguardar orientações, se posicionando no local determinado para os atrasados (funil, corredor, etc.). O controlador de partida anotará na súmula de partida (Anexo “H”) o horário que o atleta se apresentou e determinará um novo horário de partida que não interfira no intervalo de tempo dos demais atletas de sua categoria. O tempo que chegou atrasado será somado no seu tempo de percurso.
+**3.13** O competidor é responsável por apanhar o mapa certo. A categoria será indicada no mapa, para que seja visível ao competidor antes da partida. O atleta que perder o mapa ou apanhar o mapa errado, poderá retornar à partida e solicitar outro mapa, retornando ao seu percurso imediatamente, sem interrupção ou reinício da contagem do seu tempo.
 
-**3.14** O atleta só terá direito de partir em outro horário se o erro for cometido pela comissão organizadora.
+**3.14** O atleta que perder o chip e opte por continuar a prova, deve retornar à partida e solicitar outro chip (sujeito a disponibilidade), realizar o limpar/checar e seguir a regra 3.7 em diante. No entanto, a contagem do seu tempo não será interrompida, sendo registrado o horário na súmula do controlador de partida. Os custos decorrentes de aluguel ou disponibilidade de outro chip, bem como referente ao extravio, caso este seja locado, devem ser verificados entre atleta e organização.
 
-**3.15** O competidor é responsável por apanhar o mapa certo. A categoria será indicada no mapa, para que seja visível ao competidor antes da partida. O atleta que perder o mapa ou apanhar o mapa errado, poderá retornar à partida e solicitar outro mapa, retornando ao seu percurso imediatamente, sem interrupção ou reinício da contagem do seu tempo.
+**3.15** O atleta que completar o seu percurso sem a posse do seu mapa, e/ou seu comprovante de passagem pelos controles (chip) será desclassificado.
 
-**3.16** O atleta que perder o chip e opte por continuar a prova, deve retornar à partida e solicitar outro chip, limpar/checar e seguir a rotina 3.7 em diante, caso haja chip disponível. No entanto, a contagem do seu tempo não será interrompida, sendo registrado o horário na súmula do controlador de partida. Os custos decorrentes de aluguel ou disponibilidade de outro chip, bem como referente ao extravio, caso este seja locado, devem ser verificados entre atleta e organização.
+**3.16** O atleta que for sorteado para o exame antidoping, após a entrega do seu mapa e chip, ficará no local designado, à disposição da equipe responsável pelo exame, até que o material seja coletado.
 
-**3.17** O atleta que completar o seu percurso sem a posse do seu mapa, e/ou seu comprovante de passagem pelos controles (chip) será desclassificado.
+**3.17** Todos os atletas devem seguir as instruções dos árbitros e organizadores do evento, norteadas pelas regras e regulamentos das competições, bem como as orientações contidas nos boletins do evento. Os participantes que se conduzirem de maneira antidesportiva ou que exibam comportamento ou linguagem desrespeitosa e/ou ofensiva perante os árbitros e membros da comissão organizadora do evento poderão ser desclassificados e/ou proibidos de participar de eventos futuros.
 
-**3.18** O atleta que for sorteado para o exame antidoping, após a entrega do seu mapa e chip, ficará no local designado, à disposição da equipe responsável pelo exame, até que o material seja coletado.
+**3.18** Serão consideradas condutas antidesportivas, passíveis de desclassificação, as seguintes ocorrências:
 
-**3.19** Todos os atletas devem seguir as instruções dos árbitros e organizadores do evento, norteadas pelas regras e regulamentos das competições, bem como as orientações contidas nos boletins do evento. Os participantes que se conduzirem de maneira antidesportiva ou que exibam comportamento ou linguagem desrespeitosa e/ou ofensiva perante os árbitros e membros da comissão organizadora do evento poderão ser desclassificados e/ou proibidos de participar de eventos futuros.
+**3.18.1** Deixar de seguir orientações do árbitro ou membro da comissão organizadora do evento, propositalmente, com o objetivo de obter vantagem em relação aos demais atletas.
 
-**3.20** Serão consideradas condutas antidesportivas, passíveis de desclassificação, as seguintes ocorrências:
+**3.18.2** O atleta que, na tentativa de ganhar tempo, picotar errado ou deixar de ler pelo menos uma base fazendo posterior uso do controle mecânico reserva, quando comprovado.
 
-**3.20.1** Deixar de seguir orientações do árbitro ou membro da comissão organizadora do evento, propositalmente, com o objetivo de obter vantagem em relação aos demais atletas.
+**3.18.3** O atleta que adentrar as áreas embargadas, com a intenção de reconhecer a área de prova, ou invadir a área de competição, sem autorização da organização, bem como demais atletas que se beneficiarem disto.
 
-**3.20.2** O atleta que, na tentativa de ganhar tempo, picotar errado ou deixar de ler pelo menos uma base fazendo posterior uso do controle mecânico reserva, quando comprovado.
+**3.18.4** O atleta que não respeitar os símbolos e cores do mapa de Orientação, (áreas perigosas, áreas proibidas, etc.), na tentativa de ganhar tempo, sendo esta falta considerada grave.
 
-**3.20.3** O atleta que adentrar as áreas embargadas, com a intenção de reconhecer a área de prova, ou invadir a área de competição, sem autorização da organização, bem como demais atletas que se beneficiarem disto.
+**3.18.5** O atleta que não respeitar quaisquer itinerários balizados, incluindo aqueles que não fazem parte do percurso.
 
-**3.20.4** O atleta que não respeitar os símbolos e cores do mapa de Orientação, (áreas perigosas, áreas proibidas, etc), na tentativa de ganhar tempo, sendo esta falta considerada grave.
+**3.18.6** O atleta que não concluir a prova e deixar de informar sua desistência à equipe de chegada/apuração.
 
-**3.20.5** O atleta que não respeitar quaisquer itinerários balizados, incluindo aqueles que não fazem parte do percurso.
+**3.18.7** A desobediência às *Regras de Consciência Ecológica*, referente à preservação do meio ambiente.
 
-**3.20.6** O atleta que não concluir a prova e deixar de informar sua desistência à equipe de chegada/apuração.
+**3.18.8** O compartilhamento deliberado de informações de percurso.
 
-**3.20.7** A desobediência às *Regras de Consciência Ecológica*, referente à preservação do meio ambiente.
-
-**3.20.8** O compartilhamento deliberado de informações de percurso.
-
-**3.21** O atleta que cometer atitude antidesportiva será desclassificado e encaminhado à Comissão Disciplinar; e o dirigente, que incorrer nesta falta, será encaminhado à Justiça Desportiva.
+**3.19** O atleta que cometer atitude antidesportiva será desclassificado e encaminhado à Comissão Disciplinar; e o dirigente, que incorrer nesta falta, será encaminhado à Justiça Desportiva.
 
 ### 4 CANDIDATURA PARA ORGANIZAR EVENTOS
 
@@ -333,7 +328,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **5.1.1** O *boletim nº 1* (informações preliminares) deverá ser divulgado *até 12 meses* antes do evento, e deverá conter as seguintes informações:
 
-> **a.** O organizador e os nomes dos diretor(es) e árbitro(s) do evento;  
+> **a.** O organizador e os nomes do(s) diretor(es) e árbitro(s) do evento;  
 > **b.** Endereço, número do telefone/e-mail para as informações;  
 > **c.** Local do evento;  
 > **d.** Datas e tipos de competições;  
@@ -341,7 +336,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 > **f.** Oportunidades para treinamento;  
 > **g.** Áreas embargadas;  
 > **h.** Quaisquer peculiaridades do evento;  
-> **i.** Transcrição da regra 6.6, ou referência da responsabilidade do atleta quanto ao seguro pessoal.  
+> **i.** Transcrição da regra 6.6, ou referência da responsabilidade do atleta quanto ao seguro pessoal;  
 > **j.** Informação de que os atletas que participarem do evento autorizam o uso de suas imagens para fins de divulgação e promoção do esporte;  
 > **k.** Informação de que os atletas menores de idade precisam ter autorização de um responsável para participar dos eventos oficiais.  
 
@@ -361,7 +356,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 > **l.** Contato do responsável pelos meios de comunicação;  
 > **m.** Uma amostra de mapa recente, mostrando o tipo do terreno;  
 > **n.** Data da realização do Congresso Técnico e informações para acesso.  
-> **o.** data-limite para ajuste de inscrições (alteração, correção, etc);  
+> **o.** data-limite para ajuste de inscrições (alteração, correção, etc.);  
 > **p.** data-limite e percentual do valor pago a ser devolvido, para as solicitações de cancelamento de inscrições. Especificar se há possibilidade de transferência de inscrição entre atletas de categorias distintas e data limite para tal.
 
 **5.1.3** O *Boletim nº 3* (informações do evento) deverá ser divulgado *até 1 semana* antes do evento, e deverá conter as seguintes informações:
@@ -373,11 +368,12 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 > **e.** Meios de contatos e locais de funcionamento da secretaria da competição;  
 > **f.** Detalhes sobre hospedagem e alimentação;  
 > **g.** Programa/horário do transporte, caso seja disponibilizado pela organização;  
-> **h.** Link de acesso para visualização do Congresso Técnico, se for realizado virtual (live)  
-> **i.** Ordem de partida das categorias Elite, baseada no ranking da IOF, para os eventos WRE. Para as demais categorias, será observado o regulado na regra 16.5.  
+> **h.** Link de acesso para visualização do Congresso Técnico, se for realizado virtual (live);  
+> **i.** Ordem de partida das categorias Elite, baseada no ranking da IOF, para os eventos WRE; Para as demais categorias, será observado o regulado na regra 16.5;  
 > **j.** Tempo estimado para os vencedores de cada categoria, extensão aproximada de cada percurso, desnível e quantidade de controles;  
-> **k.** Mapas e croquis informando a forma de chegar aos locais das provas, a secretaria e os alojamentos oficiais disponibilizados, bem como as coordenadas geográficas dos mesmos locais; e  
-> **l.** Composição do Júri Técnico (conforme regra 38.3).
+> **k.** Mapas e croquis informando a forma de chegar aos locais das provas, a secretaria e os alojamentos oficiais disponibilizados, bem como as coordenadas geográficas dos mesmos locais;  
+> **l.** Composição do Júri Técnico (conforme regra 38.3); e  
+> **m.** Informação sobre a permissão, restrição ou proibição do uso de câmeras, gps e outros dispositivos.
 
 **5.2** Nas provas estaduais e municipais, o boletim 3 poderá ter sua configuração definida pelas federações e clubes.
 
@@ -455,7 +451,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **7.3.1** Caso o organizador conceda o desconto previsto na regra 7.3:
 
-> **a.** a *Taxa de Comodidade da Azimute Certo* (6%) será calculada sobre o valor efetivamente pago pelo atleta, ou seja, após o desconto aplicado;
+> **a.** a *Taxa de Comodidade da Azimute Certo* (de 4% a 6%) será calculada sobre o valor efetivamente pago pelo atleta, ou seja, após o desconto aplicado;
 
 > **b.** a *Taxa de Competição da CBO* (10%), por outro lado, será calculada sobre o valor total da inscrição, conforme divulgado nos boletins oficiais do evento, independentemente do desconto concedido;
 
@@ -560,7 +556,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 > **e.** A legenda dos objetos especiais descritos nas *ISOM* e *ISSprOM*.
 
-> **f.** O Cartão de Picote RESERVA, com três espaços, para ser utilizado no caso de falha na base de leitura do *SI-Card*.
+> **f.** O Cartão de Picote RESERVA, com três espaços, para ser utilizado no caso de falha na base de leitura do chip.
 
 **9.9.2** Recomendados
 
@@ -660,6 +656,16 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **14.7** Caso o organizador proíba a utilização de equipamentos que usam GPS, essa proibição deverá constar nos boletins do evento.
 
+**14.8** É permitido aos atletas utilizar ou transportar câmeras e outros dispositivos de gravação de imagens entre a entrada da zona de quarentena (ou da área de partida, se não houver zona de quarentena) e a chegada, desde que não tenham qualquer transmissão de dados ou imagens ativa (devendo estar em modo offline) nem sejam utilizados para obter auxílio externo.
+
+**14.8.1** A organização poderá restringir ou proibir a utilização desses equipamentos, bem como a divulgação ou o compartilhamento das imagens registradas, quando houver risco à justiça esportiva (especialmente em competições na mesma área ou em áreas contíguas, em dias ou horários distintos), à segurança dos participantes, à privacidade ou por restrição do local da competição.
+
+**14.8.2** Quando necessário à preservação da justiça esportiva, a organização poderá determinar a entrega temporária dos equipamentos ao término do percurso (inclusive em caso de desistência), mediante identificação, devendo devolvê-los após cessarem as condições que justificaram a retenção.
+
+**14.8.3** As restrições e exigências previstas nesta regra deverão ser previamente comunicadas nos boletins oficiais do evento, ressalvados os casos urgentes previstos na regra 5.1. O descumprimento sujeita o atleta às medidas previstas nas regras 3.17, 3.18.8 e 3.19, conforme o caso.
+
+> **Observação:** a regra 14.8 foi incluída na ROP 2027 com base na regra 21.5 da IOF, com o objetivo de regulamentar o uso de câmeras e dispositivos de gravação durante as competições, oferecendo respaldo normativo aos atletas e organizadores. A redação foi adaptada às particularidades dos eventos brasileiros, especialmente às competições de múltiplos dias realizadas no mesmo terreno ou em áreas próximas. A intenção é permitir e incentivar o registro e a divulgação de imagens da modalidade, desde que essas práticas não comprometam a justiça esportiva e a igualdade de condições entre os atletas.
+
 ### 15 TREINAMENTO
 
 **15.1** Nos dias anteriores a um evento, o organizador poderá oferecer oportunidades de treinamentos.
@@ -670,7 +676,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **16.1** Em uma `partida intervalada`, os competidores de mesma categoria largam separadamente em intervalos iguais. Em uma `partida em massa`, todos os competidores de uma categoria devem partir simultaneamente. `Em revezamento`, isto aplica-se só aos primeiros competidores de cada equipe. Em uma `partida de perseguição`, os competidores partem isoladamente, em tempos de partida e intervalos determinados pelos seus resultados anteriores.
 
-**16.2** Nenhum atleta poderá partir no tempo do atleta faltoso, exceto os atletas atrasados que se apresentaram ao árbitro de partida e aguardam a definição do novo horário para partir.
+**16.2** Nenhum atleta poderá partir no tempo do atleta faltoso, exceto os atletas atrasados que se apresentaram ao controlador de partida e aguardam a definição do novo horário para partir.
 
 **16.3** O sorteio da ordem de partida será supervisionado pelo Árbitro da CBO, podendo ser público ou privado, bem como ser feito à mão ou por um computador e deverá atender determinações do conselho de arbitragem.
 
@@ -727,9 +733,15 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **17.3** O ponto de partida (onde a navegação começa) será mostrado no mapa com um triângulo, e marcado no terreno por um prisma de controle sem picotador e com um triângulo no local do número-código; e, no cartão de descrição, com um triângulo na coluna “A”, sem número-código na coluna “B”, sendo que as demais colunas deverão ser preenchidas normalmente.
 
-**17.4** O organizador determinará à hora em que poderá ser dada a partida dos competidores atrasados que possam influenciar outros competidores. Se a culpa for do atleta, o seu tempo será acrescido do tempo que chegou atrasado, registrado na súmula de partida (Anexo “H”).
+**17.4** O organizador determinará à hora em que poderá ser dada a partida dos competidores atrasados que possam influenciar outros competidores.
 
-**17.5** Se o atraso foi causado pelo organizador, será atribuído um novo horário de partida, sem prejuízo ao competidor.
+**17.5** O orientista que perder seu horário de partida deve se apresentar ao controlador de partida, informar seu atraso e aguardar orientações, posicionando-se no local determinado para os atrasados (funil, corredor, etc.). O controlador de partida anotará na súmula de partida (Anexo “H”) o horário em que o atleta se apresentou e o horário físico efetivo de sua nova partida, definido de modo a não interferir no intervalo regulamentar dos demais atletas de sua categoria ou que realizem o mesmo percurso. Na impossibilidade de encaixe em intervalo vago, o atleta partirá após o último competidor de sua categoria no mesmo percurso.
+
+**17.6** A contagem do tempo de prova do atleta atrasado obedecerá aos seguintes critérios:
+
+> **a.** Quando o atraso ocorrer por responsabilidade do atleta, o tempo final corresponderá ao tempo decorrido entre a nova partida física efetiva e a chegada, acrescido do período compreendido entre o horário original previsto na lista oficial de partida e o horário de apresentação ao controlador de partida, conforme registrado na súmula de partida (Anexo “H”). Nas provas sem base de partida, a apuração ajustará o horário de partida no sistema para refletir esse mesmo cálculo, evitando cobrança em duplicidade.
+
+> **b.** Quando o atraso for comprovadamente provocado pela comissão organizadora, mediante confirmação do controlador de partida ou decisão do árbitro do evento, o atleta receberá novo horário oficial de partida, com contagem do tempo a partir dessa nova partida, sem penalização.
 
 ### 18 CHEGADA
 
@@ -813,7 +825,7 @@ Em todas as provas oficiais da CBO, os atletas devem seguir a seguinte rotina de
 
 **21.1.4** O atleta não filiado terá direito à premiação e à posição que conquistou apenas na competição em que participou. Somente passando este à condição de filiado no mesmo ano, terá direito a figurar no ranking com os pontos conquistados, inclusive aqueles do período de não filiado.
 
-**21.1.5** A formação do Ranking Nacional de Atletas deve estar fundamentada no princípio da isonomia, buscando garantir critérios justos e equitativos para todos os participantes. Para que a pontuação de *campeonatos estaduais* seja válida no Ranking Nacional, é necessário que o campeonato contenha, no mínimo, três percursos *no somatório do resultado final*. Essa exigência visa assegurar uma condição mínima de equilíbrio competitivo, evitando disparidades significativas na composição do ranking nacional.
+**21.1.5** O RANKING NACIONAL DE ATLETAS deve observar o princípio da isonomia, garantindo critérios justos e equitativos a todos os participantes. Nesse sentido, a pontuação obtida em campeonatos estaduais somente será considerada para o RANKING NACIONAL quando o campeonato contar com, no mínimo, três percursos computados na composição do resultado final. Essa exigência busca assegurar um nível mínimo de equilíbrio competitivo, contribuindo para uma classificação mais justa e evitando distorções na composição do RANKING NACIONAL.
 
 #### 21.2 RANKING NACIONAL DE ATLETAS, CATEGORIAS “ELITES”
 
@@ -861,17 +873,6 @@ Nos eventos municipais existem enormes diferenças. O nível municipal deve ser 
 **21.5.4** As federações estaduais deverão encaminhar para a CBO os resultados dos campeonatos estaduais, até o dia 20 (vinte) de dezembro, por modalidade (Floresta e Sprint, caso tenha). Após essa data, nenhum resultado será incluído no ranking nacional.
 
 **21.5.5** As federações estaduais deverão encaminhar para a CBO, para que seja computado os pontos dos atletas que participaram de seus eventos do estadual e municipais, de acordo com o modelo abaixo:
-
-|**Atleta**|**Clubes**|**ES 1ª etapa**|**ES 2ª etapa**|**ES 3ª etapa**|**ES 4ª etapa**|**ES `nª` etapa**|**ES TOTAL**|**Resultado Class./Pontos**|**EM 1ª etapa**|**EM 2ª etapa**|**EM 3ª etapa**|**EM 4ª etapa**|**ES TOTAL**|**Pontos Enviados a CBO**|**Posição Ranking Estadual**|
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|A|X|40|33|37|35|n|145|1º / 40|5|5|5|0|15|55|2º|
-|B|Y|35|32|40|37|n|144|2º / 37|5|5|5|5|20|57|1º|
-|C|Z|37|40|31|33|n|141|3º / 35|5|5|0|0|10|45|3º|
-
-- **ES** = *Eventos Estaduais*  
-- **EM** = *Eventos Municipais*
-
->**Obs:** conforme tabela acima, fica a critério das federações ajustarem seus regulamentos se acharem coerente usar os pontos dos municipais para o resultado final do estadual, como forma de valorização dos seus clubes que promovem os eventos, ou somente, une as duas pontuações ao final de todos os campeonatos para envio à CBO, visando o cômputo no Ranking Nacional.
 
 #### 21.6 PROVAS REGIONAIS (categorias “A” e “B”)
 
@@ -1132,7 +1133,7 @@ As competições oficiais da CBO são as seguintes:
 
 > O vencedor da categoria conquista 1000 pontos e os demais receberão a pontuação proporcional de acordo com o fator tempo a mais em relação ao vencedor.
 
-> - 4° percurso: Fator de pontuação do vencedor = 1100 pontos
+> **b.** 4° percurso: Fator de pontuação do vencedor = 1100 pontos
 
 > O vencedor da categoria conquista 1100 pontos e os demais receberão a pontuação proporcional de acordo com o fator tempo a mais em relação ao vencedor.
 
@@ -1313,18 +1314,18 @@ O Campeonato Brasileiro de TRAILO (CAMBRATO), conforme normatizado Apêndice 9, 
 
 |**Evento/Ano**|**Local**|**Organizador**|
 |-------|-------|-------|
-|I TSEO 2008|Eng. Paulo de Frintim - RJ|FORJ / FOSP|
+|I TSEO 2008|Eng. Paulo de Frintim/RJ|FORJ / FOSP|
 |II TSEO 2009|Tremembé/SP|FORJ / FOSP / FMO|
 |III TSEO 2011|Queimados/RJ|FORJ / AOUFRJ|
 |IV TSEO 2012|São José dos Campos/SP|FOSP|
-|V TSEO 2013|São João del Rey/MG|FMO|
+|V TSEO 2013|São João Del Rey/MG|FMO|
 |VI TSEO 2014|Itaguaí/RJ|FORJ / Kaapora OC|
 |VII TSEO 2015|Itu/SP|FOSP|
 |VIII TSEO 2016|Paty do Alferes/RJ|FORJ / COMPass / Elite CO|
 |IX TSEO 2017|Santa Luzia/MG|FMO /|
 |X TSEO 2018|Cachoeira Paulista/SP|FOSP /|
 |XI TSEO 2019|Arraial do Cabo/RJ|FORJ|
-|XII TSEO 2022|São João del Rei/MG|FOSP|
+|XII TSEO 2022|São João Del Rei/MG|FOSP|
 |XIII TSEO 2023|Ipiabas (Barra do Piraí)/RJ|FORJ / CBO|
 |XIV TSEO 2024|Caçapava/SP|FOSP|
 |XV TSEO 2025|Varginha/MG|FMO / CBO|
@@ -1368,7 +1369,7 @@ O Campeonato Brasileiro de TRAILO (CAMBRATO), conforme normatizado Apêndice 9, 
 
 |**Evento/Ano**|**Local**|**Organizador**|
 |-------|-------|-------|
-|I COPANE 2011|Fortaleza - CE|FECORI|
+|I COPANE 2011|Fortaleza/CE|FECORI|
 |II COPANE 2012|João Pessoa/PB|FOP / Clubes Locais|
 |III COPANE 2013|São José de Mipibu/RN|FORN / COP|
 |IV COPANE 2014|Maceió/AL|Organização Local / PST-FoEs|
@@ -1422,7 +1423,7 @@ O Campeonato Brasileiro de TRAILO (CAMBRATO), conforme normatizado Apêndice 9, 
 
 ### 33 CAMPEONATOS  MUNICIPAIS
 
-**33.1** Formato Os regulamentos dos eventos municipais são de responsabilidade das respectivas Federações Estaduais e seus Clubes, que deverão assegurar sua conformidade com as REGRAS DE ORIENTAÇÃO PEDESTRE (ROP). O descumprimento das disposições deste regulamento poderá acarretar a não homologação dos resultados do evento para fins de atribuição de pontos aos atletas nos rankings oficiais da CBO.
+**33.1** Formato Os regulamentos dos eventos municipais são de responsabilidade das respectivas Federações Estaduais e seus Clubes, que deverão assegurar sua conformidade com a ROP. O descumprimento das disposições deste regulamento poderá acarretar a não homologação dos resultados do evento para fins de atribuição de pontos aos atletas nos rankings oficiais da CBO.
 
 **33.2** Os Campeonatos Municipais, têm como objetivo fortalecer a estrutura organizacional da orientação em todas as esferas, promovendo um desenvolvimento homogêneo de acordo com as especificidades da modalidade em nível local.
 
@@ -1745,7 +1746,7 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 
 **1.** Em competições oficiais da CBO, somente poderão ser usados os sistemas eletrônicos que sigam os padrões definidos pela IOF.
 
-**2.** Sistemas eletrônicos aprovados pela IOF (2026):
+**2.** Sistemas eletrônicos aprovados pela IOF (2027):
 - Sistema eletrônico de picote e controle de tempo EMIT;  
 - Sistema SPORTident;  
 - Sistema EMIT “touch free” (sem contato), versão 2013 e posteriores;  
@@ -1844,9 +1845,9 @@ Gêneros: “H” (Homens) - “D” (Damas) - “HD” (Misto)
 **2.4** PERNADAS DO PERCURSO:
 
 **2.4.1** Boa pernada
-> **a.** As pernadas são os elementos mais importantes de um percurso de orientação e determinarão sua qualidade em grande parte,  
+> **a.** As pernadas são os elementos mais importantes de um percurso de orientação e determinarão sua qualidade em grande parte.  
 > **b.** Uma boa pernada deve oferecer para os competidores, problemas interessantes de leitura do mapa e conduzi-los por terreno bom com possibilidades de alternativa de rotas para o indivíduo.  
-> **c.** Dentro do mesmo percurso devem ser oferecidos tipos diferentes de pernadas, algumas delas baseadas em intensa leitura do mapa e outras contendo escolhas de rotas com corrida fácil. Também deve haver variações com respeito à extensão da pernada e dificuldade para forçar o competidor a usar as técnicas de orientação e velocidade de corrida. O traçador de percurso deve esforçar-se para fazer mudanças de direção para as pernadas sucessivas, a fim de forçar os competidores a se reorientar frequentemente,  
+> **c.** Dentro do mesmo percurso devem ser oferecidos tipos diferentes de pernadas, algumas delas baseadas em intensa leitura do mapa e outras contendo escolhas de rotas com corrida fácil. Também deve haver variações com respeito à extensão da pernada e dificuldade para forçar o competidor a usar as técnicas de orientação e velocidade de corrida. O traçador de percurso deve esforçar-se para fazer mudanças de direção para as pernadas sucessivas, a fim de forçar os competidores a se reorientar frequentemente.  
 > **d.** É preferível que um percurso tenha pernadas unidas por trechos curtos, planejados para valorizar as mesmas, do que uma sequência de pernadas uniformes de qualidade inferior.
 
 **2.4.2** Pernada justa Nenhuma pernada deve conter escolhas de rotas que proporcionem qualquer vantagem ou desvantagem, que não possam ser previstas através da leitura do mapa por um competidor em situação de competição.   Devem ser evitadas pernadas que encorajem os competidores a cruzar áreas proibidas ou perigosas.
@@ -2327,7 +2328,7 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 
 **7.1.1.10.** Fator de Pontuação (FP): trata-se de um valor multiplicador da pontuação que destaca a importância do evento desportivo conforme sua abrangência. O vencedor da prova recebe o Fator de Pontuação. Os demais atletas receberão a pontuação proporcional (ponderada) a partir do cálculo obtido pela fórmula única (não ponderada).
 
-**7.1.2.** FÓRMULA ÚNICA PARA PONTUAÇÃO NÃO PONDERADA Pontuação NÃO PONDERADA `= {MP + (DP * [(TM – TC) / DT])}`
+**7.1.2.** FÓRMULA ÚNICA PARA PONTUAÇÃO NÃO PONDERADA `= {MP + (DP * [(TM – TC) / DT])}`
 
 **7.1.2.1.** Após a realização do cálculo de pontuação não ponderada, o vencedor da prova receberá o fator de pontuação como pontos para o Ranking. E todos os demais atletas terão a sua pontuação não ponderada transformada proporcionalmente (regra de três) em pontuação final (ponderada) para o Ranking.
 
@@ -2392,7 +2393,6 @@ O sistema de Ranking da CBO será aplicável às categorias H/D21E, baseado no s
 >§ 5º Esta premiação é de responsabilidade exclusiva da CBO, sem ônus para os organizadores dos eventos. Figura 1 – Layout da medalha IOF-WRE-CBO Figura 2 – Layout do diploma IOF-WRE-CBO
 
 ## Apêndice 9 - Campeonato Brasileiro de TrailO – (CAMBRATO)
-*Regras para o Campeonato Brasileiro de TrailO*
 
 ### Artigo 1 - Definições
 
