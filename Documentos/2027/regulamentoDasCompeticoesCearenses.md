@@ -10,7 +10,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 ## 1. Disposições Gerais
 
-**Art. 1º** – O presente regulamento unifica as diretrizes para a realização do *Campeonato Cearense de Orientação* (CCO), do *Campeonato Cearense de Orientação Sprint* (CCOS) e do *Campeonato Municipal de Orientação* (CMO – *Troféus dos Clubes*). Às omissões neste regulamento aplicam-se as [Regras de Orientação Pedestre (ROP)](https://azimuteweb.s3.sa-east-1.amazonaws.com/CBO/CBO/01-CBO/Regras/Regras%20para%20Orienta%C3%A7%C3%A3o%20Pedestre/01.ROP_2027.pdf) vigentes da [**Confederação Brasileira de Orientação** (CBO)](https://www.cbo.org.br/).
+**Art. 1º** – O presente regulamento unifica as diretrizes para a realização do *Campeonato Cearense de Orientação* (CCO), do *Campeonato Cearense de Orientação Sprint* (CCOS) e do *Campeonato Municipal de Orientação* (CMO – *Troféus dos Clubes*). Às omissões neste regulamento aplicam-se as [Regras de Orientação Pedestre](https://github.com/Jouderian/Regulamentos-de-Orientacao/blob/main/Documentos/2027/regrasOrientacaoPedestre.md) (ROP) vigentes da [**Confederação Brasileira de Orientação**](https://www.cbo.org.br/) (CBO).
 
 **Art. 2º** – Considera-se por atleta ou clube filiado à **Federação Cearense de Orientação** (FECORI) aquele que estiver devidamente registrado e em dia com suas obrigações junto à CBO e à FECORI.
 
@@ -43,7 +43,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 > **Parágrafo 1º:** O local de cada etapa (CCO e CMO) ou do evento (CCOS) será divulgado pelo organizador no primeiro boletim informativo, que deve ser publicado até 2 (dois) dias após o término das inscrições da etapa anterior (CCO e CMO) ou do evento anterior (CCOS).
 
 ### Calendário do XXI Campeonato Cearense de Orientação
-> **Nota de Planejamento:** As datas abaixo são preliminares/sugestões sugeridas para planejamento do calendário. As datas definitivas oficiais deverão ser informadas pela FECORI.
+> **Nota de Planejamento:** As datas abaixo são preliminares sugeridas para planejamento do calendário. As datas definitivas oficiais deverão ser informadas pela FECORI.
 
 | **Etapa** | **Data** | **Organizador** | **Árbitro** | **ERN** |
 | :---: | :---: | :--- | :--- | :---: |
@@ -55,7 +55,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 > **ERN:** etapa indicada pela FECORI à CBO (Ofício nº 012/2026) como Evento do Ranking Nacional, para compor o Ranking Nacional de Orientação (**RNO**, percursos de floresta).
 
 ### Calendário do XIII Campeonato Cearense de Orientação Sprint
-> **Nota de Planejamento:** As datas abaixo são preliminares/sugestões sugeridas para planejamento do calendário. As datas definitivas oficiais deverão ser informadas pela FECORI.
+> **Nota de Planejamento:** As datas abaixo são preliminares sugeridas para planejamento do calendário. As datas definitivas oficiais deverão ser informadas pela FECORI.
 
 | **Percurso** | **Data** | **Organizador** | **Árbitro** | **ERN** |
 | :---: | :---: | :--- | :--- | :---: |
@@ -66,7 +66,7 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 > **ERN:** etapa indicada pela FECORI à CBO (Ofício nº 012/2026) como Evento do Ranking Nacional, para compor o Ranking Nacional Sprint (**RNS**, percursos sprint).
 
 ### Calendário do Campeonato Municipal de Orientação (Troféus dos Clubes)
-> **Nota de Planejamento:** As datas abaixo são preliminares/sugestões para planejamento do calendário. As datas definitivas oficiais deverão ser informadas pela FECORI.
+> **Nota de Planejamento:** As datas abaixo são preliminares para planejamento do calendário. As datas definitivas oficiais deverão ser informadas pela FECORI.
 
 | **Etapa** | **Data** | **Organizador** | **Árbitro** |
 | :---: | :---: | :--- | :--- |
@@ -274,4 +274,4 @@ description: Regulamento das Competições Cearenses de Orientação (2027, em e
 
 > **Parágrafo 3º:** A premiação do **CMO** será definida oportunamente pela FECORI e divulgada nos boletins informativos das etapas.
 
-*Fortaleza/CE, 17 de dezembro de 2027.*
+*Fortaleza/CE, 28 de dezembro de 2026.*
